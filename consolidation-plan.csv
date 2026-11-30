@@ -39,7 +39,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 38,Screws & nails,J6,J3,Self-drilling/self-tapping hex head screws,~6,,30%,Black & assorted screws,,Done
 39,Screws & nails,J6,P4,Carriage bolt,~1,,60%,,,Done
 40,Screws & nails,J6,C14,Galvanized hex head lag/concrete screw,~1,Yes,85%,,User put it in C14 instead of P11,Done
-41,Screws & nails,Q5,F4,"Common/finish nails, steel (bright/black) | Long nail",~60 | ~2,Yes,40%,Nails,Into F4's empty compartments,
+41,Screws & nails,Q5,F4,"Common/finish nails, steel (bright/black) | Long nail",~60 | ~2,Yes,40%,Nails,Into F4's empty compartments,Done
 42,"Bolts, nuts & anchors",F5,F6,"Hollow wall anchors (Molly-style), zinc | Hollow wall anchor, black | Snap-toggle style anchors (nylon strap with metal toggle and bolt) | Machine screw with hex nut",~8 | 1 | 2 | 1,Yes,75%,,Molly anchors join the toggles,
 43,"Bolts, nuts & anchors",H2,E5,"Large flat washers, zinc, stacked",~10,,55%,,,
 44,"Bolts, nuts & anchors",H2,F6,"Small hollow wall anchor, steel with orange tip",1,,75%,Toggle & molly anchors,,

@@ -87,7 +87,7 @@ E,17,Ground clamps
 F,1,Hex sheet metal screws
 F,2,Nails
 F,3,Nails
-F,4,Finish nails
+F,4,Nails
 F,5,Wall anchors
 F,6,Toggle bolts
 F,7,Hex bolts
@@ -214,7 +214,7 @@ Q,1,Empty
 Q,2,Empty
 Q,3,Empty
 Q,4,Empty
-Q,5,Nails
+Q,5,Empty
 Q,6,Blind rivets
 Q,7,Standoff mounts
 Q,8,Ceiling hangers & screws

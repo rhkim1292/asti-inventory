@@ -35,19 +35,17 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 33 done, 7 skipped, 37 to go (of 77)
-- **Bins emptied by consolidation:** 8 of 26 (A6, B3, B13, H10, C9, G5, I7, J6)
-- **Empty bins in the shop now:** 45 of 223
+- **Steps:** 34 done, 7 skipped, 36 to go (of 77)
+- **Bins emptied by consolidation:** 9 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5)
+- **Empty bins in the shop now:** 46 of 223
 
 **Still to do, by group:**
 
-- Screws & nails: steps 41
 - Bolts, nuts & anchors: steps 42-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 41: Q5 → F4: Common/finish nails, steel (bright/black); Long nail
 - Step 42: F5 → F6: Hollow wall anchors (Molly-style), zinc; Hollow wall anchor, black;...
 - Step 43: H2 → E5: Large flat washers, zinc, stacked
 - Step 44: H2 → F6: Small hollow wall anchor, steel with orange tip
@@ -55,6 +53,7 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 46: H2 → N1: White plastic wall anchors (ribbed)
 - Step 47: H4 → H1: Wedge anchors, zinc/steel, long
 - Step 48: H4 → H5: Sleeve anchors, zinc (hex head bolt type); Sleeve anchor bodies (sl...
+- Step 49: H4 → M2: Hex head bolts/studs, long, zinc and black; Threaded rod/stud, gray
 
 **Skipped:**
 
