@@ -35,18 +35,17 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 44 done, 7 skipped, 26 to go (of 77)
+- **Steps:** 44 done, 8 skipped, 25 to go (of 77)
 - **Bins emptied by consolidation:** 13 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6)
 - **Empty bins in the shop now:** 50 of 223
 
 **Still to do, by group:**
 
-- Bolts, nuts & anchors: steps 50, 53-67
+- Bolts, nuts & anchors: steps 53-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 50: H4 → N1: Frame/nail-in style anchor, countersunk head
 - Step 53: J1 → I1: Steel spring clips (snap-on retainer clips), loose; Steel spring cl...
 - Step 54: J7 → H11: Screw-in threaded inserts, zinc (hex socket drive); 4-prong T-nuts,...
 - Step 55: K12 → J10: Bent aluminum angle piece
@@ -54,6 +53,7 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 57: O5 → A15: Stainless worm-gear hose clamps, small to medium (check fit)
 - Step 58: O6 → F7: Long hex head bolts, zinc (partially threaded); Short hex head bolt... (check fit)
 - Step 59: O6 → H12: Black rubber grommets
+- Step 60: O8 → F10: Hex head cap screws, zinc, short; Hex head cap screws and hex nut, ...
 
 **Skipped:**
 
@@ -64,4 +64,5 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 22: B17 → B10. Skipped: B17 had no blue painter's tape, just a piece of tape holding two metal pieces together; row removed
 - Step 26: C12 → P4. Skipped: C12 has no true carriage bolts; the rows were flat-head bolts (18) and one hanger bolt, which stay in C12
 - Step 31: F1 → J3. Skipped: User left them in F1; they are normal hex screws, not self-tapping
+- Step 50: H4 → N1. H4 stays as the sleeve anchor bin, so it is not emptied; Skipped: User left the frame/nail-in anchor in H4 with the sleeve anchors
 <!-- progress:end -->
