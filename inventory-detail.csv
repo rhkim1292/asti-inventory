@@ -306,7 +306,6 @@ C,14,Hex head lag screws / lag bolts (zinc),Fasteners,Lag screws,~15,"Long, roug
 C,14,Hex head lag screws (rusty/galvanized),Fasteners,Lag screws,~6,"Darker, heavily weathered"
 C,14,Self-drilling hex head screws (long),Fasteners,Self-drilling screws,~3,Zinc with drill points
 C,14,Gray flat head structural screws,Fasteners,Assorted screws,~8,"Right side; gray-coated; long, stacked"
-C,14,Concrete/masonry screws with blue coating,Fasteners,Concrete screws,1,Bottom; blue-tinted thread
 C,14,Large flat washers,Fasteners,Washers,~5,"Zinc and dark galvanized; 1.5-2"" OD"
 C,14,Large mushroom-head fender washer,Fasteners,Washers,1,"Left, on a bolt"
 C,14,Cam-style hold-down clamp/bracket,Hardware,Brackets & plates,1,"Bottom center; zinc, with a washer and bolt"
@@ -1009,6 +1008,7 @@ P,9,"Mounting bracket, zinc, with hole",Hardware,Brackets & plates,~2,Upper cent
 P,9,Rubber bands,Misc,Grommets & rubber,~3,In the cardboard box
 P,10,"Aluminum cylindrical spacers/standoffs, large (taped plastic container)",Hardware,Standoffs & spacers,~8,"Machined aluminum cylinders about 1-2"" long, some with brass-colored insert; in a black foam-lined clamshell taped shut; sizes unconfirmed"
 P,10,Weld studs/mounting studs with round heads,Hardware,Threaded rod & studs,~5,"Bottom left; large round-head studs, including one stamped ""Weld Mount 2022"", two white plastic-coated studs on a disc, and two dark round-head threaded studs; types unconfirmed"
+P,11,Concrete/masonry screws with blue coating,Fasteners,Concrete screws,1,Bottom; blue-tinted thread; Moved from C14
 P,11,"Blue-coated concrete screws (Tapcon style), Phillips flat head",Fasteners,Concrete screws,~350,"About 2""-3"" long; looks about 3/16"" diameter; blue ceramic-coated masonry screws; lengths and sizes unconfirmed"
 P,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips & mounts,~600,"Loose, fills most of the bin; single-hole P-clips; cable diameter size unconfirmed"
 P,12,"Nylon P-clips / R-type cable clamps, white (large bag)",Electrical,Cable clips & mounts,~500,"Bag with Chinese label (partly readable ""1000"" pcs); count taken from label as an upper estimate, bag looks partly used"
