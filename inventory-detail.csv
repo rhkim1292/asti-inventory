@@ -481,7 +481,6 @@ F,3,"Black roofing-style nails, large head",Fasteners,Nails,~700,"Bottom left; a
 F,3,"Zinc roofing/clout nails, large head",Fasteners,Nails,~800,"Bottom right; about 1-1/2"" to 2"" long; some ring shank; a few rusty"
 F,4,"Finish nails, steel (stray)",Fasteners,Nails,~8,"Top left and middle row: 1 small nail in the top compartment, about 4 in the middle-left, 1 bent nail in the middle"
 F,4,Galvanized nails,Fasteners,Nails,2,"Middle right compartment; about 2-1/2"" long"
-F,4,Black drywall screws,Fasteners,Drywall screws,4,"Bottom left compartment; about 2-1/2"" to 3"" long; bugle head"
 F,4,Black steel finish nails,Fasteners,Nails,~150,"Bottom middle compartment; about 2"" long"
 F,4,"Black steel finish nails, small",Fasteners,Nails,~400,"Bottom right compartment; about 1-1/2"" to 2"" long; a few rusty"
 F,5,"Hollow wall anchors (Molly-style), zinc",Hardware,Toggle & hollow-wall anchors,~8,"Metal expansion anchors with screws; two sizes (about 3 small, about 5 larger); trade sizes not confirmed"
@@ -746,6 +745,7 @@ I,7,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middl
 I,7,"Black phosphate drywall screws, short",Fasteners,Drywall screws,~400,"Bottom right compartment; about 1-1/4"" to 1-5/8"" long; bugle head, Phillips"
 I,7,Yellow zinc wood screw,Fasteners,Wood screws,1,"Bottom left compartment; about 1-1/2"" long"
 I,7,"Flat washer, zinc",Fasteners,Washers,1,Bottom left compartment; large
+I,8,Black drywall screws,Fasteners,Drywall screws,4,"Bottom left compartment; about 2-1/2"" to 3"" long; bugle head; Moved from F4"
 I,8,"Long flat head and wood screws, zinc",Fasteners,Wood screws,~8,"Right side; about 3-5"" long; coarse thread; Moved from F1"
 I,8,"Black phosphate drywall screws, 3"" (top left)",Fasteners,Drywall screws,~200,"Top left compartment; about 3"" long; bugle head, Phillips; label on tray reads DRYWALL SCREWS 3"""
 I,8,"Black phosphate drywall screws, 3"" (top right)",Fasteners,Drywall screws,~150,"Top right compartment; about 3"" long; bugle head, Phillips"
