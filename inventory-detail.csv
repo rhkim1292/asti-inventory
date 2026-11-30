@@ -807,6 +807,7 @@ J,10,Black/dark steel angle brackets,Hardware,Brackets & plates,~4,Some rusty; s
 J,10,Brown flat mending plate,Hardware,Brackets & plates,~1,4 holes; rusty/painted
 J,10,Corner braces on card with screws,Hardware,Brackets & plates,Unknown,"Everbilt ""Corner Braces"" card, taped; clear package of screws on top; brace count not visible"
 J,10,Plastic bag of flat metal pieces,Hardware,Misc hardware,Unknown,"Zip bag with Shenzhen/Made in China label; contents look like stacked flat plates or washers, unidentified"
+J,10,Bent aluminum angle piece,Hardware,Brackets & plates,1,Right side; L-shaped bracket or trim; Moved from K12
 J,11,Zip ties,Accessories,Cable ties,2,White; top compartment; Moved from B4
 J,11,"Natural/white nylon cable ties, 4"" (Commercial Electric)",Electrical,Cable ties,~100,"Bag with printed ""4 inch Cable Ties"" card; qty on card partly cut off (appears to be 100)"
 J,11,"Natural/white nylon cable ties, long (bag, left)",Electrical,Cable ties,~100,Large bag of long ties with Made in China label; length and count unconfirmed
@@ -857,11 +858,6 @@ K,11,"Large hex head bolts, dull gray/galvanized",Fasteners,Hex bolts,~2,"Thick,
 K,11,Long black rod/bolt,Fasteners,Hex bolts,~1,"Roughly 5"" long, black socket-head style; size unconfirmed"
 K,11,"Hex nuts and nylon lock nuts, mixed",Fasteners,Specialty nuts & inserts,~25,Zinc and plain steel; some black; sizes unconfirmed
 K,11,"Large flat washer, galvanized",Fasteners,Washers,1,Top left
-K,12,"White aluminum blind rivets, #42 (bagged)",Fasteners,Rivets,~1000,"Bag label reads ""Qty 1,000"", ""#42 all aluminum blind rivet white""; label partly torn, so count taken from label"
-K,12,Black blind rivets (plastic box),Fasteners,Rivets,~400,Loose in a clear plastic box; mixed lengths; size unconfirmed
-K,12,"Aluminum blind rivets, small (bagged)",Fasteners,Rivets,~60,Small bag at top left; silver; size unconfirmed
-K,12,Loose blind rivet,Fasteners,Rivets,~1,"Stray, bottom center"
-K,12,Bent aluminum angle piece,Hardware,Brackets & plates,1,Right side; L-shaped bracket or trim
 L,1,Gray plastic hinged clamps/clips (bagged),Hardware,Pins & clips,~10,3 bags with barcode labels; hinged gray plastic clamps/hangers with small pegs; type and size unidentified
 L,1,Zinc bolts with nuts and washers (bagged),Fasteners,Hex bolts,~8 sets,Clear bag; hex bolts with flat washers and nuts; sizes unconfirmed
 L,1,"Long machine screws, zinc (loose)",Fasteners,Machine screws,~6,"Pan/round head, about 3""-4"" long; sizes unconfirmed"
@@ -1016,6 +1012,10 @@ P,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips
 P,12,"Nylon P-clips / R-type cable clamps, white (large bag)",Electrical,Cable clips & mounts,~500,"Bag with Chinese label (partly readable ""1000"" pcs); count taken from label as an upper estimate, bag looks partly used"
 P,12,Small white nylon clips (bag),Electrical,Cable clips & mounts,~150,Bottom bag; smaller white clips; type unconfirmed
 P,12,Black screws with white clips (small zip bag),Fasteners,Assorted screws,~20,Bottom left; black self-tapping screws mixed with white clips; sizes unconfirmed
+Q,6,"White aluminum blind rivets, #42 (bagged)",Fasteners,Rivets,~1000,"Bag label reads ""Qty 1,000"", ""#42 all aluminum blind rivet white""; label partly torn, so count taken from label; Moved from K12"
+Q,6,Black blind rivets (plastic box),Fasteners,Rivets,~400,Loose in a clear plastic box; mixed lengths; size unconfirmed; Moved from K12
+Q,6,"Aluminum blind rivets, small (bagged)",Fasteners,Rivets,~60,Small bag at top left; silver; size unconfirmed; Moved from K12
+Q,6,Loose blind rivet,Fasteners,Rivets,~1,"Stray, bottom center; Moved from K12"
 Q,6,Black blind rivets,Fasteners,Rivets,~800,Middle compartment; densely packed; mixed lengths; size unconfirmed
 Q,6,"Aluminum and black blind rivets, mixed",Fasteners,Rivets,~80,"Bottom compartment; silver and black rivets, various lengths; sizes unconfirmed"
 Q,7,"Chrome standoff sign mounts (cylindrical, with caps)",Hardware,Standoffs & spacers,~16,"Polished chrome/stainless barrel standoffs, about 1"" diameter x 2"" long, with screw-on caps; some with plastic anchors and screws; sizes unconfirmed"
