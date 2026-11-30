@@ -438,6 +438,7 @@ E,5,"Flat washers, zinc, bottom middle",Fasteners,Washers,~6,Some marked ABB
 E,5,"Hex nuts, small",Fasteners,Hex nuts,~10,Bottom right compartment; includes 1 small bolt; sizes not readable
 E,5,"Blue Phillips flat head machine screws, 1/4"", with nut and washer",Fasteners,Machine screws,13 sets,"Blue-painted heads; galvanized/gray nuts and washers; about 3/4""-1"" long (length unconfirmed)"
 E,5,"Blue Phillips flat head machine screws, 1/4"", no nut or washer",Fasteners,Machine screws,2,"Same screws, without nut and washer"
+E,5,"Large flat washers, zinc, stacked",Fasteners,Washers,~10,Bottom center; stacked on a threaded rod; sizes not confirmed; Moved from H2
 E,6,"Flat washers, large, zinc",Fasteners,Washers,6,"Top left compartment; about 1-1/4"" OD; sizes not confirmed"
 E,6,"Nylon lock nuts, zinc and green-coated",Fasteners,Specialty nuts & inserts,~100,Top middle compartment; mix of zinc and green-coated; sizes not readable
 E,6,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Top right compartment; some nylon-insert lock nuts mixed in; sizes not readable
@@ -498,6 +499,7 @@ F,6,Rubber toggle-style hollow wall anchors,Fasteners,Toggle & hollow-wall ancho
 F,6,"Spring toggle bolts, zinc",Hardware,Toggle & hollow-wall anchors,~30,"Top compartment; spring-wing toggles with machine screws about 2-4"" long; sizes not confirmed"
 F,6,"Spring toggle bolts, zinc and yellow zinc",Hardware,Toggle & hollow-wall anchors,~35,Bottom compartment; spring-wing toggles with machine screws; some yellow zinc or rusty; a few channel-style toggles; sizes not confirmed
 F,6,Loose machine screws,Fasteners,Machine screws,~15,"Both compartments; zinc, some black; about 2-4"" long; round/pan heads"
+F,6,"Small hollow wall anchor, steel with orange tip",Hardware,Toggle & hollow-wall anchors,1,Top left; metal expansion type; size not confirmed; Moved from H2
 F,7,Machine screw with hex nut,Fasteners,Machine screws,1,"Zinc; about 2"" long; center; Moved from F5 to F7 (user)"
 F,7,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~25,"About 4"" to 7"" long; partial thread and full thread; sizes not confirmed"
 F,7,"Hex head bolts, short, zinc",Fasteners,Hex bolts,~25,"Bottom area; about 1"" to 2"" long; some rusty"
@@ -645,10 +647,7 @@ G,17,"Siemens Q120 circuit breaker, 1-pole 20A",Electrical,Breakers,1,"Right sid
 G,17,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; rating not readable; used
 G,17,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
 H,1,"Wedge anchors (expansion bolts), galvanized, red-banded",Hardware,Concrete anchors,~15,"Concrete wedge-type anchors with nut, some with flat washer; red bands on the shank; stamping partly readable and may be Hilti (unconfirmed); about 4"" long and about 1/2"" diameter (estimated); one has a rusty nut"
-H,2,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8"")"
-H,2,"Large flat washers, zinc, stacked",Fasteners,Washers,~10,Bottom center; stacked on a threaded rod; sizes not confirmed
-H,2,White plastic wall anchors (ribbed),Hardware,Wall anchors,~5,"Ribbed nylon plugs; about 1-1/2"" long; sizes not confirmed"
-H,2,"Small hollow wall anchor, steel with orange tip",Hardware,Toggle & hollow-wall anchors,1,Top left; metal expansion type; size not confirmed
+H,1,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8""); Moved from H2"
 H,3,"Zinc pan/truss head self-drilling screws, short",Fasteners,Self-drilling screws,~800,"Top left compartment; about 1/2""-3/4"" long; sizes not confirmed"
 H,3,Stainless/nickel pan head self-drilling screws,Fasteners,Self-drilling screws,~500,"Top middle compartment; about 3/4""-1"" long; some with wafer heads; sizes not confirmed"
 H,3,"Zinc wafer head self-drilling screws, long",Fasteners,Self-drilling screws,~300,"Top right compartment; about 1-1/2""-2"" long; wafer/truss head; sizes not confirmed"
@@ -919,6 +918,7 @@ M,5,"Conduit pipe strap, two-hole",Electrical,Conduit straps,1,Left; galvanized 
 M,5,"Conduit fitting, 90-degree threaded (die-cast)",Electrical,Conduit fittings,1,Right; angled fitting with threaded end; size not confirmed
 M,5,Small conduit bushing/hex nut,Electrical,Conduit fittings,1,Center; die-cast hex nut piece; size not confirmed
 M,5,"Other conduit fittings, partly visible",Electrical,Conduit fittings,Unknown,Bottom left edge; partly out of frame
+N,1,White plastic wall anchors (ribbed),Hardware,Wall anchors,~5,"Ribbed nylon plugs; about 1-1/2"" long; sizes not confirmed; Moved from H2"
 N,1,Blue plastic wall anchors (conical/ribbed),Fasteners,Wall anchors,~150,"Small plastic box, top right section; sizes unconfirmed"
 N,1,"Zinc screws, mixed (wood/pan head)",Fasteners,Assorted screws,~60,"Small plastic box, top left section; mixed with a few blue anchors and a steel pin; sizes unconfirmed"
 N,1,"White plastic wall anchors, bagged",Fasteners,Wall anchors,~80,Several zip bags in left and right compartments; sizes unconfirmed

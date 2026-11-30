@@ -35,25 +35,25 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 35 done, 7 skipped, 35 to go (of 77)
-- **Bins emptied by consolidation:** 10 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5)
-- **Empty bins in the shop now:** 47 of 223
+- **Steps:** 39 done, 7 skipped, 31 to go (of 77)
+- **Bins emptied by consolidation:** 11 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2)
+- **Empty bins in the shop now:** 48 of 223
 
 **Still to do, by group:**
 
-- Bolts, nuts & anchors: steps 43-67
+- Bolts, nuts & anchors: steps 47-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 43: H2 → E5: Large flat washers, zinc, stacked
-- Step 44: H2 → F6: Small hollow wall anchor, steel with orange tip
-- Step 45: H2 → H1: Wedge anchors (expansion bolts), zinc/steel, with nuts
-- Step 46: H2 → N1: White plastic wall anchors (ribbed)
 - Step 47: H4 → H1: Wedge anchors, zinc/steel, long
 - Step 48: H4 → H5: Sleeve anchors, zinc (hex head bolt type); Sleeve anchor bodies (sl...
 - Step 49: H4 → M2: Hex head bolts/studs, long, zinc and black; Threaded rod/stud, gray
 - Step 50: H4 → N1: Frame/nail-in style anchor, countersunk head
+- Step 51: H6 → E5: Yellow-zinc hex bolt; Flat washers, zinc/steel; Hex nuts, zinc
+- Step 52: H6 → H5: Sleeve anchors (hex bolt type), zinc/steel
+- Step 53: J1 → I1: Steel spring clips (snap-on retainer clips), loose; Steel spring cl...
+- Step 54: J7 → H11: Screw-in threaded inserts, zinc (hex socket drive); 4-prong T-nuts,...
 
 **Skipped:**
 
