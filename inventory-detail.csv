@@ -439,6 +439,9 @@ E,5,"Hex nuts, small",Fasteners,Hex nuts,~10,Bottom right compartment; includes 
 E,5,"Blue Phillips flat head machine screws, 1/4"", with nut and washer",Fasteners,Machine screws,13 sets,"Blue-painted heads; galvanized/gray nuts and washers; about 3/4""-1"" long (length unconfirmed)"
 E,5,"Blue Phillips flat head machine screws, 1/4"", no nut or washer",Fasteners,Machine screws,2,"Same screws, without nut and washer"
 E,5,"Large flat washers, zinc, stacked",Fasteners,Washers,~10,Bottom center; stacked on a threaded rod; sizes not confirmed; Moved from H2
+E,5,Yellow-zinc hex bolt,Fasteners,Hex bolts,1,"Left side; short, about 1-1/2"" long; gold/yellow finish; Moved from H6"
+E,5,"Flat washers, zinc/steel",Fasteners,Washers,2,Top and right side; large; sizes not confirmed; Moved from H6
+E,5,"Hex nuts, zinc",Fasteners,Hex nuts,2,Right side; sizes not confirmed; Moved from H6
 E,6,"Flat washers, large, zinc",Fasteners,Washers,6,"Top left compartment; about 1-1/4"" OD; sizes not confirmed"
 E,6,"Nylon lock nuts, zinc and green-coated",Fasteners,Specialty nuts & inserts,~100,Top middle compartment; mix of zinc and green-coated; sizes not readable
 E,6,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Top right compartment; some nylon-insert lock nuts mixed in; sizes not readable
@@ -508,6 +511,7 @@ F,7,Nylon lock nuts,Fasteners,Specialty nuts & inserts,~15,Zinc and brass-colore
 F,7,Hex nuts,Fasteners,Hex nuts,~8,Zinc and black; sizes not confirmed
 F,7,Flange bolts and washer-head bolts,Fasteners,Hex bolts,~6,Mixed; some with washers or flanges attached
 F,7,Wing nut,Fasteners,Specialty nuts & inserts,1,"Bottom center, zinc"
+F,7,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,~3,"About 5""-6"" long; threaded; includes 1 loose nut; Moved from H4"
 F,8,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~60,"Top left compartment; about 4""-5"" long; some rusty or red-painted heads; a few carriage bolts and washers mixed in; sizes not confirmed"
 F,8,"Hex bolts, galvanized, medium",Fasteners,Hex bolts,~15,"Top right compartment; about 3""-4"" long; some rusty"
 F,8,"Hex nuts, galvanized/gray",Fasteners,Hex nuts,~80,Top right compartment; some are lock nuts; sizes not confirmed
@@ -648,6 +652,7 @@ G,17,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; ra
 G,17,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
 H,1,"Wedge anchors (expansion bolts), galvanized, red-banded",Hardware,Concrete anchors,~15,"Concrete wedge-type anchors with nut, some with flat washer; red bands on the shank; stamping partly readable and may be Hilti (unconfirmed); about 4"" long and about 1/2"" diameter (estimated); one has a rusty nut"
 H,1,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8""); Moved from H2"
+H,1,"Wedge anchors, zinc/steel, long",Hardware,Concrete anchors,~3,"About 5""-6"" long with nut/washer; one dark/black finish; Moved from H4"
 H,3,"Zinc pan/truss head self-drilling screws, short",Fasteners,Self-drilling screws,~800,"Top left compartment; about 1/2""-3/4"" long; sizes not confirmed"
 H,3,Stainless/nickel pan head self-drilling screws,Fasteners,Self-drilling screws,~500,"Top middle compartment; about 3/4""-1"" long; some with wafer heads; sizes not confirmed"
 H,3,"Zinc wafer head self-drilling screws, long",Fasteners,Self-drilling screws,~300,"Top right compartment; about 1-1/2""-2"" long; wafer/truss head; sizes not confirmed"
@@ -657,18 +662,12 @@ H,3,"Mixed self-drilling and wood screws (zinc, black, brass, rusty)",Fasteners,
 H,3,"Zinc and stainless pan head self-drilling screws, mixed",Fasteners,Self-drilling screws,~1500,"Bottom right compartment; about 3/4""-1-1/4"" long; a few with different head types mixed in; sizes not confirmed"
 H,4,"Sleeve anchors, zinc (hex head bolt type)",Hardware,Concrete anchors,~5,"About 3""-4"" long; zinc; slotted sleeve with hex bolt; diameter not confirmed (appears about 3/8""-1/2"")"
 H,4,"Sleeve anchor bodies (sleeves only), zinc",Hardware,Concrete anchors,~5,"Loose sleeves without bolts; one marked 1/2; about 3""-4"" long"
-H,4,"Wedge anchors, zinc/steel, long",Hardware,Concrete anchors,~3,"About 5""-6"" long with nut/washer; one dark/black finish"
-H,4,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,~3,"About 5""-6"" long; threaded; includes 1 loose nut"
 H,4,Yellow-zinc sleeve anchors (with nut and washer),Hardware,Concrete anchors,2,"Bottom right; about 2"" long; yellow zinc finish"
 H,4,"Frame/nail-in style anchor, countersunk head",Hardware,Wall anchors,1,"Right side; about 5"" long; zinc; stamped"
 H,4,Dark expansion anchor with hex head,Hardware,Concrete anchors,1,"Left side; dark steel; about 3"" long"
-H,4,"Threaded rod/stud, gray",Hardware,Threaded rod & studs,1,"About 6"" long; no head; coarse thread"
-H,5,"Stainless steel sleeve anchors (hex bolt type), loose",Hardware,Concrete anchors,~8,"Knurled sleeve with hex head bolt, some with washer and nut attached; about 2""-3"" long; diameter not confirmed"
-H,5,"Stainless steel sleeve anchors, bagged",Hardware,Concrete anchors,1 bag (~4),Zip bag; about 4 anchors visible; same style as the loose ones
-H,6,"Sleeve anchors (hex bolt type), zinc/steel",Hardware,Concrete anchors,~5,"About 2""-5"" long; one marked 3/8 (likely 3/8""); some with washer attached; includes 2 long dark ones along the left edge and 2 shorter zinc ones at the bottom"
-H,6,Yellow-zinc hex bolt,Fasteners,Hex bolts,1,"Left side; short, about 1-1/2"" long; gold/yellow finish"
-H,6,"Flat washers, zinc/steel",Fasteners,Washers,2,Top and right side; large; sizes not confirmed
-H,6,"Hex nuts, zinc",Fasteners,Hex nuts,2,Right side; sizes not confirmed
+H,4,"Stainless steel sleeve anchors (hex bolt type), loose",Hardware,Concrete anchors,~8,"Knurled sleeve with hex head bolt, some with washer and nut attached; about 2""-3"" long; diameter not confirmed; Moved from H5"
+H,4,"Stainless steel sleeve anchors, bagged",Hardware,Concrete anchors,1 bag (~4),Zip bag; about 4 anchors visible; same style as the loose ones; Moved from H5
+H,4,"Sleeve anchors (hex bolt type), zinc/steel",Hardware,Concrete anchors,~5,"About 2""-5"" long; one marked 3/8 (likely 3/8""); some with washer attached; includes 2 long dark ones along the left edge and 2 shorter zinc ones at the bottom; Moved from H6"
 H,7,"Flare fittings, brass/yellow zinc (male flare x male NPT, unions, adapters)",Plumbing,Plumbing & air fittings,~22,"Mix of brass, yellow-zinc and plated steel; flare ends and tapered pipe threads; several with pipe dope or tape; sizes not confirmed"
 H,7,"Brass pipe elbows, street/male-female",Plumbing,Plumbing & air fittings,~4,Left and center; brass; some with thread tape; sizes not confirmed
 H,7,Galvanized and black pipe nipples/fittings,Plumbing,Plumbing & air fittings,~4,Black pipe nipple with galvanized coupling and a galvanized nipple; sizes not confirmed
@@ -895,6 +894,7 @@ L,5,"Loose small screws, brackets and washers (in box)",Fasteners,Assorted screw
 M,1,"Black nylon cable glands (PG/M-type), small",Electrical,Cable glands,~20,Small sizes (about PG7-PG11); some marked PG; with locknuts; sizes unconfirmed
 M,1,"Black nylon cable glands (PG/M-type), medium",Electrical,Cable glands,~15,Mid-size; with locknuts; sizes unconfirmed
 M,1,"Black nylon cable glands (PG/M-type), large",Electrical,Cable glands,~8,Larger bodies (about PG21 and up); some open-bore or with no gland nut; sizes unconfirmed
+M,2,"Threaded rod/stud, gray",Hardware,Threaded rod & studs,1,"About 6"" long; no head; coarse thread; Moved from H4"
 M,2,"Threaded rod, long steel lengths",Fasteners,Threaded rod & studs,~15,"Right side; about 10""-12"" lengths, mostly dark/plain steel, a few zinc; diameter unconfirmed (looks about 3/8""-1/2"")"
 M,2,"Threaded rod/studs, zinc (bagged)",Fasteners,Threaded rod & studs,~30,Zip bags; thin zinc threaded rod and long studs; diameter and length unconfirmed; one green-printed bag mostly obscured
 M,2,"Long machine screws and studs, mixed (loose)",Fasteners,Threaded rod & studs,~40,Bottom left; zinc and rusty steel; mixed thin diameters and lengths; sizes unconfirmed

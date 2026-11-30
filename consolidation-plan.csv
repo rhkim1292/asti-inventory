@@ -45,12 +45,12 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 44,"Bolts, nuts & anchors",H2,F6,"Small hollow wall anchor, steel with orange tip",1,,75%,Toggle & molly anchors,,Done
 45,"Bolts, nuts & anchors",H2,H1,"Wedge anchors (expansion bolts), zinc/steel, with nuts",~9,,35%,,Wedge anchors together,Done
 46,"Bolts, nuts & anchors",H2,N1,White plastic wall anchors (ribbed),~5,Yes,80%,,,Done
-47,"Bolts, nuts & anchors",H4,H1,"Wedge anchors, zinc/steel, long",~3,,35%,,,
-48,"Bolts, nuts & anchors",H4,H5,"Sleeve anchors, zinc (hex head bolt type) | Sleeve anchor bodies (sleeves only), zinc | Yellow-zinc sleeve anchors (with nut and washer) | Dark expansion anchor with hex head",~5 | ~5 | 2 | 1,,20%,,Sleeve anchors together,
-49,"Bolts, nuts & anchors",H4,M2,"Hex head bolts/studs, long, zinc and black | Threaded rod/stud, gray",~3 | 1,,80%,,,
-50,"Bolts, nuts & anchors",H4,N1,"Frame/nail-in style anchor, countersunk head",1,Yes,80%,,,
-51,"Bolts, nuts & anchors",H6,E5,"Yellow-zinc hex bolt | Flat washers, zinc/steel | Hex nuts, zinc",1 | 2 | 2,,55%,,,
-52,"Bolts, nuts & anchors",H6,H5,"Sleeve anchors (hex bolt type), zinc/steel",~5,Yes,20%,Sleeve anchors,,
+47,"Bolts, nuts & anchors",H4,H1,"Wedge anchors, zinc/steel, long",~3,,35%,,,Done
+48,"Bolts, nuts & anchors",H5,H4,"Stainless steel sleeve anchors (hex bolt type), loose | Stainless steel sleeve anchors, bagged",~8 | 1 bag,Yes,20%,Sleeve anchors,Changed by user: sleeve anchors stay in H4 and H5/H6 sleeve anchors go to H4 instead,Done
+49,"Bolts, nuts & anchors",H4,M2,"Threaded rod/stud, gray",1,,80%,,User moved the hex head bolts/studs row to F7 instead of M2,Done
+50,"Bolts, nuts & anchors",H4,N1,"Frame/nail-in style anchor, countersunk head",1,,80%,,"H4 stays as the sleeve anchor bin, so it is not emptied",
+51,"Bolts, nuts & anchors",H6,E5,"Yellow-zinc hex bolt | Flat washers, zinc/steel | Hex nuts, zinc",1 | 2 | 2,,55%,,,Done
+52,"Bolts, nuts & anchors",H6,H4,"Sleeve anchors (hex bolt type), zinc/steel",~5,Yes,20%,,Changed by user: sleeve anchors go to H4 instead of H5,Done
 53,"Bolts, nuts & anchors",J1,I1,"Steel spring clips (snap-on retainer clips), loose | Steel spring clips, bagged",~20 | 1 bag (~30),Yes,50%,"Pins, clips & U-bolts",Spring clips join the pins & clips,
 54,"Bolts, nuts & anchors",J7,H11,"Screw-in threaded inserts, zinc (hex socket drive) | 4-prong T-nuts, zinc",~10 | 3,Yes,65%,,T-nuts & inserts join H11,
 55,"Bolts, nuts & anchors",K12,J10,Bent aluminum angle piece,1,,95%,,,

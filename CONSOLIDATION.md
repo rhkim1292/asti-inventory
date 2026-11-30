@@ -35,25 +35,25 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 39 done, 7 skipped, 31 to go (of 77)
-- **Bins emptied by consolidation:** 11 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2)
-- **Empty bins in the shop now:** 48 of 223
+- **Steps:** 44 done, 7 skipped, 26 to go (of 77)
+- **Bins emptied by consolidation:** 13 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6)
+- **Empty bins in the shop now:** 50 of 223
 
 **Still to do, by group:**
 
-- Bolts, nuts & anchors: steps 47-67
+- Bolts, nuts & anchors: steps 50, 53-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 47: H4 → H1: Wedge anchors, zinc/steel, long
-- Step 48: H4 → H5: Sleeve anchors, zinc (hex head bolt type); Sleeve anchor bodies (sl...
-- Step 49: H4 → M2: Hex head bolts/studs, long, zinc and black; Threaded rod/stud, gray
 - Step 50: H4 → N1: Frame/nail-in style anchor, countersunk head
-- Step 51: H6 → E5: Yellow-zinc hex bolt; Flat washers, zinc/steel; Hex nuts, zinc
-- Step 52: H6 → H5: Sleeve anchors (hex bolt type), zinc/steel
 - Step 53: J1 → I1: Steel spring clips (snap-on retainer clips), loose; Steel spring cl...
 - Step 54: J7 → H11: Screw-in threaded inserts, zinc (hex socket drive); 4-prong T-nuts,...
+- Step 55: K12 → J10: Bent aluminum angle piece
+- Step 56: K12 → Q6: White aluminum blind rivets, #42 (bagged); Black blind rivets (plas... (check fit)
+- Step 57: O5 → A15: Stainless worm-gear hose clamps, small to medium (check fit)
+- Step 58: O6 → F7: Long hex head bolts, zinc (partially threaded); Short hex head bolt... (check fit)
+- Step 59: O6 → H12: Black rubber grommets
 
 **Skipped:**
 
