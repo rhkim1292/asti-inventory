@@ -468,8 +468,6 @@ F,1,Hex head screws (scattered),Fasteners,Assorted screws,~8,Loose in the middle
 F,1,"Hex head sheet metal / self-tapping screws, zinc",Fasteners,Sheet metal screws,~30,"Scattered; mixed lengths about 1-2""; slotted hex washer heads"
 F,1,Black hex screws (not self-tapping),Fasteners,Hex screws,~3,"Per user: normal hex screws, not self-tapping"
 F,1,Hex screw with red washer (not self-tapping),Fasteners,Hex screws,1,"Per user: normal hex screw, not self-tapping; red washer or sealing washer"
-F,1,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed
-F,1,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached
 F,2,"Finish nails, steel, mixed",Fasteners,Nails,~40,"Top left compartment; about 2-3"" long; small heads"
 F,2,"Ring shank / brad nails, steel and brass-toned",Fasteners,Nails,~120,"Top right compartment; about 1.5-2"" long; some brass-colored"
 F,2,"Dark steel nails, long, small head",Fasteners,Nails,~15,"Second row left; about 3"" long"
@@ -968,6 +966,8 @@ O,10,"Hex nuts, brass/yellow zinc",Fasteners,Hex nuts,~4,Loose; sizes unconfirme
 O,10,"Hex nuts, black/plain steel",Fasteners,Hex nuts,~3,Loose; sizes unconfirmed
 O,10,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed"
 O,10,"Small self-tapping screws, loose",Fasteners,Sheet metal screws,~4,Includes black and zinc; sizes unconfirmed
+O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
+O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
 O,11,"Adhesive cable clips, dirty/older bag",Electrical,Cable clips & mounts,~40,Top right; dirty bag of the same style; count not visible
 O,11,Adhesive cable clips with 3M foam backing (small bag),Electrical,Cable clips & mounts,~15,Bottom left; white 3M foam adhesive pads; count estimated

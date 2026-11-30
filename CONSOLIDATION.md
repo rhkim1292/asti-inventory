@@ -35,19 +35,18 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 24 done, 7 skipped, 46 to go (of 77)
+- **Steps:** 25 done, 7 skipped, 45 to go (of 77)
 - **Bins emptied by consolidation:** 5 of 26 (A6, B3, B13, H10, C9)
 - **Empty bins in the shop now:** 42 of 223
 
 **Still to do, by group:**
 
-- Screws & nails: steps 32-41
+- Screws & nails: steps 33-41
 - Bolts, nuts & anchors: steps 42-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 32: F1 → O11: Metal cable staples/clips; White plastic cable clips with nails
 - Step 33: F4 → I8: Black drywall screws
 - Step 34: G5 → C7: Black and dark steel screws, short; Wood screws, steel/black, mediu...
 - Step 35: I7 → I8: Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)...
@@ -55,6 +54,7 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 37: J6 → G13: Truss head machine screws, zinc; Long slotted round head machine sc...
 - Step 38: J6 → J3: Self-drilling/self-tapping hex head screws
 - Step 39: J6 → P4: Carriage bolt
+- Step 40: J6 → P11: Galvanized hex head lag/concrete screw
 
 **Skipped:**
 

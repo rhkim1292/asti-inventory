@@ -30,7 +30,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 29,Screws & nails,F1,C14,"Hex head lag screw, zinc",1,,50%,,,Done
 30,Screws & nails,F1,I8,"Long flat head and wood screws, zinc",~8,,35%,,,Done
 31,Screws & nails,F1,J3,Black screws | Screw with red washer,~3 | 1,,30%,,"Skipped: User left them in F1; they are normal hex screws, not self-tapping",Skipped
-32,Screws & nails,F1,O11,Metal cable staples/clips | White plastic cable clips with nails,~6 | ~3,,90%,,F1 is no longer emptied (keeps hex sheet metal screws),
+32,Screws & nails,F1,O11,Metal cable staples/clips | White plastic cable clips with nails,~6 | ~3,,90%,,F1 is no longer emptied (keeps hex sheet metal screws),Done
 33,Screws & nails,F4,I8,Black drywall screws,4,,35%,,,
 34,Screws & nails,G5,C7,"Black and dark steel screws, short | Wood screws, steel/black, medium to long | Zinc screws | Gold/yellow coated screw | Long machine screw, zinc",~30 | ~20 | ~8 | 1 | 1,Yes,85%,,Bag them; loose wood screws join C7,
 35,Screws & nails,I7,I8,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head) | Wood and drywall screws, long | Wood screws, yellow zinc and black, mixed | Black phosphate drywall screws, short | Yellow zinc wood screw | Flat washer, zinc",~45 | ~3 | ~40 | ~400 | 1 | 1,Yes,35%,Wood & drywall screws,Into I8's empty compartments; I8 becomes wood & drywall screws,
