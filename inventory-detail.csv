@@ -289,7 +289,6 @@ C,12,Brass closet (toilet) bolts with flat plates,Fasteners,Plumbing & air fitti
 C,12,"Brass bolts (loose, long)",Fasteners,Hex bolts,~5,"Machine thread; some with flat heads; 2-3"" long"
 C,12,Brass hex nuts,Fasteners,Hex nuts,~6,Loose; mixed with the bolts
 C,12,Black rubber washers,Hardware,Grommets & rubber,3,Large flat rubber washers
-C,12,Rubber toggle-style hollow wall anchors,Fasteners,Toggle & hollow-wall anchors,2,"Black rubber body; with metal plate, for hollow doors or walls"
 C,12,Carriage bolts (zinc/stainless),Fasteners,Carriage bolts,~3,Round head; includes one long stainless
 C,12,Bolt with washers and hex nut,Fasteners,Hex bolts,1,Center; large stacked washers
 C,12,Machine bolt with nut,Fasteners,Hex bolts,1,Right side; stainless-look
@@ -492,6 +491,7 @@ F,5,"Hollow wall anchors (Molly-style), zinc",Hardware,Toggle & hollow-wall anch
 F,5,"Hollow wall anchor, black",Hardware,Toggle & hollow-wall anchors,1,Dark/black finish; left edge; likely a Molly-style anchor
 F,5,Snap-toggle style anchors (nylon strap with metal toggle and bolt),Hardware,Toggle & hollow-wall anchors,2,White nylon channel with metal toggle bar and machine screw; sizes not confirmed
 F,5,Machine screw with hex nut,Fasteners,Machine screws,1,"Zinc; about 2"" long; center"
+F,6,Rubber toggle-style hollow wall anchors,Fasteners,Toggle & hollow-wall anchors,2,"Black rubber body; with metal plate, for hollow doors or walls; Moved from C12"
 F,6,"Spring toggle bolts, zinc",Hardware,Toggle & hollow-wall anchors,~30,"Top compartment; spring-wing toggles with machine screws about 2-4"" long; sizes not confirmed"
 F,6,"Spring toggle bolts, zinc and yellow zinc",Hardware,Toggle & hollow-wall anchors,~35,Bottom compartment; spring-wing toggles with machine screws; some yellow zinc or rusty; a few channel-style toggles; sizes not confirmed
 F,6,Loose machine screws,Fasteners,Machine screws,~15,"Both compartments; zinc, some black; about 2-4"" long; round/pan heads"

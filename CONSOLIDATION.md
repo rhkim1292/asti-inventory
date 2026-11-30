@@ -33,21 +33,20 @@ Always `git pull` first, then commit and push after each update.
 
 ## Progress
 <!-- progress:start -->
-_Last updated 2026-11-24 by consolidate.py. Do not edit this section by hand._
+_Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 20 done, 5 skipped, 52 to go (of 77)
+- **Steps:** 21 done, 5 skipped, 51 to go (of 77)
 - **Bins emptied by consolidation:** 5 of 26 (A6, B3, B13, H10, C9)
 - **Empty bins in the shop now:** 42 of 223
 
 **Still to do, by group:**
 
-- Screws & nails: steps 25-27, 29-41
+- Screws & nails: steps 26-27, 29-41
 - Bolts, nuts & anchors: steps 42-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 25: C12 → F6: Rubber toggle-style hollow wall anchors
 - Step 26: C12 → P4: Carriage bolts (zinc/stainless)
 - Step 27: C14 → P11: Concrete/masonry screws with blue coating
 - Step 29: F1 → C14: Hex head lag screw, zinc
@@ -55,6 +54,7 @@ _Last updated 2026-11-24 by consolidate.py. Do not edit this section by hand._
 - Step 31: F1 → J3: Black screws; Screw with red washer
 - Step 32: F1 → O11: Metal cable staples/clips; White plastic cable clips with nails
 - Step 33: F4 → I8: Black drywall screws
+- Step 34: G5 → C7: Black and dark steel screws, short; Wood screws, steel/black, mediu...
 
 **Skipped:**
 

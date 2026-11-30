@@ -23,7 +23,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 22,Tools,B17,B10,Blue painter's tape,1,,50%,,"Skipped: B17 had no blue painter's tape, just a piece of tape holding two metal pieces together; row removed",Skipped
 23,Tools,H10,B2,"Magnet pieces (broken, ceramic/ferrite style)",2,Yes,10%,Misc & oddballs,B2 is the misc/oddball bin (acrylic strips + magnets),Done
 24,Screws & nails,C9,C10,"Flat head self-drilling screws (zinc, Phillips)",~25,,60%,,User wants C10 to hold only flat self-tapping screws; hex screws go to F1 (step 28),Done
-25,Screws & nails,C12,F6,Rubber toggle-style hollow wall anchors,2,,75%,,,
+25,Screws & nails,C12,F6,Rubber toggle-style hollow wall anchors,2,,75%,,,Done
 26,Screws & nails,C12,P4,Carriage bolts (zinc/stainless),~3,,60%,,,
 27,Screws & nails,C14,P11,Concrete/masonry screws with blue coating,1,,85%,,,
 28,Screws & nails,C9,F1,Hex washer head sheet metal screws (zinc) | Hex head screws (scattered),~60 | ~8,Yes,60%,Hex sheet metal screws,Changed by user: hex screws go to F1 instead of F1 sending its hex screws to C10; F1 becomes the hex sheet metal screw bin,Done
