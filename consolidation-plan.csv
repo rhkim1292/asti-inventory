@@ -34,7 +34,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 33,Screws & nails,F4,I8,Black drywall screws,4,,35%,,,Done
 34,Screws & nails,G5,C7,"Black and dark steel screws, short | Wood screws, steel/black, medium to long | Zinc screws | Gold/yellow coated screw | Long machine screw, zinc",~30 | ~20 | ~8 | 1 | 1,Yes,85%,,Bag them; loose wood screws join C7,Done
 35,Screws & nails,I7,I8,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head) | Wood and drywall screws, long | Wood screws, yellow zinc and black, mixed | Black phosphate drywall screws, short | Yellow zinc wood screw | Flat washer, zinc",~45 | ~3 | ~40 | ~400 | 1 | 1,Yes,35%,Wood & drywall screws,Into I8's empty compartments; I8 becomes wood & drywall screws,Done
-36,Screws & nails,J6,F10,"Short hex head bolt, galvanized",~1,,45%,,,
+36,Screws & nails,J6,F10,"Short hex head bolt, galvanized",~1,,45%,,,Done
 37,Screws & nails,J6,G13,"Truss head machine screws, zinc | Long slotted round head machine screw, zinc",~4 | ~1,,60%,Machine screws & metric kit,,
 38,Screws & nails,J6,J3,Self-drilling/self-tapping hex head screws,~6,,30%,Black & assorted screws,,
 39,Screws & nails,J6,P4,Carriage bolt,~1,,60%,,,

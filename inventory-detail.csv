@@ -514,6 +514,7 @@ F,9,"Hex nut, zinc",Fasteners,Hex nuts,1,Bottom right
 F,10,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
 F,10,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
 F,10,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
+F,10,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
 F,11,"Hex head bolts, long, yellow zinc",Fasteners,Hex bolts,~6,"About 7""-9"" long; thick shank; grade marking not readable; sizes not confirmed"
 F,11,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~5,"About 7""-10"" long; includes 2 long threaded zinc bolts at right"
 F,11,"Hex head bolts, medium, zinc/gray",Fasteners,Hex bolts,~25,"About 2""-4"" long; some rusty or dark; some yellow zinc; sizes not confirmed"
@@ -794,7 +795,6 @@ J,6,Carriage bolt,Fasteners,Carriage bolts,~1,Threadlock/dye on threads; size un
 J,6,"Truss head machine screws, zinc",Fasteners,Machine screws,~4,"Mixed lengths, roughly 1""-2""; sizes unconfirmed"
 J,6,"Long slotted round head machine screw, zinc",Fasteners,Machine screws,~1,"Roughly 4"" long; size unconfirmed"
 J,6,Self-drilling/self-tapping hex head screws,Fasteners,Self-drilling screws,~6,"Mixed lengths, some rusty; sizes unconfirmed"
-J,6,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed
 J,7,"Screw-in threaded inserts, zinc (hex socket drive)",Hardware,Specialty nuts & inserts,~10,Wood inserts for threaded fasteners; thread size and length unconfirmed
 J,7,"4-prong T-nuts, zinc",Hardware,Specialty nuts & inserts,3,Thread size unconfirmed
 J,8,Tan wire connectors (twist-on wire nuts),Electrical,Wire connectors,~250,Top compartment; some dirty; size unconfirmed (tan is typically the smallest size)
