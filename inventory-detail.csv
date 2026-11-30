@@ -309,6 +309,7 @@ C,14,Gray flat head structural screws,Fasteners,Assorted screws,~8,"Right side; 
 C,14,Large flat washers,Fasteners,Washers,~5,"Zinc and dark galvanized; 1.5-2"" OD"
 C,14,Large mushroom-head fender washer,Fasteners,Washers,1,"Left, on a bolt"
 C,14,Cam-style hold-down clamp/bracket,Hardware,Brackets & plates,1,"Bottom center; zinc, with a washer and bolt"
+C,14,"Hex head lag screw, zinc",Fasteners,Lag screws,1,"Right side; long, about 4-5""; Moved from F1"
 C,15,Threaded rod hanger screws (wood screw with coupling nut),Fasteners,Threaded rod & studs,~120,"Zinc; wood-screw thread one end, hex coupling nut on the other; drawer label reads ""Hanger"""
 C,15,"Drop-in expansion anchors (slotted, zinc)",Fasteners,Concrete anchors,~100,Slotted cylindrical anchors for concrete; sizes not visible
 C,15,Long hex coupling nuts / rod couplers,Fasteners,Threaded rod & studs,~8,Long square-body zinc couplers; right side
@@ -465,8 +466,6 @@ E,17,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground c
 F,1,Hex washer head sheet metal screws (zinc),Fasteners,Sheet metal screws,~60,"Left side; slotted hex heads; roughly 3/4-1.25"" long; a few rusty; Moved from C9"
 F,1,Hex head screws (scattered),Fasteners,Assorted screws,~8,Loose in the middle of the bin; Moved from C9
 F,1,"Hex head sheet metal / self-tapping screws, zinc",Fasteners,Sheet metal screws,~30,"Scattered; mixed lengths about 1-2""; slotted hex washer heads"
-F,1,"Long flat head and wood screws, zinc",Fasteners,Wood screws,~8,"Right side; about 3-5"" long; coarse thread"
-F,1,"Hex head lag screw, zinc",Fasteners,Lag screws,1,"Right side; long, about 4-5"""
 F,1,Black screws,Fasteners,Assorted screws,~3,Right edge; partly cut off at the edge of the photo
 F,1,Screw with red washer,Fasteners,Assorted screws,1,Center; red washer or sealing washer
 F,1,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed
@@ -749,6 +748,7 @@ I,7,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middl
 I,7,"Black phosphate drywall screws, short",Fasteners,Drywall screws,~400,"Bottom right compartment; about 1-1/4"" to 1-5/8"" long; bugle head, Phillips"
 I,7,Yellow zinc wood screw,Fasteners,Wood screws,1,"Bottom left compartment; about 1-1/2"" long"
 I,7,"Flat washer, zinc",Fasteners,Washers,1,Bottom left compartment; large
+I,8,"Long flat head and wood screws, zinc",Fasteners,Wood screws,~8,"Right side; about 3-5"" long; coarse thread; Moved from F1"
 I,8,"Black phosphate drywall screws, 3"" (top left)",Fasteners,Drywall screws,~200,"Top left compartment; about 3"" long; bugle head, Phillips; label on tray reads DRYWALL SCREWS 3"""
 I,8,"Black phosphate drywall screws, 3"" (top right)",Fasteners,Drywall screws,~150,"Top right compartment; about 3"" long; bugle head, Phillips"
 I,8,"Stainless flat head screws, long",Fasteners,Assorted screws,2,"Right side, middle compartment; about 2""-2-1/2"" long; coarse thread"

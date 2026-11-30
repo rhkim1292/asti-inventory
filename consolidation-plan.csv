@@ -27,8 +27,8 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 26,Screws & nails,C12,P4,Carriage bolts (zinc/stainless),~3,,60%,,"Skipped: C12 has no true carriage bolts; the rows were flat-head bolts (18) and one hanger bolt, which stay in C12",Skipped
 27,Screws & nails,C14,P11,Concrete/masonry screws with blue coating,1,,85%,,,Done
 28,Screws & nails,C9,F1,Hex washer head sheet metal screws (zinc) | Hex head screws (scattered),~60 | ~8,Yes,60%,Hex sheet metal screws,Changed by user: hex screws go to F1 instead of F1 sending its hex screws to C10; F1 becomes the hex sheet metal screw bin,Done
-29,Screws & nails,F1,C14,"Hex head lag screw, zinc",1,,50%,,,
-30,Screws & nails,F1,I8,"Long flat head and wood screws, zinc",~8,,35%,,,
+29,Screws & nails,F1,C14,"Hex head lag screw, zinc",1,,50%,,,Done
+30,Screws & nails,F1,I8,"Long flat head and wood screws, zinc",~8,,35%,,,Done
 31,Screws & nails,F1,J3,Black screws | Screw with red washer,~3 | 1,,30%,,,
 32,Screws & nails,F1,O11,Metal cable staples/clips | White plastic cable clips with nails,~6 | ~3,,90%,,F1 is no longer emptied (keeps hex sheet metal screws),
 33,Screws & nails,F4,I8,Black drywall screws,4,,35%,,,
