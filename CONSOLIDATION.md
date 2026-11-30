@@ -35,18 +35,17 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 45 done, 8 skipped, 24 to go (of 77)
-- **Bins emptied by consolidation:** 14 of 26 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1)
+- **Steps:** 46 done, 8 skipped, 23 to go (of 77)
+- **Bins emptied by consolidation:** 14 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1)
 - **Empty bins in the shop now:** 51 of 223
 
 **Still to do, by group:**
 
-- Bolts, nuts & anchors: steps 54-67
+- Bolts, nuts & anchors: steps 55-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 54: J7 → H11: Screw-in threaded inserts, zinc (hex socket drive); 4-prong T-nuts,...
 - Step 55: K12 → J10: Bent aluminum angle piece
 - Step 56: K12 → Q6: White aluminum blind rivets, #42 (bagged); Black blind rivets (plas... (check fit)
 - Step 57: O5 → A15: Stainless worm-gear hose clamps, small to medium (check fit)
@@ -54,6 +53,7 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 59: O6 → H12: Black rubber grommets
 - Step 60: O8 → F10: Hex head cap screws, zinc, short; Hex head cap screws and hex nut, ...
 - Step 61: O10 → C10: Small self-tapping screws, loose
+- Step 62: O10 → E5: Hex nuts, brass/yellow zinc; Hex nuts, black/plain steel
 
 **Skipped:**
 

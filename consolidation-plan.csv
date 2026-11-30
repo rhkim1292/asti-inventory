@@ -52,7 +52,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 51,"Bolts, nuts & anchors",H6,E5,"Yellow-zinc hex bolt | Flat washers, zinc/steel | Hex nuts, zinc",1 | 2 | 2,,55%,,,Done
 52,"Bolts, nuts & anchors",H6,H4,"Sleeve anchors (hex bolt type), zinc/steel",~5,Yes,20%,,Changed by user: sleeve anchors go to H4 instead of H5,Done
 53,"Bolts, nuts & anchors",J1,I1,"Steel spring clips (snap-on retainer clips), loose | Steel spring clips, bagged",~20 | 1 bag (~30),Yes,50%,"Pins, clips & U-bolts",Spring clips join the pins & clips,Done
-54,"Bolts, nuts & anchors",J7,H11,"Screw-in threaded inserts, zinc (hex socket drive) | 4-prong T-nuts, zinc",~10 | 3,Yes,65%,,T-nuts & inserts join H11,
+54,"Bolts, nuts & anchors",J7,K4,"4-prong T-nuts, zinc",3,,65%,,"User put the T-nuts in K4 and kept the threaded inserts in J7, so J7 is not emptied",Done
 55,"Bolts, nuts & anchors",K12,J10,Bent aluminum angle piece,1,,95%,,,
 56,"Bolts, nuts & anchors",K12,Q6,"White aluminum blind rivets, #42 (bagged) | Black blind rivets (plastic box) | Aluminum blind rivets, small (bagged) | Loose blind rivet",~1000 | ~400 | ~60 | ~1,Yes,55%,,Rivets together; check fit,
 57,"Bolts, nuts & anchors",O5,A15,"Stainless worm-gear hose clamps, small to medium",~11,Yes,75%,,Hose clamps together; check fit,

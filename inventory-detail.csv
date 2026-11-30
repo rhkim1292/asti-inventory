@@ -795,7 +795,6 @@ J,5,Yellow insulated ring terminals (12-10 AWG),Electrical,Crimp terminals,~4,"R
 J,5,Red insulated butt connectors,Electrical,Crimp terminals,~5,Middle and left-middle compartments; long red barrel
 J,5,Blue insulated quick-disconnect/flag terminals,Electrical,Crimp terminals,~3,Center-lower compartment; blue female spade-style; sizes not confirmed
 J,7,"Screw-in threaded inserts, zinc (hex socket drive)",Hardware,Specialty nuts & inserts,~10,Wood inserts for threaded fasteners; thread size and length unconfirmed
-J,7,"4-prong T-nuts, zinc",Hardware,Specialty nuts & inserts,3,Thread size unconfirmed
 J,8,Tan wire connectors (twist-on wire nuts),Electrical,Wire connectors,~250,Top compartment; some dirty; size unconfirmed (tan is typically the smallest size)
 J,8,Red wire connectors (twist-on wire nuts),Electrical,Wire connectors,~300,"Bottom compartment; some winged, some faded/pinkish; one yellow connector mixed in; size unconfirmed"
 J,10,Large aluminum/galvanized angle pieces,Hardware,Brackets & plates,~4,Long L-shaped angle stock/brackets at top; sizes unconfirmed
@@ -826,6 +825,7 @@ K,1,Black Phillips machine screws,Fasteners,Machine screws,~3,Bottom right compa
 K,1,"Serrated flange nuts, zinc",Fasteners,Specialty nuts & inserts,~60,Bottom right compartment; sizes unconfirmed
 K,1,Brass/gold-colored hex nuts,Fasteners,Hex nuts,~50,Bottom right compartment; sizes unconfirmed
 K,1,Small stainless nuts (bagged),Fasteners,Hex nuts,~150,Bottom right compartment; in a plastic bag; tiny size unconfirmed
+K,4,"4-prong T-nuts, zinc",Hardware,Specialty nuts & inserts,3,Thread size unconfirmed; Moved from J7
 K,4,"Assorted screws (self-tapping, hex washer head, wood, concrete)",Fasteners,Assorted screws,~300,"Top compartment; mixed lengths and types, dirty/rusty; sizes unconfirmed; also a few black plastic clips, one large round-head bolt and one hex bolt mixed in"
 K,4,"Hex nuts and small nuts, zinc/steel",Fasteners,Hex nuts,~12,Middle left compartment; sizes unconfirmed
 K,4,4-prong T-nut,Hardware,Specialty nuts & inserts,1,Middle left compartment; thread size unconfirmed
