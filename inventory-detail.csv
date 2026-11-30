@@ -315,6 +315,7 @@ C,14,Large flat washers,Fasteners,Washers,~5,"Zinc and dark galvanized; 1.5-2"" 
 C,14,Large mushroom-head fender washer,Fasteners,Washers,1,"Left, on a bolt"
 C,14,Cam-style hold-down clamp/bracket,Hardware,Brackets & plates,1,"Bottom center; zinc, with a washer and bolt"
 C,14,"Hex head lag screw, zinc",Fasteners,Lag screws,1,"Right side; long, about 4-5""; Moved from F1"
+C,14,Galvanized hex head lag/concrete screw,Fasteners,Concrete screws,~1,Left side of bottom compartment; size unconfirmed; Moved from J6
 C,15,Threaded rod hanger screws (wood screw with coupling nut),Fasteners,Threaded rod & studs,~120,"Zinc; wood-screw thread one end, hex coupling nut on the other; drawer label reads ""Hanger"""
 C,15,"Drop-in expansion anchors (slotted, zinc)",Fasteners,Concrete anchors,~100,Slotted cylindrical anchors for concrete; sizes not visible
 C,15,Long hex coupling nuts / rod couplers,Fasteners,Threaded rod & studs,~8,Long square-body zinc couplers; right side
@@ -617,6 +618,8 @@ G,13,M6x25 hex head combination screws,Fasteners,Machine screws,5,Hex head combo
 G,13,"Zinc flat head Phillips machine screws, long (loose)",Fasteners,Machine screws,~80,"Bottom of tray; about 1-1/2"" to 4"" long; thin gauge (about #6 or #8); sizes not confirmed"
 G,13,"Zinc flat head Phillips machine screws, assorted (small hinged organizer)",Fasteners,Machine screws,~220,"Top right; 6-compartment case; sorted by length from about 1"" to 2-1/2""; counts approximate"
 G,13,"Slotted flat head machine screws, zinc and white-coated (12-compartment organizer)",Fasteners,Machine screws,~40,"Top left; mostly empty; about 1"" to 1-1/2"" long; some white-coated; scattered across compartments"
+G,13,"Truss head machine screws, zinc",Fasteners,Machine screws,~4,"Mixed lengths, roughly 1""-2""; sizes unconfirmed; Moved from J6"
+G,13,"Long slotted round head machine screw, zinc",Fasteners,Machine screws,~1,"Roughly 4"" long; size unconfirmed; Moved from J6"
 G,14,"Everbilt zinc toggle bolts, 3/16"" x 4"" (pack)",Hardware,Toggle & hollow-wall anchors,1 pack,Item 125 500; 15 pk; opened/partly full; Crown Bolt
 G,14,"Everbilt zinc toggle bolts, 1/4"" x 4"" (pack)",Hardware,Toggle & hollow-wall anchors,1 pack,Item 113 745; 10 pk; Crown Bolt; sealed or mostly full
 G,14,"Spring toggle bolt wings (channel type), zinc, loose",Hardware,Toggle & hollow-wall anchors,~25,"Folding-wing toggles, many without screws; sizes about 1/8""-1/4""; some marked 1/4"
@@ -784,17 +787,13 @@ J,2,"Grip-Rite plastic cap nails (orange caps), ring shank",Fasteners,Nails,~500
 J,3,Black flat head self-drilling screws (Phillips),Fasteners,Self-drilling screws,~500,"Bottom left compartment; black oxide; about 3/4"" to 1"" long; sizes not confirmed"
 J,3,"Black machine screws, truss/pan head (Phillips), long",Fasteners,Machine screws,~45,"Bottom right compartment; about 1"" to 2"" long; black oxide; sizes not confirmed (looks like #10 or 1/4"")"
 J,3,Black socket head cap screw,Fasteners,Socket head screws,1,"Bottom right compartment; about 1"" long; mixed in with the machine screws"
+J,3,Self-drilling/self-tapping hex head screws,Fasteners,Self-drilling screws,~6,"Mixed lengths, some rusty; sizes unconfirmed; Moved from J6"
 J,5,Red insulated spade/fork terminals (22-18 AWG),Electrical,Crimp terminals,~15,"Spread across top-row and middle compartments; red vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
 J,5,Blue insulated spade/fork terminals (16-14 AWG),Electrical,Crimp terminals,~15,"Spread across top-row, middle and lower-left compartments; blue vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
 J,5,"Insulated ring terminals, red and blue",Electrical,Crimp terminals,~8,Middle and right compartments; ring tongues; stud sizes not confirmed
 J,5,Yellow insulated ring terminals (12-10 AWG),Electrical,Crimp terminals,~4,"Right compartments; yellow vinyl insulation; AWG range inferred from standard color coding, not printed"
 J,5,Red insulated butt connectors,Electrical,Crimp terminals,~5,Middle and left-middle compartments; long red barrel
 J,5,Blue insulated quick-disconnect/flag terminals,Electrical,Crimp terminals,~3,Center-lower compartment; blue female spade-style; sizes not confirmed
-J,6,Galvanized hex head lag/concrete screw,Fasteners,Concrete screws,~1,Left side of bottom compartment; size unconfirmed
-J,6,Carriage bolt,Fasteners,Carriage bolts,~1,Threadlock/dye on threads; size unconfirmed
-J,6,"Truss head machine screws, zinc",Fasteners,Machine screws,~4,"Mixed lengths, roughly 1""-2""; sizes unconfirmed"
-J,6,"Long slotted round head machine screw, zinc",Fasteners,Machine screws,~1,"Roughly 4"" long; size unconfirmed"
-J,6,Self-drilling/self-tapping hex head screws,Fasteners,Self-drilling screws,~6,"Mixed lengths, some rusty; sizes unconfirmed"
 J,7,"Screw-in threaded inserts, zinc (hex socket drive)",Hardware,Specialty nuts & inserts,~10,Wood inserts for threaded fasteners; thread size and length unconfirmed
 J,7,"4-prong T-nuts, zinc",Hardware,Specialty nuts & inserts,3,Thread size unconfirmed
 J,8,Tan wire connectors (twist-on wire nuts),Electrical,Wire connectors,~250,Top compartment; some dirty; size unconfirmed (tan is typically the smallest size)
@@ -979,6 +978,7 @@ P,2,"Insulated cable staples, yellow-coated",Fasteners,Staples,~60,Top right com
 P,2,"Fence/cable staples, gray, medium (rusty)",Fasteners,Staples,~200,"Middle compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
 P,2,"Fence/cable staples, gray, small (rusty)",Fasteners,Staples,~80,"Bottom left compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
 P,2,Galvanized conduit/pipe straps and nail-in clips,Hardware,Pins & clips,~25,Bottom right compartment; stamped galvanized steel straps; type and size unconfirmed
+P,4,Carriage bolt,Fasteners,Carriage bolts,~1,Threadlock/dye on threads; size unconfirmed; Moved from J6
 P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~14,"Middle-left compartment; about 1"" long, looks about 1/4""; flat washers and hex nuts on bolts; sizes unconfirmed"
 P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~8,Bottom middle compartment; similar size; sizes unconfirmed
 P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~10,Bottom right compartment; similar size; sizes unconfirmed

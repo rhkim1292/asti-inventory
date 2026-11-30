@@ -35,26 +35,26 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 29 done, 7 skipped, 41 to go (of 77)
-- **Bins emptied by consolidation:** 7 of 26 (A6, B3, B13, H10, C9, G5, I7)
-- **Empty bins in the shop now:** 44 of 223
+- **Steps:** 33 done, 7 skipped, 37 to go (of 77)
+- **Bins emptied by consolidation:** 8 of 26 (A6, B3, B13, H10, C9, G5, I7, J6)
+- **Empty bins in the shop now:** 45 of 223
 
 **Still to do, by group:**
 
-- Screws & nails: steps 37-41
+- Screws & nails: steps 41
 - Bolts, nuts & anchors: steps 42-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 37: J6 → G13: Truss head machine screws, zinc; Long slotted round head machine sc...
-- Step 38: J6 → J3: Self-drilling/self-tapping hex head screws
-- Step 39: J6 → P4: Carriage bolt
-- Step 40: J6 → P11: Galvanized hex head lag/concrete screw
 - Step 41: Q5 → F4: Common/finish nails, steel (bright/black); Long nail
 - Step 42: F5 → F6: Hollow wall anchors (Molly-style), zinc; Hollow wall anchor, black;...
 - Step 43: H2 → E5: Large flat washers, zinc, stacked
 - Step 44: H2 → F6: Small hollow wall anchor, steel with orange tip
+- Step 45: H2 → H1: Wedge anchors (expansion bolts), zinc/steel, with nuts
+- Step 46: H2 → N1: White plastic wall anchors (ribbed)
+- Step 47: H4 → H1: Wedge anchors, zinc/steel, long
+- Step 48: H4 → H5: Sleeve anchors, zinc (hex head bolt type); Sleeve anchor bodies (sl...
 
 **Skipped:**
 
