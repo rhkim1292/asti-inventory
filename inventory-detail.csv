@@ -289,7 +289,8 @@ C,12,Brass closet (toilet) bolts with flat plates,Fasteners,Plumbing & air fitti
 C,12,"Brass bolts (loose, long)",Fasteners,Hex bolts,~5,"Machine thread; some with flat heads; 2-3"" long"
 C,12,Brass hex nuts,Fasteners,Hex nuts,~6,Loose; mixed with the bolts
 C,12,Black rubber washers,Hardware,Grommets & rubber,3,Large flat rubber washers
-C,12,Carriage bolts (zinc/stainless),Fasteners,Carriage bolts,~3,Round head; includes one long stainless
+C,12,Flat-head bolts (stainless and brass),Fasteners,Flat head bolts,18,"Per user: 18 flat-head bolts, not true carriage bolts; includes the long stainless one and brass fully threaded ones; may overlap with the brass bolts row (~5)"
+C,12,Hanger bolt with acorn cap nut (brass),Fasteners,Hanger bolts,1,"Per user: only round-head item in C12; machine thread on top, wood thread on tip; dome-and-hex head is a cap nut"
 C,12,Bolt with washers and hex nut,Fasteners,Hex bolts,1,Center; large stacked washers
 C,12,Machine bolt with nut,Fasteners,Hex bolts,1,Right side; stainless-look
 C,12,Lag screw,Fasteners,Lag screws,1,Wood thread; center
