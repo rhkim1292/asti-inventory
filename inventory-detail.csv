@@ -125,6 +125,7 @@ A,15,Medium hose clamps (stainless and zinc),Hose Clamps,Hose clamps,~10,Mixed f
 A,15,Small hose clamps (zinc),Hose Clamps,Hose clamps,~6,Small diameter
 A,15,Everbilt stainless steel clamps (opened bag),Hose Clamps,Hose clamps,1,SAE size 4; bag appears to be empty or nearly so
 A,15,Small spring clip/clamp,Hose Clamps,Hose clamps,1,"Unusual style on a larger clamp, right side"
+A,15,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed; Moved from O5"
 A,16,Clear plastic knobs (drawer pulls),Hardware,Knobs,~50,"Same style as the knobs on these drawer fronts; ribbed sides, recessed top"
 A,17,"Rotary rasp bits (1/4"" shank, black)",Abrasives,Abrasives,~12,"Assorted shapes: cylinder, cone, ball; coarse tooth"
 A,17,Gold-coated rasp bits,Abrasives,Abrasives,~3,Tungsten carbide grit style; tapered/cylindrical
@@ -442,6 +443,7 @@ E,5,"Large flat washers, zinc, stacked",Fasteners,Washers,~10,Bottom center; sta
 E,5,Yellow-zinc hex bolt,Fasteners,Hex bolts,1,"Left side; short, about 1-1/2"" long; gold/yellow finish; Moved from H6"
 E,5,"Flat washers, zinc/steel",Fasteners,Washers,2,Top and right side; large; sizes not confirmed; Moved from H6
 E,5,"Hex nuts, zinc",Fasteners,Hex nuts,2,Right side; sizes not confirmed; Moved from H6
+E,5,"Short hex head bolts, zinc",Fasteners,Hex bolts,~4,"Lower right; about 1""-1-1/2"" long; sizes unconfirmed; Moved from O6"
 E,6,"Flat washers, large, zinc",Fasteners,Washers,6,"Top left compartment; about 1-1/4"" OD; sizes not confirmed"
 E,6,"Nylon lock nuts, zinc and green-coated",Fasteners,Specialty nuts & inserts,~100,Top middle compartment; mix of zinc and green-coated; sizes not readable
 E,6,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Top right compartment; some nylon-insert lock nuts mixed in; sizes not readable
@@ -512,6 +514,9 @@ F,7,Hex nuts,Fasteners,Hex nuts,~8,Zinc and black; sizes not confirmed
 F,7,Flange bolts and washer-head bolts,Fasteners,Hex bolts,~6,Mixed; some with washers or flanges attached
 F,7,Wing nut,Fasteners,Specialty nuts & inserts,1,"Bottom center, zinc"
 F,7,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,~3,"About 5""-6"" long; threaded; includes 1 loose nut; Moved from H4"
+F,7,"Long hex head bolts, zinc (partially threaded)",Fasteners,Hex bolts,~40,"About 3""-4"" long; looks about 1/4"" diameter; some slightly rusty; sizes unconfirmed; Moved from O6"
+F,7,Long thin machine screw,Fasteners,Machine screws,1,"Right edge; about 4"" long; size unconfirmed; Moved from O6"
+F,7,"Hex nut, small",Fasteners,Hex nuts,1,Lower right; Moved from O6
 F,8,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~60,"Top left compartment; about 4""-5"" long; some rusty or red-painted heads; a few carriage bolts and washers mixed in; sizes not confirmed"
 F,8,"Hex bolts, galvanized, medium",Fasteners,Hex bolts,~15,"Top right compartment; about 3""-4"" long; some rusty"
 F,8,"Hex nuts, galvanized/gray",Fasteners,Hex nuts,~80,Top right compartment; some are lock nuts; sizes not confirmed
@@ -700,6 +705,7 @@ H,12,"Black rubber grommets and O-rings, bagged",Hardware,Grommets & rubber,~3 b
 H,12,"Red plastic caps/clips, bagged",Hardware,Pins & clips,2 bags,Left side; red plastic pieces; purpose unconfirmed
 H,12,Black foam block with flat plastic piece,Misc,Grommets & rubber,1,"Top left; dark foam about 3"" x 4""; likely packaging or a pad"
 H,12,Black rubber grommet,Hardware,Grommets & rubber,1,Top left; thick; loose
+H,12,Black rubber grommets,Hardware,Grommets & rubber,2,Center and upper right; short black rubber bushings; Moved from O6
 H,13,"Diamond continuous-rim blade, about 7""",Blades,Blades,1,Left; rusty center; yellow warning sticker; square-with-round arbor; used
 H,13,Red diamond sharpening/honing tools,Hand Tools,Hand Tools,~8,Red plastic/metal; includes 1 folding two-bar sharpener marked DMT (partly readable) and several flat red paddles/plates; some with small diamond tips
 H,13,Wood-handled carving/knife tool,Knives,Knives,1,Light wood handle; small steel blade tip
@@ -944,12 +950,6 @@ O,2,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknow
 O,2,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
 O,2,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
 O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-O,5,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed"
-O,6,"Long hex head bolts, zinc (partially threaded)",Fasteners,Hex bolts,~40,"About 3""-4"" long; looks about 1/4"" diameter; some slightly rusty; sizes unconfirmed"
-O,6,"Short hex head bolts, zinc",Fasteners,Hex bolts,~4,"Lower right; about 1""-1-1/2"" long; sizes unconfirmed"
-O,6,Long thin machine screw,Fasteners,Machine screws,1,"Right edge; about 4"" long; size unconfirmed"
-O,6,"Hex nut, small",Fasteners,Hex nuts,1,Lower right
-O,6,Black rubber grommets,Hardware,Grommets & rubber,2,Center and upper right; short black rubber bushings
 O,8,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed"
 O,8,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed"
 O,9,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed
