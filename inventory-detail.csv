@@ -739,12 +739,12 @@ I,6,Black oxide socket head cap screws,Fasteners,Socket head screws,~6,"Bottom l
 I,6,Black oxide hex nuts,Fasteners,Hex nuts,~8,Bottom left compartment; small; sizes not confirmed
 I,6,Black oxide flat washers,Fasteners,Washers,~10,Bottom left compartment; sizes not confirmed
 I,6,Black rubber washer/grommet,Hardware,Grommets & rubber,1,"Bottom left compartment, top edge; thick; small"
-I,7,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)",Fasteners,Wood screws,~45,"Top left compartment; about 1-1/2"" to 3"" long; a few black"
-I,7,"Wood and drywall screws, long",Fasteners,Drywall screws,~3,"Top right compartment; about 3"" to 3-1/2"" long; 1 yellow zinc and 2 black"
-I,7,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middle right compartment; about 2"" to 3"" long; flat/bugle heads; some star drive"
-I,7,"Black phosphate drywall screws, short",Fasteners,Drywall screws,~400,"Bottom right compartment; about 1-1/4"" to 1-5/8"" long; bugle head, Phillips"
-I,7,Yellow zinc wood screw,Fasteners,Wood screws,1,"Bottom left compartment; about 1-1/2"" long"
-I,7,"Flat washer, zinc",Fasteners,Washers,1,Bottom left compartment; large
+I,8,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)",Fasteners,Wood screws,~45,"Top left compartment; about 1-1/2"" to 3"" long; a few black; Moved from I7"
+I,8,"Wood and drywall screws, long",Fasteners,Drywall screws,~3,"Top right compartment; about 3"" to 3-1/2"" long; 1 yellow zinc and 2 black; Moved from I7"
+I,8,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middle right compartment; about 2"" to 3"" long; flat/bugle heads; some star drive; Moved from I7"
+I,8,"Black phosphate drywall screws, short",Fasteners,Drywall screws,~400,"Bottom right compartment; about 1-1/4"" to 1-5/8"" long; bugle head, Phillips; Moved from I7"
+I,8,Yellow zinc wood screw,Fasteners,Wood screws,1,"Bottom left compartment; about 1-1/2"" long; Moved from I7"
+I,8,"Flat washer, zinc",Fasteners,Washers,1,Bottom left compartment; large; Moved from I7
 I,8,Black drywall screws,Fasteners,Drywall screws,4,"Bottom left compartment; about 2-1/2"" to 3"" long; bugle head; Moved from F4"
 I,8,"Long flat head and wood screws, zinc",Fasteners,Wood screws,~8,"Right side; about 3-5"" long; coarse thread; Moved from F1"
 I,8,"Black phosphate drywall screws, 3"" (top left)",Fasteners,Drywall screws,~200,"Top left compartment; about 3"" long; bugle head, Phillips; label on tray reads DRYWALL SCREWS 3"""
