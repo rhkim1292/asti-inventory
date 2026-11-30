@@ -35,19 +35,18 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 24 done, 6 skipped, 47 to go (of 77)
+- **Steps:** 24 done, 7 skipped, 46 to go (of 77)
 - **Bins emptied by consolidation:** 5 of 26 (A6, B3, B13, H10, C9)
 - **Empty bins in the shop now:** 42 of 223
 
 **Still to do, by group:**
 
-- Screws & nails: steps 31-41
+- Screws & nails: steps 32-41
 - Bolts, nuts & anchors: steps 42-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 31: F1 → J3: Black screws; Screw with red washer
 - Step 32: F1 → O11: Metal cable staples/clips; White plastic cable clips with nails
 - Step 33: F4 → I8: Black drywall screws
 - Step 34: G5 → C7: Black and dark steel screws, short; Wood screws, steel/black, mediu...
@@ -55,6 +54,7 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 36: J6 → F10: Short hex head bolt, galvanized
 - Step 37: J6 → G13: Truss head machine screws, zinc; Long slotted round head machine sc...
 - Step 38: J6 → J3: Self-drilling/self-tapping hex head screws
+- Step 39: J6 → P4: Carriage bolt
 
 **Skipped:**
 
@@ -64,4 +64,5 @@ _Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
 - Step 19: B5 → J3. Skipped: about 30 assorted screws (machine, wood and self-tapping, one bag of long screws) left out loose to sort individually later; not in any bin yet
 - Step 22: B17 → B10. Skipped: B17 had no blue painter's tape, just a piece of tape holding two metal pieces together; row removed
 - Step 26: C12 → P4. Skipped: C12 has no true carriage bolts; the rows were flat-head bolts (18) and one hanger bolt, which stay in C12
+- Step 31: F1 → J3. Skipped: User left them in F1; they are normal hex screws, not self-tapping
 <!-- progress:end -->
