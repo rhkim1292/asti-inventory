@@ -115,7 +115,7 @@ G,11,Cable connectors
 G,12,Flex conduit connectors
 G,13,Machine screws & metric kit
 G,14,Toggle bolts
-G,15,Conduit fittings
+G,15,Empty
 G,16,Snap-in connectors
 G,17,Circuit breakers
 H,1,Wedge anchors
@@ -133,7 +133,7 @@ H,12,Grommets & rubber washers
 H,13,Diamond blades & tools
 H,14,Plugs & cord
 H,15,Conduit couplings & nipples
-H,16,EMT fittings
+H,16,EMT & conduit fittings
 H,17,Conduit connectors
 I,1,"Pins, clips & U-bolts"
 I,2,Empty

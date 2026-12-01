@@ -645,13 +645,6 @@ G,14,"Everbilt zinc toggle bolts, 1/4"" x 4"" (pack)",Hardware,Toggle & hollow-w
 G,14,"Spring toggle bolt wings (channel type), zinc, loose",Hardware,Toggle & hollow-wall anchors,~25,"Folding-wing toggles, many without screws; sizes about 1/8""-1/4""; some marked 1/4"
 G,14,"Spring toggle bolts with machine screw, loose",Hardware,Toggle & hollow-wall anchors,~3,"Long bolts with washer/nut; left side; about 4-5"" long"
 G,14,"Hex bolt with washers, zinc",Fasteners,Hex bolts,1,"Top left; long hex bolt with nuts and washers; about 5"" long"
-G,15,"EMT compression connectors / couplings, die-cast zinc, large",Electrical,Conduit fittings,~6,Larger trade size; hex nuts; some marked; trade sizes not confirmed
-G,15,"Conduit body (LL/LB style, outlet body), galvanized",Electrical,Conduit fittings,1,Top right; painted/dirty galvanized; cover missing; trade size not confirmed
-G,15,"Threaded reducing bushings, zinc",Electrical,Conduit fittings,2,Top left; reduces threaded opening size; sizes not confirmed
-G,15,"EMT or flex conduit connector, zinc",Electrical,Flex & cable connectors,~3,Smaller zinc connectors; one marked AMC; sizes not confirmed
-G,15,"Large hex locknut/bushing, gray",Electrical,Conduit fittings,2,"Center; heavy hex nuts, different sizes; sizes not confirmed"
-G,15,"Locknut, steel (serrated rim)",Electrical,Conduit fittings,1,Bottom center
-G,15,"Small insulated bushing / nut, steel",Electrical,Conduit fittings,2,Center left; small; purpose not confirmed
 G,16,"Snap-in flexible conduit connectors (red insulated bushing), zinc",Electrical,Flex & cable connectors,~40,"Push-in/snap-in style with red anti-short bushing; some stamped DRY ONLY; trade size about 1/2"" but not confirmed"
 G,16,"Snap-in connectors, T-body / angled with set screw",Electrical,Flex & cable connectors,2,Right side; one with side set screw and green ground screw; marked DRY ONLY; sizes not confirmed
 G,16,Threaded flexible conduit connector with locknut,Electrical,Flex & cable connectors,~3,Right and center; steel/zinc; one chrome-finish; sizes not confirmed
@@ -731,6 +724,13 @@ H,15,"EMT set-screw couplings, zinc",Electrical,Conduit fittings,~8,"Bottom; sli
 H,15,"Long threaded nipples/all-thread conduit pieces, steel",Electrical,Conduit fittings,~5,"Center; about 8""-12"" long; coarse and fine threads; one has a white plastic collar at the end; one black nipple wrapped with PVC tape"
 H,15,"Short threaded pipe nipples with locknuts, galvanized",Electrical,Conduit fittings,~4,"Right and center; about 4""-6"" long; some with locknuts; one rusty"
 H,15,"Plain steel couplings (internal thread), zinc",Electrical,Conduit fittings,~4,Bottom left; short; trade size not confirmed
+H,16,"EMT compression connectors / couplings, die-cast zinc, large",Electrical,Conduit fittings,~6,Larger trade size; hex nuts; some marked; trade sizes not confirmed; Moved from G15
+H,16,"Conduit body (LL/LB style, outlet body), galvanized",Electrical,Conduit fittings,1,Top right; painted/dirty galvanized; cover missing; trade size not confirmed; Moved from G15
+H,16,"Threaded reducing bushings, zinc",Electrical,Conduit fittings,2,Top left; reduces threaded opening size; sizes not confirmed; Moved from G15
+H,16,"EMT or flex conduit connector, zinc",Electrical,Flex & cable connectors,~3,Smaller zinc connectors; one marked AMC; sizes not confirmed; Moved from G15
+H,16,"Large hex locknut/bushing, gray",Electrical,Conduit fittings,2,"Center; heavy hex nuts, different sizes; sizes not confirmed; Moved from G15"
+H,16,"Locknut, steel (serrated rim)",Electrical,Conduit fittings,1,Bottom center; Moved from G15
+H,16,"Small insulated bushing / nut, steel",Electrical,Conduit fittings,2,Center left; small; purpose not confirmed; Moved from G15
 H,16,"EMT conduit body (LB/LL type), Halex",Electrical,Conduit fittings,1,"Top left; gray die-cast body with sticker (Halex, Hamilton IN); cover with gasket; trade size not confirmed"
 H,16,"EMT set-screw elbow fittings, zinc",Electrical,Conduit fittings,2,Left side; 90-degree elbows with set screws; one painted; trade size not confirmed
 H,16,"EMT compression connectors with locknut, steel",Electrical,Conduit fittings,~4,Center; longer body with serrated locknut and threaded end; trade size not confirmed

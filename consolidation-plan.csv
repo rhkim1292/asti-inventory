@@ -67,7 +67,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 66,"Bolts, nuts & anchors",O12,N1,Plastic anchors with screws (small zip bag),~6,Yes,80%,,,Done
 67,"Bolts, nuts & anchors",P8,A15,"Worm-gear hose clamps, stainless",~5,,75%,,,Done
 68,Electrical,G10,L4,Bagged round cover plates / blank covers and grounding screws,~3 bags,,40%,,Skipped: User left the bagged cover plates and grounding screws in G10,Skipped
-69,Electrical,G15,H16,"EMT compression connectors / couplings, die-cast zinc, large | Conduit body (LL/LB style, outlet body), galvanized | Threaded reducing bushings, zinc | EMT or flex conduit connector, zinc | Large hex locknut/bushing, gray | Locknut, steel (serrated rim) | Small insulated bushing / nut, steel",~6 | 1 | 2 | ~3 | 2 | 1 | 2,Yes,50%,EMT & conduit fittings,Into H16's empty top half,
+69,Electrical,G15,H16,"EMT compression connectors / couplings, die-cast zinc, large | Conduit body (LL/LB style, outlet body), galvanized | Threaded reducing bushings, zinc | EMT or flex conduit connector, zinc | Large hex locknut/bushing, gray | Locknut, steel (serrated rim) | Small insulated bushing / nut, steel",~6 | 1 | 2 | ~3 | 2 | 1 | 2,Yes,50%,EMT & conduit fittings,Into H16's empty top half,Done
 70,Electrical,H14,L4,"Power cord with 3-prong plug, black | Replacement 3-prong plugs (grounded, black) | Gray rubber 3-prong plug",1 | ~4 | 1,Yes,40%,Switches & plugs,Plugs & cord join switches,
 71,Electrical,K7,M1,Black waterproof inline wire connectors (two-gland splice housings) | Black cable gland / strain relief,~5 | ~1,Yes,55%,,Glands & waterproof connectors together,
 72,Electrical,O9,E5,"Zinc hex nuts (bagged) | Hex nuts and washers, small (bagged)",~150 | ~20,,55%,"Bolts, nuts & washers",,
