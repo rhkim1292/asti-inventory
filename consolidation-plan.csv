@@ -70,7 +70,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 69,Electrical,G15,H16,"EMT compression connectors / couplings, die-cast zinc, large | Conduit body (LL/LB style, outlet body), galvanized | Threaded reducing bushings, zinc | EMT or flex conduit connector, zinc | Large hex locknut/bushing, gray | Locknut, steel (serrated rim) | Small insulated bushing / nut, steel",~6 | 1 | 2 | ~3 | 2 | 1 | 2,Yes,50%,EMT & conduit fittings,Into H16's empty top half,Done
 70,Electrical,H14,L4,"Power cord with 3-prong plug, black | Replacement 3-prong plugs (grounded, black) | Gray rubber 3-prong plug",1 | ~4 | 1,Yes,40%,Switches & plugs,Plugs & cord join switches,Done
 71,Electrical,K7,M1,Black waterproof inline wire connectors (two-gland splice housings) | Black cable gland / strain relief,~5 | ~1,Yes,55%,,Glands & waterproof connectors together,Done
-72,Electrical,O9,E5,"Zinc hex nuts (bagged) | Hex nuts and washers, small (bagged)",~150 | ~20,,55%,"Bolts, nuts & washers",,
+72,Electrical,O9,H11,"Zinc hex nuts (bagged) | Hex nuts and washers, small (bagged)",~150 | ~20,,55%,,User put the nuts in H11 instead of E5,Done
 73,Electrical,O9,G6,"Conduit/pipe straps and clamps, galvanized | Metal protector plates (Halex)",~8 | ~2,,30%,Pipe & conduit straps,Straps & clamps join G6,
 74,Electrical,O9,M2,"Threaded rod pieces, zinc",~3,Yes,80%,,,
 75,Electrical,P10,Q7,"Aluminum cylindrical spacers/standoffs, large (taped plastic container) | Weld studs/mounting studs with round heads",~8 | ~5,Yes,55%,Standoff mounts & spacers,Spacers & studs join standoffs,

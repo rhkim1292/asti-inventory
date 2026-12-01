@@ -431,20 +431,17 @@ E,3,"Flat head Phillips screws, dark stainless",Fasteners,Assorted screws,~30,Bo
 E,4,"Stainless threaded bolts, long, bagged",Fasteners,Hex bolts,~8 bags,"Zip bags; about 4-6"" long; hex head, some with nuts; sizes and per-bag counts not readable"
 E,4,"Stainless threaded rods/bolts, long, loose",Fasteners,Threaded rod & studs,~40,"Bottom right; about 6-7"" long; partly inside bags; sizes not readable"
 E,4,"Small hex nuts, stainless",Fasteners,Hex nuts,~15,Loose in a bag at lower left; sizes not readable
-E,5,Hex nut,Fasteners,Hex nuts,1,Zinc; Moved from B5
 E,5,"Flat washers, zinc",Fasteners,Washers,~120,"Middle right compartment; marked ABB; about 1"" OD; sizes not confirmed"
 E,5,"Flat washers, zinc, loose",Fasteners,Washers,2,"Middle compartment, next to the bag"
 E,5,"Hex bolts and washers, zinc, bagged",Fasteners,Hex bolts,1 bag,Middle left; bag of short hex bolts with washers; count not visible
 E,5,"Hex head bolts, zinc, short",Fasteners,Hex bolts,~100,"Bottom left compartment; about 1"" long; sizes not readable"
 E,5,"Hex bolts, zinc, medium",Fasteners,Hex bolts,~7,"Bottom middle compartment; about 2"" long"
 E,5,"Flat washers, zinc, bottom middle",Fasteners,Washers,~6,Some marked ABB
-E,5,"Hex nuts, small",Fasteners,Hex nuts,~10,Bottom right compartment; includes 1 small bolt; sizes not readable
 E,5,"Blue Phillips flat head machine screws, 1/4"", with nut and washer",Fasteners,Machine screws,13 sets,"Blue-painted heads; galvanized/gray nuts and washers; about 3/4""-1"" long (length unconfirmed)"
 E,5,"Blue Phillips flat head machine screws, 1/4"", no nut or washer",Fasteners,Machine screws,2,"Same screws, without nut and washer"
 E,5,"Large flat washers, zinc, stacked",Fasteners,Washers,~10,Bottom center; stacked on a threaded rod; sizes not confirmed; Moved from H2
 E,5,Yellow-zinc hex bolt,Fasteners,Hex bolts,1,"Left side; short, about 1-1/2"" long; gold/yellow finish; Moved from H6"
 E,5,"Flat washers, zinc/steel",Fasteners,Washers,2,Top and right side; large; sizes not confirmed; Moved from H6
-E,5,"Hex nuts, zinc",Fasteners,Hex nuts,2,Right side; sizes not confirmed; Moved from H6
 E,5,"Short hex head bolts, zinc",Fasteners,Hex bolts,~4,"Lower right; about 1""-1-1/2"" long; sizes unconfirmed; Moved from O6"
 E,6,"Flat washers, large, zinc",Fasteners,Washers,6,"Top left compartment; about 1-1/4"" OD; sizes not confirmed"
 E,6,"Nylon lock nuts, zinc and green-coated",Fasteners,Specialty nuts & inserts,~100,Top middle compartment; mix of zinc and green-coated; sizes not readable
@@ -689,6 +686,9 @@ H,9,"Twisted-wire bottle/tube brushes, natural bristle",Hand Tools,Cleaning brus
 H,9,Small twisted-wire brush with black bristles,Hand Tools,Cleaning brushes,1,"Bottom compartment, top edge; long thin handle with a loop end"
 H,9,Yellow-handled twisted-wire tube brush,Hand Tools,Cleaning brushes,1,Bottom compartment; natural bristle
 H,9,Small plastic mesh screens/filters with stems,Accessories,Misc hardware,2,Bottom compartment; clear with mesh tips; purpose not confirmed
+H,11,Hex nut,Fasteners,Hex nuts,1,Zinc; Moved from B5; Moved from E5
+H,11,"Hex nuts, small",Fasteners,Hex nuts,~10,Bottom right compartment; includes 1 small bolt; sizes not readable; Moved from E5
+H,11,"Hex nuts, zinc",Fasteners,Hex nuts,2,Right side; sizes not confirmed; Moved from H6; Moved from E5
 H,11,"Hex nuts and nylon lock nuts, loose (zinc, green-coated, dark)",Fasteners,Specialty nuts & inserts,~220,"Many sizes from small to large (about #10 up to about 3/4""); mix of plain hex, nylon-insert and some green-coated; some rusty or dirty; sizes mostly not confirmed"
 H,11,"Large hex nuts, zinc/steel",Fasteners,Hex nuts,~8,"Biggest nuts in the tray; about 1""-1-1/4"" across flats; some dark or heavy"
 H,11,"Everbilt nylon lock nuts, #10-24 coarse, zinc (pack)",Fasteners,Specialty nuts & inserts,1 pack,Item 571 560; 100 pk; box looks mostly full
@@ -699,6 +699,8 @@ H,11,"Hex nuts, brass/yellow zinc",Fasteners,Hex nuts,~4,Loose; sizes unconfirme
 H,11,"Hex nuts, black/plain steel",Fasteners,Hex nuts,~3,Loose; sizes unconfirmed; Moved from O10
 H,11,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged)",Fasteners,Specialty nuts & inserts,~100,"Bag label reads ""1/2-13 acorn cap nut nickel plated, qty 100""; count taken from label, bag appears partly used; Moved from O10"
 H,11,"Black acorn (cap) nuts, loose",Fasteners,Specialty nuts & inserts,~40,"Black-coated dome nuts, some with white paint specks; size unconfirmed; Moved from O10"
+H,11,Zinc hex nuts (bagged),Fasteners,Hex nuts,~150,"Bottom right bag; mostly 3/8"" looking; sizes unconfirmed; Moved from O9"
+H,11,"Hex nuts and washers, small (bagged)",Fasteners,Washers,~20,Top right bag; zinc; sizes unconfirmed; Moved from O9
 H,12,"White plastic snap-cap screw covers/washers, bag (60 pcs)",Hardware,Plastic Caps,1 bag (60),Top; label reads White 60pcs; Made in China
 H,12,"Gray plastic snap-cap screw covers/washers, bag",Hardware,Plastic Caps,1 bag (~100),Center; label reads Grey; count not stated; Made in China
 H,12,"Black rubber/plastic washers, bag (60 pcs)",Hardware,Grommets & rubber,1 bag (60),Top right; label reads Black 60pcs; Made in China
@@ -965,8 +967,6 @@ O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unkno
 O,9,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed
 O,9,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment; nail-guard plates marked Halex Protector Plate
 O,9,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed
-O,9,Zinc hex nuts (bagged),Fasteners,Hex nuts,~150,"Bottom right bag; mostly 3/8"" looking; sizes unconfirmed"
-O,9,"Hex nuts and washers, small (bagged)",Fasteners,Washers,~20,Top right bag; zinc; sizes unconfirmed
 O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
