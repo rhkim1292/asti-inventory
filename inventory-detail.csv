@@ -269,6 +269,7 @@ C,6,"Black screws (bagged, third row)",Fasteners,Assorted screws,~100,Clear zip 
 C,6,"Black wafer-head screws (short), bottom-left",Fasteners,Self-drilling screws,~150,Bottom-left compartment; includes a loose bag with a few small black screws
 C,6,"Black wafer-head screws (short), bottom-middle",Fasteners,Self-drilling screws,~200,Some with fuzzy/coated finish
 C,6,"Black pan head screws (small, fuzzy-coated), bottom-right",Fasteners,Assorted screws,~400,"Small, dark coating looks fuzzy or worn"
+C,6,"Small self-tapping screws, loose",Fasteners,Sheet metal screws,~4,Includes black and zinc; sizes unconfirmed; Moved from O10
 C,7,Black phosphate drywall/coarse-thread screws,Fasteners,Drywall screws,~250,"Mixed lengths, roughly 1-3""; many rusty"
 C,7,Zinc and yellow-zinc wood/deck screws,Fasteners,Deck screws,~100,Mixed lengths; flat and bugle heads
 C,7,Rusty long screws,Fasteners,Assorted screws,~20,"Heavily rusted; a few over 3"""
@@ -529,6 +530,8 @@ F,10,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1
 F,10,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
 F,10,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
 F,10,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
+F,10,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
+F,10,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
 F,11,"Hex head bolts, long, yellow zinc",Fasteners,Hex bolts,~6,"About 7""-9"" long; thick shank; grade marking not readable; sizes not confirmed"
 F,11,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~5,"About 7""-10"" long; includes 2 long threaded zinc bolts at right"
 F,11,"Hex head bolts, medium, zinc/gray",Fasteners,Hex bolts,~25,"About 2""-4"" long; some rusty or dark; some yellow zinc; sizes not confirmed"
@@ -695,6 +698,8 @@ H,11,"Everbilt nylon lock nuts, #10-24 coarse, zinc (pack)",Fasteners,Specialty 
 H,11,"Everbilt machine screw nuts, #10-24 coarse, stainless (pack)",Fasteners,Hex nuts,2 packs,Item 565 218; 25 pk each; one appears mostly full and one partly empty
 H,11,"Rivet nuts (knurled, aluminum)",Fasteners,Rivet nuts,~4,Small knurled tubular rivet nuts mixed in with the nuts
 H,11,Black cable gland / strain relief,Electrical,Cable glands,1,Left center; black nylon; size not confirmed
+H,11,"Hex nuts, brass/yellow zinc",Fasteners,Hex nuts,~4,Loose; sizes unconfirmed; Moved from O10
+H,11,"Hex nuts, black/plain steel",Fasteners,Hex nuts,~3,Loose; sizes unconfirmed; Moved from O10
 H,12,"White plastic snap-cap screw covers/washers, bag (60 pcs)",Hardware,Plastic Caps,1 bag (60),Top; label reads White 60pcs; Made in China
 H,12,"Gray plastic snap-cap screw covers/washers, bag",Hardware,Plastic Caps,1 bag (~100),Center; label reads Grey; count not stated; Made in China
 H,12,"Black rubber/plastic washers, bag (60 pcs)",Hardware,Grommets & rubber,1 bag (60),Top right; label reads Black 60pcs; Made in China
@@ -950,8 +955,6 @@ O,2,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknow
 O,2,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
 O,2,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
 O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-O,8,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed"
-O,8,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed"
 O,9,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed
 O,9,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment; nail-guard plates marked Halex Protector Plate
 O,9,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed
@@ -959,10 +962,7 @@ O,9,Zinc hex nuts (bagged),Fasteners,Hex nuts,~150,"Bottom right bag; mostly 3/8
 O,9,"Hex nuts and washers, small (bagged)",Fasteners,Washers,~20,Top right bag; zinc; sizes unconfirmed
 O,10,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged)",Fasteners,Specialty nuts & inserts,~100,"Bag label reads ""1/2-13 acorn cap nut nickel plated, qty 100""; count taken from label, bag appears partly used"
 O,10,"Black acorn (cap) nuts, loose",Fasteners,Specialty nuts & inserts,~40,"Black-coated dome nuts, some with white paint specks; size unconfirmed"
-O,10,"Hex nuts, brass/yellow zinc",Fasteners,Hex nuts,~4,Loose; sizes unconfirmed
-O,10,"Hex nuts, black/plain steel",Fasteners,Hex nuts,~3,Loose; sizes unconfirmed
 O,10,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed"
-O,10,"Small self-tapping screws, loose",Fasteners,Sheet metal screws,~4,Includes black and zinc; sizes unconfirmed
 O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"

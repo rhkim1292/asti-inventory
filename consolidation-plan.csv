@@ -58,9 +58,9 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 57,"Bolts, nuts & anchors",O5,A15,"Stainless worm-gear hose clamps, small to medium",~11,Yes,75%,,Hose clamps together; check fit,Done
 58,"Bolts, nuts & anchors",O6,F7,"Long hex head bolts, zinc (partially threaded) | Long thin machine screw | Hex nut, small",~40 | 1 | 1,,60%,,Long bolts join F7's long bolts; user put the short hex head bolts in E5 instead,Done
 59,"Bolts, nuts & anchors",O6,H12,Black rubber grommets,2,Yes,85%,,,Done
-60,"Bolts, nuts & anchors",O8,F10,"Hex head cap screws, zinc, short | Hex head cap screws and hex nut, zinc",~45 | ~5,Yes,45%,,Bag them,
-61,"Bolts, nuts & anchors",O10,C10,"Small self-tapping screws, loose",~4,,85%,Flat head & sheet metal screws,,
-62,"Bolts, nuts & anchors",O10,E5,"Hex nuts, brass/yellow zinc | Hex nuts, black/plain steel",~4 | ~3,,55%,,,
+60,"Bolts, nuts & anchors",O8,F10,"Hex head cap screws, zinc, short | Hex head cap screws and hex nut, zinc",~45 | ~5,Yes,45%,,Bag them,Done
+61,"Bolts, nuts & anchors",O10,C6,"Small self-tapping screws, loose",~4,,85%,,User put them in C6 instead of C10,Done
+62,"Bolts, nuts & anchors",O10,H11,"Hex nuts, brass/yellow zinc | Hex nuts, black/plain steel",~4 | ~3,,55%,,User put the hex nuts in H11 instead of E5,Done
 63,"Bolts, nuts & anchors",O10,F10,"Zinc hex bolts and threaded screws, loose",~4,,45%,Hex bolts & cap screws,,
 64,"Bolts, nuts & anchors",O10,H11,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged) | Black acorn (cap) nuts, loose",~100 | ~40,Yes,65%,"Hex, lock & acorn nuts",Acorn & lock nuts join H11,
 65,"Bolts, nuts & anchors",O12,E11,"Adhesive wall hooks, clear with stainless hook | Small chain, silver (bagged)",4 | 1 bag,,55%,"Hooks, eyes & chain",Hooks & chain join E11,

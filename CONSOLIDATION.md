@@ -33,27 +33,27 @@ Always `git pull` first, then commit and push after each update.
 
 ## Progress
 <!-- progress:start -->
-_Last updated 2026-11-30 by consolidate.py. Do not edit this section by hand._
+_Last updated 2026-12-01 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 51 done, 8 skipped, 18 to go (of 77)
-- **Bins emptied by consolidation:** 17 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6)
-- **Empty bins in the shop now:** 54 of 223
+- **Steps:** 54 done, 8 skipped, 15 to go (of 77)
+- **Bins emptied by consolidation:** 18 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6, O8)
+- **Empty bins in the shop now:** 55 of 223
 
 **Still to do, by group:**
 
-- Bolts, nuts & anchors: steps 60-67
+- Bolts, nuts & anchors: steps 63-67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 60: O8 → F10: Hex head cap screws, zinc, short; Hex head cap screws and hex nut, ...
-- Step 61: O10 → C10: Small self-tapping screws, loose
-- Step 62: O10 → E5: Hex nuts, brass/yellow zinc; Hex nuts, black/plain steel
 - Step 63: O10 → F10: Zinc hex bolts and threaded screws, loose
 - Step 64: O10 → H11: Nickel-plated acorn (cap) nuts, 1/2-13 (bagged); Black acorn (cap) ...
 - Step 65: O12 → E11: Adhesive wall hooks, clear with stainless hook; Small chain, silver...
 - Step 66: O12 → N1: Plastic anchors with screws (small zip bag)
 - Step 67: P8 → A15: Worm-gear hose clamps, stainless
+- Step 68: G10 → L4: Bagged round cover plates / blank covers and grounding screws
+- Step 69: G15 → H16: EMT compression connectors / couplings, die-cast zinc, large; Condu...
+- Step 70: H14 → L4: Power cord with 3-prong plug, black; Replacement 3-prong plugs (gro...
 
 **Skipped:**
 
