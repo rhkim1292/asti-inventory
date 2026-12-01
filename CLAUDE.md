@@ -31,8 +31,8 @@ Columns: `Bin Letter,Bin Number,Item,Category,Family,Qty,Notes`
 - If a bin is re-photographed, replace that bin's rows rather than appending duplicates.
 - Write the files with a real CSV library (e.g. Python's `csv` module), never by hand. Any field containing a comma or a `"` (like the inch mark in `1/4"`) must be wrapped in quotes with inner quotes doubled — otherwise GitHub can't render the file as a table.
 
-## Consolidation (in progress)
-The user is combining bins in the shop and reports progress, often from the phone ("done 1-12", "skip 11, didn't fit", "what's next?"). **Read [CONSOLIDATION.md](CONSOLIDATION.md) before handling any of these.** It has the decisions already made, the commands to record progress, and the current progress.
+## Reorganization (in progress)
+Consolidation is finished (history in [CONSOLIDATION.md](CONSOLIDATION.md)). The user is now moving whole bins so filled bins pack toward A1, grouped by zone, and reports progress, often from the phone ("done 1-12", "finished chain 3", "skip 11", "what's next?"). **Read [REORGANIZATION.md](REORGANIZATION.md) before handling any of these.** It has the shelf layout, the decisions already made, the commands to record progress, and the current progress.
 
 ## Conventions
 - Flag guesses in Notes instead of inventing specifics.
