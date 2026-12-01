@@ -35,17 +35,16 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-01 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 60 done, 9 skipped, 8 to go (of 77)
-- **Bins emptied by consolidation:** 21 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6, O8, O10, O12, G15)
-- **Empty bins in the shop now:** 58 of 223
+- **Steps:** 61 done, 9 skipped, 7 to go (of 77)
+- **Bins emptied by consolidation:** 22 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6, O8, O10, O12, G15, H14)
+- **Empty bins in the shop now:** 59 of 223
 
 **Still to do, by group:**
 
-- Electrical: steps 70-77
+- Electrical: steps 71-77
 
 **Next up:**
 
-- Step 70: H14 → L4: Power cord with 3-prong plug, black; Replacement 3-prong plugs (gro...
 - Step 71: K7 → M1: Black waterproof inline wire connectors (two-gland splice housings)...
 - Step 72: O9 → E5: Zinc hex nuts (bagged); Hex nuts and washers, small (bagged)
 - Step 73: O9 → G6: Conduit/pipe straps and clamps, galvanized; Metal protector plates ...
