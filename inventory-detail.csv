@@ -911,6 +911,7 @@ M,1,Black cable gland / strain relief,Electrical,Cable glands,~1,Right side; gra
 M,1,"Black nylon cable glands (PG/M-type), small",Electrical,Cable glands,~20,Small sizes (about PG7-PG11); some marked PG; with locknuts; sizes unconfirmed
 M,1,"Black nylon cable glands (PG/M-type), medium",Electrical,Cable glands,~15,Mid-size; with locknuts; sizes unconfirmed
 M,1,"Black nylon cable glands (PG/M-type), large",Electrical,Cable glands,~8,Larger bodies (about PG21 and up); some open-bore or with no gland nut; sizes unconfirmed
+M,1,Black waterproof inline wire connectors (two-gland splice housings),Electrical,Cable glands,4,Bottom left; black nylon with screw caps on both ends; rating and cable size unconfirmed; Moved from Q7
 M,2,"Threaded rod/stud, gray",Hardware,Threaded rod & studs,1,"About 6"" long; no head; coarse thread; Moved from H4"
 M,2,"Threaded rod, long steel lengths",Fasteners,Threaded rod & studs,~15,"Right side; about 10""-12"" lengths, mostly dark/plain steel, a few zinc; diameter unconfirmed (looks about 3/8""-1/2"")"
 M,2,"Threaded rod/studs, zinc (bagged)",Fasteners,Threaded rod & studs,~30,Zip bags; thin zinc threaded rod and long studs; diameter and length unconfirmed; one green-printed bag mostly obscured
@@ -944,6 +945,7 @@ N,1,"White/gray plastic wall anchors with screws, loose",Fasteners,Wall anchors,
 N,1,"Screws, zinc and stainless (loose, bottom left)",Fasteners,Assorted screws,~30,Bottom-left compartment; some long stainless pan head screws; sizes unconfirmed
 N,1,"Screws and anchors, bagged (right compartment)",Fasteners,Wall anchors,~150,Many small zip bags; zinc and black screws with white plastic anchors; contents mixed; counts rough
 N,1,Plastic anchors with screws (small zip bag),Fasteners,Wall anchors,~6,Center; white plastic anchors and screws; sizes unconfirmed; Moved from O12
+N,1,Plastic wall anchors with screws,Fasteners,Wall anchors,~8,Loose white anchors with screws from the standoff kits; sizes unconfirmed; Moved from Q7
 N,2,"Everbilt plastic ribbed anchors #8-10 x 1"", white (carded, SKU 124 837)",Fasteners,Wall anchors,2 packs,"One pack labeled 100 pk and one labeled 160 pk (second label partly obscured); rated 22 lb drywall shear, 210 lb concrete shear; both packs open/partly used, so remaining count unknown"
 N,2,"Everbilt ribbed plastic anchors with screws, white (carded, 50 pk, SKU 124 843)",Fasteners,Wall anchors,1 pack,Labeled 50 pk; screws visible in package; remaining count unknown
 N,2,"Gray plastic anchors, bagged",Fasteners,Wall anchors,~80,2 bags at top; gray ribbed/expansion anchors with dark screws; sizes unconfirmed
@@ -1004,8 +1006,6 @@ P,9,"Wood screws, long (in box)",Fasteners,Wood screws,~6,"Coarse-thread flat he
 P,9,"Self-tapping screws, zinc and blue (loose)",Fasteners,Sheet metal screws,~4,Along the bottom edge; sizes unconfirmed
 P,9,"Mounting bracket, zinc, with hole",Hardware,Brackets & plates,~2,Upper center; small flat zinc bracket; type unconfirmed
 P,9,Rubber bands,Misc,Grommets & rubber,~3,In the cardboard box
-P,10,"Aluminum cylindrical spacers/standoffs, large (taped plastic container)",Hardware,Standoffs & spacers,~8,"Machined aluminum cylinders about 1-2"" long, some with brass-colored insert; in a black foam-lined clamshell taped shut; sizes unconfirmed"
-P,10,Weld studs/mounting studs with round heads,Hardware,Threaded rod & studs,~5,"Bottom left; large round-head studs, including one stamped ""Weld Mount 2022"", two white plastic-coated studs on a disc, and two dark round-head threaded studs; types unconfirmed"
 P,11,Concrete/masonry screws with blue coating,Fasteners,Concrete screws,1,Bottom; blue-tinted thread; Moved from C14
 P,11,"Blue-coated concrete screws (Tapcon style), Phillips flat head",Fasteners,Concrete screws,~350,"About 2""-3"" long; looks about 3/16"" diameter; blue ceramic-coated masonry screws; lengths and sizes unconfirmed"
 P,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips & mounts,~600,"Loose, fills most of the bin; single-hole P-clips; cable diameter size unconfirmed"
@@ -1018,9 +1018,9 @@ Q,6,"Aluminum blind rivets, small (bagged)",Fasteners,Rivets,~60,Small bag at to
 Q,6,Loose blind rivet,Fasteners,Rivets,~1,"Stray, bottom center; Moved from K12"
 Q,6,Black blind rivets,Fasteners,Rivets,~800,Middle compartment; densely packed; mixed lengths; size unconfirmed
 Q,6,"Aluminum and black blind rivets, mixed",Fasteners,Rivets,~80,"Bottom compartment; silver and black rivets, various lengths; sizes unconfirmed"
+Q,7,"Aluminum cylindrical spacers/standoffs, large (taped plastic container)",Hardware,Standoffs & spacers,~8,"Machined aluminum cylinders about 1-2"" long, some with brass-colored insert; in a black foam-lined clamshell taped shut; sizes unconfirmed; Moved from P10"
+Q,7,Weld studs/mounting studs with round heads,Hardware,Threaded rod & studs,~5,"Bottom left; large round-head studs, including one stamped ""Weld Mount 2022"", two white plastic-coated studs on a disc, and two dark round-head threaded studs; types unconfirmed; Moved from P10"
 Q,7,"Chrome standoff sign mounts (cylindrical, with caps)",Hardware,Standoffs & spacers,~16,"Polished chrome/stainless barrel standoffs, about 1"" diameter x 2"" long, with screw-on caps; some with plastic anchors and screws; sizes unconfirmed"
-Q,7,Plastic wall anchors with screws,Fasteners,Wall anchors,~8,Loose white anchors with screws from the standoff kits; sizes unconfirmed
-Q,7,Black waterproof inline wire connectors (two-gland splice housings),Electrical,Cable glands,4,Bottom left; black nylon with screw caps on both ends; rating and cable size unconfirmed
 Q,8,Ceiling grid wire suspension kits with white clips (large bag),Hardware,Suspension cable kits,~1 bag,"Large bag with a label reading ""Ceiling Hanging ... Classroom Grid Office""; contains white aluminum clips and looped steel cables; count not visible"
 Q,8,White aluminum ceiling grid clips,Hardware,Suspension cable kits,~30,Inside the large bag; sizes unconfirmed
 Q,8,Steel wire rope cables with gripper ends,Hardware,Suspension cable kits,~4,Inside the large bag; adjustable gripper fittings; lengths unconfirmed

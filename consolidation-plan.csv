@@ -73,6 +73,6 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 72,Electrical,O9,H11,"Zinc hex nuts (bagged) | Hex nuts and washers, small (bagged)",~150 | ~20,,55%,,User put the nuts in H11 instead of E5,Done
 73,Electrical,O9,G6,"Conduit/pipe straps and clamps, galvanized | Metal protector plates (Halex)",~8 | ~2,,30%,Pipe & conduit straps,Straps & clamps join G6,Done
 74,Electrical,O9,M2,"Threaded rod pieces, zinc",~3,Yes,80%,,,Done
-75,Electrical,P10,Q7,"Aluminum cylindrical spacers/standoffs, large (taped plastic container) | Weld studs/mounting studs with round heads",~8 | ~5,Yes,55%,Standoff mounts & spacers,Spacers & studs join standoffs,
-76,Electrical,Q7,M1,Black waterproof inline wire connectors (two-gland splice housings),4,,55%,Cable glands & splice boxes,,
-77,Electrical,Q7,N1,Plastic wall anchors with screws,~8,,80%,,,
+75,Electrical,P10,Q7,"Aluminum cylindrical spacers/standoffs, large (taped plastic container) | Weld studs/mounting studs with round heads",~8 | ~5,Yes,55%,Standoff mounts & spacers,Spacers & studs join standoffs,Done
+76,Electrical,Q7,M1,Black waterproof inline wire connectors (two-gland splice housings),4,,55%,Cable glands & splice boxes,,Done
+77,Electrical,Q7,N1,Plastic wall anchors with screws,~8,,80%,,,Done
