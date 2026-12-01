@@ -65,7 +65,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 64,"Bolts, nuts & anchors",O10,H11,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged) | Black acorn (cap) nuts, loose",~100 | ~40,Yes,65%,"Hex, lock & acorn nuts",Acorn & lock nuts join H11,Done
 65,"Bolts, nuts & anchors",O12,E11,"Adhesive wall hooks, clear with stainless hook | Small chain, silver (bagged)",4 | 1 bag,,55%,"Hooks, eyes & chain",Hooks & chain join E11,Done
 66,"Bolts, nuts & anchors",O12,N1,Plastic anchors with screws (small zip bag),~6,Yes,80%,,,Done
-67,"Bolts, nuts & anchors",P8,A15,"Worm-gear hose clamps, stainless",~5,,75%,,,
+67,"Bolts, nuts & anchors",P8,A15,"Worm-gear hose clamps, stainless",~5,,75%,,,Done
 68,Electrical,G10,L4,Bagged round cover plates / blank covers and grounding screws,~3 bags,,40%,,,
 69,Electrical,G15,H16,"EMT compression connectors / couplings, die-cast zinc, large | Conduit body (LL/LB style, outlet body), galvanized | Threaded reducing bushings, zinc | EMT or flex conduit connector, zinc | Large hex locknut/bushing, gray | Locknut, steel (serrated rim) | Small insulated bushing / nut, steel",~6 | 1 | 2 | ~3 | 2 | 1 | 2,Yes,50%,EMT & conduit fittings,Into H16's empty top half,
 70,Electrical,H14,L4,"Power cord with 3-prong plug, black | Replacement 3-prong plugs (grounded, black) | Gray rubber 3-prong plug",1 | ~4 | 1,Yes,40%,Switches & plugs,Plugs & cord join switches,
