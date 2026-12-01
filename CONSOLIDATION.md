@@ -35,25 +35,25 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-01 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 56 done, 8 skipped, 13 to go (of 77)
-- **Bins emptied by consolidation:** 19 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6, O8, O10)
-- **Empty bins in the shop now:** 56 of 223
+- **Steps:** 58 done, 8 skipped, 11 to go (of 77)
+- **Bins emptied by consolidation:** 20 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6, O8, O10, O12)
+- **Empty bins in the shop now:** 57 of 223
 
 **Still to do, by group:**
 
-- Bolts, nuts & anchors: steps 65-67
+- Bolts, nuts & anchors: steps 67
 - Electrical: steps 68-77
 
 **Next up:**
 
-- Step 65: O12 → E11: Adhesive wall hooks, clear with stainless hook; Small chain, silver...
-- Step 66: O12 → N1: Plastic anchors with screws (small zip bag)
 - Step 67: P8 → A15: Worm-gear hose clamps, stainless
 - Step 68: G10 → L4: Bagged round cover plates / blank covers and grounding screws
 - Step 69: G15 → H16: EMT compression connectors / couplings, die-cast zinc, large; Condu...
 - Step 70: H14 → L4: Power cord with 3-prong plug, black; Replacement 3-prong plugs (gro...
 - Step 71: K7 → M1: Black waterproof inline wire connectors (two-gland splice housings)...
 - Step 72: O9 → E5: Zinc hex nuts (bagged); Hex nuts and washers, small (bagged)
+- Step 73: O9 → G6: Conduit/pipe straps and clamps, galvanized; Metal protector plates ...
+- Step 74: O9 → M2: Threaded rod pieces, zinc
 
 **Skipped:**
 

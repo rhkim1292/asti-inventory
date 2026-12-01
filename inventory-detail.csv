@@ -459,6 +459,8 @@ E,11,Gate hook and eye sets,Hardware,Hooks & eyes,~3,Zinc/plated; 1 loose set pl
 E,11,Screw eyes,Hardware,Eye bolts & U-bolts,~5,Small plated screw eyes; loose
 E,11,"Alambre 3"" gate hook and eye set (pack)",Hardware,Hooks & eyes,1 pack,Zinc; 2 pcs; item 491034; opened
 E,11,Round head machine screws with washers,Fasteners,Machine screws,~4,"Zinc; about 3-4"" long; flat washers on"
+E,11,"Adhesive wall hooks, clear with stainless hook",Hardware,Hooks & eyes,4,Each on its own clear adhesive pad; bottom compartment; Moved from O12
+E,11,"Small chain, silver (bagged)",Hardware,Rigging,1 bag,Bottom left; fine metal chain with a hook; length unconfirmed; Moved from O12
 E,12,"Door hinges, brass, ball tip (large)",Hardware,"Hinges, latches & catches",~4,"About 3-1/2"" to 4""; brass finish; ball finial tips; several with white paint; some with rounded corners"
 E,12,"Door hinges, painted/black/gray",Hardware,"Hinges, latches & catches",~3,"About 3-1/2""; black and gray painted; one with Stanley 08-3025 label (3-1/2"" / 88mm)"
 E,12,"Butt hinges, steel/zinc, medium",Hardware,"Hinges, latches & catches",~8,"About 3"" to 3-1/2""; plain steel or zinc; some rusty; some in a clear bag"
@@ -935,6 +937,7 @@ N,1,"White plastic wall anchors, bagged",Fasteners,Wall anchors,~80,Several zip 
 N,1,"White/gray plastic wall anchors with screws, loose",Fasteners,Wall anchors,~40,Loose in bottom-left compartment; includes gray and green anchors; sizes unconfirmed
 N,1,"Screws, zinc and stainless (loose, bottom left)",Fasteners,Assorted screws,~30,Bottom-left compartment; some long stainless pan head screws; sizes unconfirmed
 N,1,"Screws and anchors, bagged (right compartment)",Fasteners,Wall anchors,~150,Many small zip bags; zinc and black screws with white plastic anchors; contents mixed; counts rough
+N,1,Plastic anchors with screws (small zip bag),Fasteners,Wall anchors,~6,Center; white plastic anchors and screws; sizes unconfirmed; Moved from O12
 N,2,"Everbilt plastic ribbed anchors #8-10 x 1"", white (carded, SKU 124 837)",Fasteners,Wall anchors,2 packs,"One pack labeled 100 pk and one labeled 160 pk (second label partly obscured); rated 22 lb drywall shear, 210 lb concrete shear; both packs open/partly used, so remaining count unknown"
 N,2,"Everbilt ribbed plastic anchors with screws, white (carded, 50 pk, SKU 124 843)",Fasteners,Wall anchors,1 pack,Labeled 50 pk; screws visible in package; remaining count unknown
 N,2,"Gray plastic anchors, bagged",Fasteners,Wall anchors,~80,2 bags at top; gray ribbed/expansion anchors with dark screws; sizes unconfirmed
@@ -968,9 +971,6 @@ O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Botto
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
 O,11,"Adhesive cable clips, dirty/older bag",Electrical,Cable clips & mounts,~40,Top right; dirty bag of the same style; count not visible
 O,11,Adhesive cable clips with 3M foam backing (small bag),Electrical,Cable clips & mounts,~15,Bottom left; white 3M foam adhesive pads; count estimated
-O,12,"Adhesive wall hooks, clear with stainless hook",Hardware,Hooks & eyes,4,Each on its own clear adhesive pad; bottom compartment
-O,12,"Small chain, silver (bagged)",Hardware,Rigging,1 bag,Bottom left; fine metal chain with a hook; length unconfirmed
-O,12,Plastic anchors with screws (small zip bag),Fasteners,Wall anchors,~6,Center; white plastic anchors and screws; sizes unconfirmed
 P,2,"Fence/cable staples, gray, large (rusty)",Fasteners,Staples,~150,"Top left compartment; U-shaped wire staples, some rusty; length and gauge unconfirmed"
 P,2,"Insulated cable staples, yellow-coated",Fasteners,Staples,~60,Top right compartment; yellow plastic-coated crown staples (one blue-coated mixed in); size unconfirmed
 P,2,"Fence/cable staples, gray, medium (rusty)",Fasteners,Staples,~200,"Middle compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
