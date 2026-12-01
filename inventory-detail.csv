@@ -701,6 +701,8 @@ H,11,"Rivet nuts (knurled, aluminum)",Fasteners,Rivet nuts,~4,Small knurled tubu
 H,11,Black cable gland / strain relief,Electrical,Cable glands,1,Left center; black nylon; size not confirmed
 H,11,"Hex nuts, brass/yellow zinc",Fasteners,Hex nuts,~4,Loose; sizes unconfirmed; Moved from O10
 H,11,"Hex nuts, black/plain steel",Fasteners,Hex nuts,~3,Loose; sizes unconfirmed; Moved from O10
+H,11,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged)",Fasteners,Specialty nuts & inserts,~100,"Bag label reads ""1/2-13 acorn cap nut nickel plated, qty 100""; count taken from label, bag appears partly used; Moved from O10"
+H,11,"Black acorn (cap) nuts, loose",Fasteners,Specialty nuts & inserts,~40,"Black-coated dome nuts, some with white paint specks; size unconfirmed; Moved from O10"
 H,12,"White plastic snap-cap screw covers/washers, bag (60 pcs)",Hardware,Plastic Caps,1 bag (60),Top; label reads White 60pcs; Made in China
 H,12,"Gray plastic snap-cap screw covers/washers, bag",Hardware,Plastic Caps,1 bag (~100),Center; label reads Grey; count not stated; Made in China
 H,12,"Black rubber/plastic washers, bag (60 pcs)",Hardware,Grommets & rubber,1 bag (60),Top right; label reads Black 60pcs; Made in China
@@ -961,8 +963,6 @@ O,9,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment
 O,9,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed
 O,9,Zinc hex nuts (bagged),Fasteners,Hex nuts,~150,"Bottom right bag; mostly 3/8"" looking; sizes unconfirmed"
 O,9,"Hex nuts and washers, small (bagged)",Fasteners,Washers,~20,Top right bag; zinc; sizes unconfirmed
-O,10,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged)",Fasteners,Specialty nuts & inserts,~100,"Bag label reads ""1/2-13 acorn cap nut nickel plated, qty 100""; count taken from label, bag appears partly used"
-O,10,"Black acorn (cap) nuts, loose",Fasteners,Specialty nuts & inserts,~40,"Black-coated dome nuts, some with white paint specks; size unconfirmed"
 O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
