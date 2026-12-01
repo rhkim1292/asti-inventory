@@ -596,6 +596,8 @@ G,4,"Stainless washer head screws, bagged (small)",Fasteners,Self-drilling screw
 G,4,"Stainless washer head screws, boxed (5.5 x 16, 50 pcs)",Fasteners,Self-drilling screws,2 boxes,Bottom center and right; small clear boxes; labels read 5.5*16 (50pcs); Made in China
 G,6,Conduit strap / pipe clamp,Hardware,Pipe & strap hangers,1,White painted; Moved from B5
 G,6,"Two-hole pipe straps / conduit straps, stainless",Hardware,Pipe & strap hangers,~28,"Stamped stainless; about 1"" wide strap, 2 mounting holes; some with a black rubber/foam liner; pipe sizes not confirmed"
+G,6,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed; Moved from O9
+G,6,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment; nail-guard plates marked Halex Protector Plate; Moved from O9
 G,7,"Conduit hangers / pipe clamps with screw, zinc",Electrical,Conduit straps,3,Top left compartment; spring-steel clamp with machine screw; one marked Halex; sizes not confirmed
 G,7,"One-hole EMT straps, zinc",Electrical,Conduit straps,~90,Top right compartment; stamped zinc; some marked with trade size; sizes not confirmed
 G,7,"Two-hole EMT straps, zinc, some with black liner",Electrical,Conduit straps,~30,Bottom compartment; some marked Halex and 1/2 EMT; a few with black rubber liners; one rusty; sizes not confirmed
@@ -964,8 +966,6 @@ O,2,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknow
 O,2,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
 O,2,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
 O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-O,9,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed
-O,9,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment; nail-guard plates marked Halex Protector Plate
 O,9,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed
 O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
