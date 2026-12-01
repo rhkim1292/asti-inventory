@@ -35,17 +35,16 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-01 by consolidate.py. Do not edit this section by hand._
 
-- **Steps:** 59 done, 8 skipped, 10 to go (of 77)
+- **Steps:** 59 done, 9 skipped, 9 to go (of 77)
 - **Bins emptied by consolidation:** 20 of 25 (A6, B3, B13, H10, C9, G5, I7, J6, Q5, F5, H2, H5, H6, J1, K12, O5, O6, O8, O10, O12)
 - **Empty bins in the shop now:** 57 of 223
 
 **Still to do, by group:**
 
-- Electrical: steps 68-77
+- Electrical: steps 69-77
 
 **Next up:**
 
-- Step 68: G10 → L4: Bagged round cover plates / blank covers and grounding screws
 - Step 69: G15 → H16: EMT compression connectors / couplings, die-cast zinc, large; Condu...
 - Step 70: H14 → L4: Power cord with 3-prong plug, black; Replacement 3-prong plugs (gro...
 - Step 71: K7 → M1: Black waterproof inline wire connectors (two-gland splice housings)...
@@ -53,6 +52,7 @@ _Last updated 2026-12-01 by consolidate.py. Do not edit this section by hand._
 - Step 73: O9 → G6: Conduit/pipe straps and clamps, galvanized; Metal protector plates ...
 - Step 74: O9 → M2: Threaded rod pieces, zinc
 - Step 75: P10 → Q7: Aluminum cylindrical spacers/standoffs, large (taped plastic contai...
+- Step 76: Q7 → M1: Black waterproof inline wire connectors (two-gland splice housings)
 
 **Skipped:**
 
@@ -64,4 +64,5 @@ _Last updated 2026-12-01 by consolidate.py. Do not edit this section by hand._
 - Step 26: C12 → P4. Skipped: C12 has no true carriage bolts; the rows were flat-head bolts (18) and one hanger bolt, which stay in C12
 - Step 31: F1 → J3. Skipped: User left them in F1; they are normal hex screws, not self-tapping
 - Step 50: H4 → N1. H4 stays as the sleeve anchor bin, so it is not emptied; Skipped: User left the frame/nail-in anchor in H4 with the sleeve anchors
+- Step 68: G10 → L4. Skipped: User left the bagged cover plates and grounding screws in G10
 <!-- progress:end -->
