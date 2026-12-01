@@ -61,7 +61,7 @@ Step,Group,From,To,What,Qty,Empties From,To Fill (est.),To Becomes,Note,Status
 60,"Bolts, nuts & anchors",O8,F10,"Hex head cap screws, zinc, short | Hex head cap screws and hex nut, zinc",~45 | ~5,Yes,45%,,Bag them,Done
 61,"Bolts, nuts & anchors",O10,C6,"Small self-tapping screws, loose",~4,,85%,,User put them in C6 instead of C10,Done
 62,"Bolts, nuts & anchors",O10,H11,"Hex nuts, brass/yellow zinc | Hex nuts, black/plain steel",~4 | ~3,,55%,,User put the hex nuts in H11 instead of E5,Done
-63,"Bolts, nuts & anchors",O10,F10,"Zinc hex bolts and threaded screws, loose",~4,,45%,Hex bolts & cap screws,,
+63,"Bolts, nuts & anchors",O10,F10,"Zinc hex bolts and threaded screws, loose",~4,,45%,Hex bolts & cap screws,,Done
 64,"Bolts, nuts & anchors",O10,H11,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged) | Black acorn (cap) nuts, loose",~100 | ~40,Yes,65%,"Hex, lock & acorn nuts",Acorn & lock nuts join H11,
 65,"Bolts, nuts & anchors",O12,E11,"Adhesive wall hooks, clear with stainless hook | Small chain, silver (bagged)",4 | 1 bag,,55%,"Hooks, eyes & chain",Hooks & chain join E11,
 66,"Bolts, nuts & anchors",O12,N1,Plastic anchors with screws (small zip bag),~6,Yes,80%,,,

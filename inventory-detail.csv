@@ -532,6 +532,7 @@ F,10,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
 F,10,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
 F,10,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
 F,10,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
+F,10,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed; Moved from O10"
 F,11,"Hex head bolts, long, yellow zinc",Fasteners,Hex bolts,~6,"About 7""-9"" long; thick shank; grade marking not readable; sizes not confirmed"
 F,11,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~5,"About 7""-10"" long; includes 2 long threaded zinc bolts at right"
 F,11,"Hex head bolts, medium, zinc/gray",Fasteners,Hex bolts,~25,"About 2""-4"" long; some rusty or dark; some yellow zinc; sizes not confirmed"
@@ -962,7 +963,6 @@ O,9,Zinc hex nuts (bagged),Fasteners,Hex nuts,~150,"Bottom right bag; mostly 3/8
 O,9,"Hex nuts and washers, small (bagged)",Fasteners,Washers,~20,Top right bag; zinc; sizes unconfirmed
 O,10,"Nickel-plated acorn (cap) nuts, 1/2-13 (bagged)",Fasteners,Specialty nuts & inserts,~100,"Bag label reads ""1/2-13 acorn cap nut nickel plated, qty 100""; count taken from label, bag appears partly used"
 O,10,"Black acorn (cap) nuts, loose",Fasteners,Specialty nuts & inserts,~40,"Black-coated dome nuts, some with white paint specks; size unconfirmed"
-O,10,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed"
 O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
