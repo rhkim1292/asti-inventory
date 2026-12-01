@@ -918,6 +918,7 @@ M,2,"Long machine screws and studs, mixed (loose)",Fasteners,Threaded rod & stud
 M,2,"Dowel/hanger bolts, rusty",Fasteners,Threaded rod & studs,~6,"Bottom center; lag-thread to machine-thread hanger bolts, rusty"
 M,2,Blue insulated terminals,Electrical,Crimp terminals,~3,Bottom left; stray blue butt/quick-disconnect terminals
 M,2,Clear plastic corner/foot,Misc,Misc hardware,1,Upper left; unidentified clear plastic piece
+M,2,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed; Moved from O9
 M,3,"Threaded studs/rod pieces, zinc, loose",Fasteners,Threaded rod & studs,~120,"Short cut lengths about 3""-5""; diameter unconfirmed (looks about 1/4""); fills most of the bin"
 M,3,Long zinc threaded rod with blue tape,Fasteners,Threaded rod & studs,2,"About 12"" long, blue masking tape on one end; diameter unconfirmed (looks about 1/4"")"
 M,3,Zinc threaded studs and small bolts with nuts (bagged),Fasteners,Threaded rod & studs,~60,"3 zip bags; short studs, small hex bolts and hex nuts; sizes unconfirmed"
@@ -966,7 +967,6 @@ O,2,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknow
 O,2,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
 O,2,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
 O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-O,9,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed
 O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
