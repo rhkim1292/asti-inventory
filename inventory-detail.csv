@@ -851,8 +851,6 @@ K,4,"Drop-in anchors, zinc",Fasteners,Concrete anchors,~50,Bottom right compartm
 K,5,"Self-drilling drywall anchors, zinc (screw-in)",Fasteners,Wall anchors,~100,Zinc die-cast threaded drywall anchors with Phillips drive; size unconfirmed
 K,5,"Pan head Phillips screws, zinc",Fasteners,Assorted screws,~60,"Short, likely the matching screws for the drywall anchors; size unconfirmed"
 K,6,"Black heat shrink tubing, assorted (bagged)",Electrical,Heat shrink,~8 bags,Bottom compartment; several zip bags of black heat shrink cut to short lengths in mixed diameters; counts and sizes unconfirmed; top compartment empty
-K,7,Black waterproof inline wire connectors (two-gland splice housings),Electrical,Cable glands,~5,Bottom compartment; black nylon with screw caps on both ends; rating and cable size unconfirmed
-K,7,Black cable gland / strain relief,Electrical,Cable glands,~1,Right side; gray inner ring visible; size unconfirmed
 K,8,"Large hex head bolts, zinc",Fasteners,Hex bolts,~12,"Heavy bolts about 3""-4"" long, some partially threaded; thread size unconfirmed (looks about 1/2"")"
 K,8,"Large hex head bolts, hot-dip galvanized (gray)",Fasteners,Hex bolts,~5,Dull gray finish; thread size unconfirmed
 K,8,"Large hex head bolts, yellow zinc (gold)",Fasteners,Hex bolts,~3,Some with washers and nuts attached; thread size unconfirmed
@@ -904,6 +902,8 @@ L,5,"Long self-drilling hex washer head screws, galvanized",Fasteners,Self-drill
 L,5,E12 candelabra lamp base spring clips (bagged),Electrical,Lamp parts,6,"Bag labeled ""E12 Candelabra Lamp Base Spring Clip (Pack of 6)"", Made in China"
 L,5,Small lamp sockets (E12 style) in cardboard box,Electrical,Lamp parts,3,Black bakelite round-base sockets with brass shells; with loose small screws and brackets
 L,5,"Loose small screws, brackets and washers (in box)",Fasteners,Assorted screws,~10,In the cardboard box with the lamp sockets; sizes unconfirmed
+M,1,Black waterproof inline wire connectors (two-gland splice housings),Electrical,Cable glands,~5,Bottom compartment; black nylon with screw caps on both ends; rating and cable size unconfirmed; Moved from K7
+M,1,Black cable gland / strain relief,Electrical,Cable glands,~1,Right side; gray inner ring visible; size unconfirmed; Moved from K7
 M,1,"Black nylon cable glands (PG/M-type), small",Electrical,Cable glands,~20,Small sizes (about PG7-PG11); some marked PG; with locknuts; sizes unconfirmed
 M,1,"Black nylon cable glands (PG/M-type), medium",Electrical,Cable glands,~15,Mid-size; with locknuts; sizes unconfirmed
 M,1,"Black nylon cable glands (PG/M-type), large",Electrical,Cable glands,~8,Larger bodies (about PG21 and up); some open-bore or with no gland nut; sizes unconfirmed
