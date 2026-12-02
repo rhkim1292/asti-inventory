@@ -1,8 +1,8 @@
 Step,Chain,From,To,Contents,Zone,Group,Status,Note
-1,1,B1,A6,Twist drill bits,Tools,Bits & drivers,,
-2,1,B17,B1,Manuals & deburring,Tools,Shop supplies,,
-3,1,G4,B17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,,
-4,1,O11,G4,Adhesive cable clips,Electrical,Straps & clips,,
+1,1,B1,A6,Twist drill bits,Tools,Bits & drivers,Done,
+2,1,B17,B1,Manuals & deburring,Tools,Shop supplies,Done,
+3,1,G4,B17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,Done,
+4,1,O11,G4,Adhesive cable clips,Electrical,Straps & clips,Done,
 5,2,B16,A13,Sockets & wrenches,Tools,Hand tools,,
 6,2,F1,B16,Hex sheet metal screws,Screws,Self-drilling & sheet metal,,
 7,2,A7,F1,Rivet nuts & tool,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,

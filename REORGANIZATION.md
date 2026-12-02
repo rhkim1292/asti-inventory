@@ -48,16 +48,11 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-01 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 0 done, 0 skipped, 127 to go (of 127)
-- **Chains finished:** 0 of 35
+- **Steps:** 4 done, 0 skipped, 123 to go (of 127)
+- **Chains finished:** 1 of 35
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 1:
-  - Step 1: B1 → A6 (Twist drill bits)
-  - Step 2: B17 → B1 (Manuals & deburring)
-  - Step 3: G4 → B17 (Stainless self-drilling screws)
-  - Step 4: O11 → G4 (Adhesive cable clips)
 - Chain 2:
   - Step 5: B16 → A13 (Sockets & wrenches)
   - Step 6: F1 → B16 (Hex sheet metal screws)
@@ -65,4 +60,8 @@ _Last updated 2026-12-01 by reorganize.py. Do not edit this section by hand._
   - Step 8: A4 → A7 (Taps & dies)
   - Step 9: A1 → A4 (Driver bits & bit holders)
   - Step 10: A9 → A1 (Rotary tool accessories)
+  - Step 11: B4 → A9 (Allen keys)
+  - Step 12: D13 → B4 (Face masks)
+  - Step 13: F10 → D13 (Hex bolts & cap screws)
+  - Step 14: K6 → F10 (Heat shrink tubing)
 <!-- progress:end -->

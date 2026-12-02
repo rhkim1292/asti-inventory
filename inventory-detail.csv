@@ -55,6 +55,15 @@ A,5,Threaded piloted countersink cutter,Drill Bits,Drill Bits,1,Screw-on type; f
 A,5,Long thin drill bit,Drill Bits,Drill Bits,1,
 A,5,Small pointed bit / scribe tip,Misc,Misc hardware,1,Unidentified - top-right compartment
 A,5,"Spade bits (1/4"" hex shank, extended length)",Drill Bits,Drill Bits,~18,"Assorted sizes (one marked 1/2""); many rusty; about 3 are red-coated; Moved from A6"
+A,6,"Large twist drill bits (reduced shank, black oxide and gold)",Drill Bits,Drill Bits,~25,"Big diameters, mostly 1/2"" and up; bottom-left and bottom-right compartments; some reduced-shank"
+A,6,Medium twist drill bits (black oxide and titanium-coated),Drill Bits,Drill Bits,~30,Mid-size; left-center compartment; sizes not visible
+A,6,Masonry and multi-material drill bits,Drill Bits,Drill Bits,~6,Includes carbide-tipped and blue-flute bits; top-right compartment
+A,6,"Hex-shank twist drill bits (1/4"" hex)",Drill Bits,Drill Bits,~8,"Quick-change style; includes a Bosch 1/4"" bit"
+A,6,Small twist drill bits (loose),Drill Bits,Drill Bits,~60,Thin; mix of gold-coated and plain steel; bottom-left compartment
+A,6,"Small twist drill bits (assorted, sorted)",Drill Bits,Drill Bits,~40,Right-center compartments
+A,6,"1/8"" black and gold split-point HSS jobber bits (pack)",Drill Bits,Drill Bits,12,"Package marked Qty 12, item #58-2008"
+A,6,Brad-point / Forstner-style bit,Drill Bits,Drill Bits,1,Found among the medium bits
+A,6,Small drill bits,Drill Bits,Drill Bits,~6,Thin; with the loose pile; Moved from B3
 A,7,"Rivet nut tool (hand, plier-style)",Hand Tools,Hand Tools,1,"Red handles, black body; the tool from the earlier photo"
 A,7,"Rivet nuts (aluminum, flanged)",Fasteners,Rivet nuts,~45,Sorted in compartments; sizes not visible; some knurled/splined type
 A,7,Rivet nuts (brass/gold),Fasteners,Rivet nuts,~3,Knurled body
@@ -139,15 +148,15 @@ A,17,Diamond-coated cone point bits,Abrasives,Abrasives,~2,"Thin tapered, silver
 A,17,Round rubber/flap sanding disc on mandrel,Abrasives,Abrasives,1,"Black, large"
 A,17,Small router/end mill bits (red tip),Router Bits,Router Bits,2,"Short, carbide-tipped"
 A,17,Small parts bag,Misc,Misc hardware,1,Unidentified; contents unclear
-B,1,"Large twist drill bits (reduced shank, black oxide and gold)",Drill Bits,Drill Bits,~25,"Big diameters, mostly 1/2"" and up; bottom-left and bottom-right compartments; some reduced-shank"
-B,1,Medium twist drill bits (black oxide and titanium-coated),Drill Bits,Drill Bits,~30,Mid-size; left-center compartment; sizes not visible
-B,1,Masonry and multi-material drill bits,Drill Bits,Drill Bits,~6,Includes carbide-tipped and blue-flute bits; top-right compartment
-B,1,"Hex-shank twist drill bits (1/4"" hex)",Drill Bits,Drill Bits,~8,"Quick-change style; includes a Bosch 1/4"" bit"
-B,1,Small twist drill bits (loose),Drill Bits,Drill Bits,~60,Thin; mix of gold-coated and plain steel; bottom-left compartment
-B,1,"Small twist drill bits (assorted, sorted)",Drill Bits,Drill Bits,~40,Right-center compartments
-B,1,"1/8"" black and gold split-point HSS jobber bits (pack)",Drill Bits,Drill Bits,12,"Package marked Qty 12, item #58-2008"
-B,1,Brad-point / Forstner-style bit,Drill Bits,Drill Bits,1,Found among the medium bits
-B,1,Small drill bits,Drill Bits,Drill Bits,~6,Thin; with the loose pile; Moved from B3
+B,1,Bauer tool manual (bagged),Documents,Documents,1,"Bauer, Calabasas CA; owner's manual & safety instructions; tool model not visible"
+B,1,Hercules tool manual (bagged),Documents,Documents,1,"Hercules, Calabasas CA; tool model not visible"
+B,1,Steel Ultimate hydraulic tool instructions (bagged),Documents,Documents,1,Hydraulic tool instruction sheet
+B,1,AFA Tooling BS1010 deburring blades,Blades,Blades,1 pack,"10 pcs, 45 degree; in bag with a deburring handle"
+B,1,Deburring system case with blades,Hand Tools,Hand Tools,1,"Clear case; blue ""deburring system"" label; blades inside"
+B,1,Sheet metal brackets / clips (bagged),Hardware,Pins & clips,~3,Black and zinc; unidentified
+B,1,Black bent metal scoop/plate,Misc,Brackets & plates,1,Unidentified; possibly a machine guard or dust scoop
+B,1,Red-handled tool,Hand Tools,Hand Tools,1,Mostly hidden; likely pliers or snips
+B,1,Small steel pin,Misc,Pins & clips,1,Loose in a bag
 B,2,Clear acrylic strips,Misc,Misc hardware,~14,Thin rectangular pieces in assorted lengths; likely offcuts
 B,2,"Magnet pieces (broken, ceramic/ferrite style)",Misc,Magnets,2,"Per user: magnets; dark gray/black broken pieces, each with a small mounting hole in a square tab; one is a larger curved piece about 6"" long, the other a smaller piece about 2""; strength not tested; Moved from H10"
 B,4,Allen key (L-shaped),Hand Tools,Hex keys,1,Size not visible; Moved from B2
@@ -210,15 +219,13 @@ B,16,Flex-head extension / ratchet bar,Hand Tools,Wrenches & ratchets,1,Chrome; 
 B,16,Quick-release extension bar (knurled),Hand Tools,Wrenches & ratchets,1,"Chrome; marked ""PULL"""
 B,16,Large 12-point box-end wrench,Hand Tools,Wrenches & ratchets,1,Chrome; large head
 B,16,Adjustable wrench (drop forged),Hand Tools,Wrenches & ratchets,1,"Large; stamped ""DROP"""
-B,17,Bauer tool manual (bagged),Documents,Documents,1,"Bauer, Calabasas CA; owner's manual & safety instructions; tool model not visible"
-B,17,Hercules tool manual (bagged),Documents,Documents,1,"Hercules, Calabasas CA; tool model not visible"
-B,17,Steel Ultimate hydraulic tool instructions (bagged),Documents,Documents,1,Hydraulic tool instruction sheet
-B,17,AFA Tooling BS1010 deburring blades,Blades,Blades,1 pack,"10 pcs, 45 degree; in bag with a deburring handle"
-B,17,Deburring system case with blades,Hand Tools,Hand Tools,1,"Clear case; blue ""deburring system"" label; blades inside"
-B,17,Sheet metal brackets / clips (bagged),Hardware,Pins & clips,~3,Black and zinc; unidentified
-B,17,Black bent metal scoop/plate,Misc,Brackets & plates,1,Unidentified; possibly a machine guard or dust scoop
-B,17,Red-handled tool,Hand Tools,Hand Tools,1,Mostly hidden; likely pliers or snips
-B,17,Small steel pin,Misc,Pins & clips,1,Loose in a bag
+B,17,"Stainless hex washer head self-drilling screws, bagged (short)",Fasteners,Self-drilling screws,~5 bags,"Left and center-left; about 1"" long; zip bags; counts not visible"
+B,17,"Stainless hex washer head self-drilling screws, bagged (medium)",Fasteners,Self-drilling screws,~2 bags,"Center; about 1-1/2"" long"
+B,17,"Stainless self-drilling screws, long, bagged",Fasteners,Self-drilling screws,1 bag,"Top right; about 1-1/2""-2"" long; includes some wafer/truss head types"
+B,17,"Stainless hex head self-drilling screws, bagged",Fasteners,Self-drilling screws,~2 bags,"Right side; about 1-1/4"" long; zip bags"
+B,17,"Stainless pan/washer head screws, bagged (#8 x 3/4"", 100 pcs)",Fasteners,Self-drilling screws,1 bag,"Right middle; label partly readable: 8 x 3/4"" (19mm), 100PCS; Made in China"
+B,17,"Stainless washer head screws, bagged (small)",Fasteners,Self-drilling screws,1 bag,Bottom left; small flat-washer-head screws with loose washers; count not visible
+B,17,"Stainless washer head screws, boxed (5.5 x 16, 50 pcs)",Fasteners,Self-drilling screws,2 boxes,Bottom center and right; small clear boxes; labels read 5.5*16 (50pcs); Made in China
 C,1,"Self-drilling pan/truss head screws (zinc, long)",Fasteners,Self-drilling screws,~200,"Roughly 2-3"" long; Phillips; many with drill points; majority of the bin"
 C,1,"Self-drilling screws, hex washer head",Fasteners,Self-drilling screws,~5,Zinc; mixed in with the pan head screws
 C,1,Dark/black coated screws (long),Fasteners,Assorted screws,~15,Bottom-left; flat and pan head
@@ -588,13 +595,11 @@ G,3,"Red painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted scre
 G,3,"Black painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; label reads #5 X 15, 1000 EA"
 G,3,"Orange painted Phillips pan head screws, bag",Fasteners,Painted screws,~1000,1 bag; label partly visible and shows 1000 EA; size partly cut off
 G,3,"White/gray painted Phillips pan head screws (#5 x 15), bags",Fasteners,Painted screws,~4000,"4 bags; 3 labels read #5 X 15 / 1000 EA, 1 label partly hidden; some bags may not be full"
-G,4,"Stainless hex washer head self-drilling screws, bagged (short)",Fasteners,Self-drilling screws,~5 bags,"Left and center-left; about 1"" long; zip bags; counts not visible"
-G,4,"Stainless hex washer head self-drilling screws, bagged (medium)",Fasteners,Self-drilling screws,~2 bags,"Center; about 1-1/2"" long"
-G,4,"Stainless self-drilling screws, long, bagged",Fasteners,Self-drilling screws,1 bag,"Top right; about 1-1/2""-2"" long; includes some wafer/truss head types"
-G,4,"Stainless hex head self-drilling screws, bagged",Fasteners,Self-drilling screws,~2 bags,"Right side; about 1-1/4"" long; zip bags"
-G,4,"Stainless pan/washer head screws, bagged (#8 x 3/4"", 100 pcs)",Fasteners,Self-drilling screws,1 bag,"Right middle; label partly readable: 8 x 3/4"" (19mm), 100PCS; Made in China"
-G,4,"Stainless washer head screws, bagged (small)",Fasteners,Self-drilling screws,1 bag,Bottom left; small flat-washer-head screws with loose washers; count not visible
-G,4,"Stainless washer head screws, boxed (5.5 x 16, 50 pcs)",Fasteners,Self-drilling screws,2 boxes,Bottom center and right; small clear boxes; labels read 5.5*16 (50pcs); Made in China
+G,4,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
+G,4,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
+G,4,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
+G,4,"Adhesive cable clips, dirty/older bag",Electrical,Cable clips & mounts,~40,Top right; dirty bag of the same style; count not visible
+G,4,Adhesive cable clips with 3M foam backing (small bag),Electrical,Cable clips & mounts,~15,Bottom left; white 3M foam adhesive pads; count estimated
 G,6,Conduit strap / pipe clamp,Hardware,Pipe & strap hangers,1,White painted; Moved from B5
 G,6,"Two-hole pipe straps / conduit straps, stainless",Hardware,Pipe & strap hangers,~28,"Stamped stainless; about 1"" wide strap, 2 mounting holes; some with a black rubber/foam liner; pipe sizes not confirmed"
 G,6,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed; Moved from O9
@@ -971,11 +976,6 @@ O,2,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknow
 O,2,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
 O,2,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
 O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-O,11,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
-O,11,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
-O,11,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
-O,11,"Adhesive cable clips, dirty/older bag",Electrical,Cable clips & mounts,~40,Top right; dirty bag of the same style; count not visible
-O,11,Adhesive cable clips with 3M foam backing (small bag),Electrical,Cable clips & mounts,~15,Bottom left; white 3M foam adhesive pads; count estimated
 P,2,"Fence/cable staples, gray, large (rusty)",Fasteners,Staples,~150,"Top left compartment; U-shaped wire staples, some rusty; length and gauge unconfirmed"
 P,2,"Insulated cable staples, yellow-coated",Fasteners,Staples,~60,Top right compartment; yellow plastic-coated crown staples (one blue-coated mixed in); size unconfirmed
 P,2,"Fence/cable staples, gray, medium (rusty)",Fasteners,Staples,~200,"Middle compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"

@@ -4,7 +4,7 @@ A,2,Knives & blades
 A,3,Router bits
 A,4,Taps & dies
 A,5,Countersinks & spade bits
-A,6,Empty
+A,6,Twist drill bits
 A,7,Rivet nuts & tool
 A,8,Taps & dies
 A,9,Rotary tool accessories
@@ -16,7 +16,7 @@ A,14,Plastic caps
 A,15,Hose clamps
 A,16,Clear knobs
 A,17,Grinding & brushes
-B,1,Twist drill bits
+B,1,Manuals & deburring
 B,2,Misc & oddballs
 B,3,Empty
 B,4,Allen keys
@@ -32,7 +32,7 @@ B,13,Empty
 B,14,Glue & brackets
 B,15,Staples & stapler
 B,16,Sockets & wrenches
-B,17,Manuals & deburring
+B,17,Stainless self-drilling screws
 C,1,Long screws
 C,2,Hex head screws
 C,3,Washers
@@ -104,7 +104,7 @@ F,17,Pipe nipples
 G,1,Empty
 G,2,Assorted screws
 G,3,Painted screws (bagged)
-G,4,Stainless self-drilling screws
+G,4,Adhesive cable clips
 G,5,Empty
 G,6,Pipe & conduit straps
 G,7,Conduit straps & clamps
@@ -196,7 +196,7 @@ O,7,Empty
 O,8,Empty
 O,9,Empty
 O,10,Empty
-O,11,Adhesive cable clips
+O,11,Empty
 O,12,Empty
 P,1,Empty
 P,2,Staples
