@@ -69,23 +69,26 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 17 done, 1 skipped, 128 to go (of 146)
+- **Steps:** 22 done, 1 skipped, 123 to go (of 146)
 - **Chains finished:** 3 of 39
 
 **Next up** (each move goes into the slot the previous one emptied):
 
 - Chain 5:
-  - Step 19: A3 → A2 (Router bits)
-  - Step 20: A6 → A3 (Twist drill bits)
-  - Step 21: A8 → A6 (Taps & dies)
-  - Step 22: B7 → A8 (Small screwdrivers)
-  - Step 23: H13 → B7 (Diamond blades & tools)
   - Step 24: N2 → H13 (Plastic wall anchors)
 - Chain 6:
   - Step 25: F4 → B12 (Nails)
   - Step 26: G9 → F4 (Heat shrink tubing)
   - Step 27: E15 → G9 (Outlets & switches)
   - Step 28: N5 → E15 (Large nuts & studs)
+- Chain 7:
+  - Step 29: J2 → B13 (Cap nails)
+- Chain 8:
+  - Step 30: D9 → C9 (Deck screws)
+  - Step 31: F7 → D9 (Hex bolts)
+  - Step 32: L2 → F7 (Quick wire connectors)
+- Chain 9:
+  - Step 33: C13 → C11 (Painted screws (bagged))
 
 **Skipped:**
 

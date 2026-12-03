@@ -1,12 +1,12 @@
 Bin Letter,Bin Number,Contents
 A,1,Rotary tool accessories
-A,2,Empty
-A,3,Router bits
+A,2,Router bits
+A,3,Twist drill bits
 A,4,Driver bits & bit holders
 A,5,Countersinks & spade bits
-A,6,Twist drill bits
+A,6,Taps & dies
 A,7,Taps & dies
-A,8,Taps & dies
+A,8,Small screwdrivers
 A,9,Allen keys
 A,10,Washers
 A,11,Wrenches
@@ -22,7 +22,7 @@ B,3,Welding supplies
 B,4,Face masks
 B,5,Saw blades
 B,6,Knives & blades
-B,7,Small screwdrivers
+B,7,Diamond blades & tools
 B,8,Punches
 B,9,Pens & pencils
 B,10,Paint brushes
@@ -130,7 +130,7 @@ H,9,Cleaning brushes
 H,10,Empty
 H,11,"Hex, lock & acorn nuts"
 H,12,Grommets & rubber washers
-H,13,Diamond blades & tools
+H,13,Empty
 H,14,Empty
 H,15,Conduit couplings & nipples
 H,16,EMT & conduit fittings

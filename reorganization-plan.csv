@@ -17,11 +17,11 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 16,3,G3,C13,Painted screws (bagged),Screws,Painted screws,Done,,Small
 17,3,M5,G3,Conduit fittings,Electrical,Conduit & fittings,Skipped,Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5,Small
 18,4,A2,B6,Knives & blades,Tools,Blades & knives,Done,,Small
-19,5,A3,A2,Router bits,Tools,Router & rotary,,,Small
-20,5,A6,A3,Twist drill bits,Tools,Bits & drivers,,,Small
-21,5,A8,A6,Taps & dies,Tools,Taps & dies,,,Small
-22,5,B7,A8,Small screwdrivers,Tools,Hand tools,,,Small
-23,5,H13,B7,Diamond blades & tools,Tools,Blades & knives,,,Small
+19,5,A3,A2,Router bits,Tools,Router & rotary,Done,,Small
+20,5,A6,A3,Twist drill bits,Tools,Bits & drivers,Done,,Small
+21,5,A8,A6,Taps & dies,Tools,Taps & dies,Done,,Small
+22,5,B7,A8,Small screwdrivers,Tools,Hand tools,Done,,Small
+23,5,H13,B7,Diamond blades & tools,Tools,Blades & knives,Done,,Small
 24,5,N2,H13,Plastic wall anchors,Anchors,Hollow-wall anchors,,,Small
 25,6,F4,B12,Nails,Staples & nails,Nails,,,Small
 26,6,G9,F4,Heat shrink tubing,Electrical,Wire & terminals,,,Small
