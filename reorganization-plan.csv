@@ -27,11 +27,11 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 26,7,J2,B13,Cap nails,Staples & nails,Nails,Done,,Medium
 27,8,D9,C9,Deck screws,Screws,"Wood, deck & drywall",Done,,Small
 28,8,F8,D9,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
-29,9,C8,C11,Pocket hole screws,Screws,"Wood, deck & drywall",,,Small
-30,9,J3,C8,Black & assorted screws,Screws,Self-drilling & sheet metal,,,Small
-31,10,G2,D8,Assorted screws,Screws,Assorted,,,Small
-32,10,G7,G2,Conduit straps & clamps,Electrical,Straps & clips,,,Small
-33,10,H7,G7,Gas & flare fittings,Plumbing,Plumbing,,,Small
+29,9,C8,C11,Pocket hole screws,Screws,"Wood, deck & drywall",Done,,Small
+30,9,J3,C8,Black & assorted screws,Screws,Self-drilling & sheet metal,Done,,Small
+31,10,G2,D8,Assorted screws,Screws,Assorted,Done,,Small
+32,10,G7,G2,Conduit straps & clamps,Electrical,Straps & clips,Done,,Small
+33,10,H7,G7,Gas & flare fittings,Plumbing,Plumbing,Done,,Small
 34,11,C12,D10,Toilet & plumbing bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
 35,11,C4,C12,Colored screws,Screws,Painted,,,Small
 36,11,H3,C4,Self-drilling screws,Screws,Self-drilling & sheet metal,,,Small

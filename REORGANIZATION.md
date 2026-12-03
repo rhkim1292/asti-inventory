@@ -88,18 +88,11 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 27 done, 1 skipped, 130 to go (of 158)
-- **Chains finished:** 7 of 38
+- **Steps:** 32 done, 1 skipped, 125 to go (of 158)
+- **Chains finished:** 9 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 9:
-  - Step 29: C8 → C11 (Pocket hole screws)
-  - Step 30: J3 → C8 (Black & assorted screws)
-- Chain 10:
-  - Step 31: G2 → D8 (Assorted screws)
-  - Step 32: G7 → G2 (Conduit straps & clamps)
-  - Step 33: H7 → G7 (Gas & flare fittings)
 - Chain 11:
   - Step 34: C12 → D10 (Toilet & plumbing bolts)
   - Step 35: C4 → C12 (Colored screws)
@@ -107,6 +100,12 @@ _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
   - Step 37: K5 → H3 (Drywall anchors & screws)
 - Chain 12:
   - Step 38: F7 → D11 (Hex bolts)
+  - Step 39: G9 → F7 (Heat shrink tubing)
+  - Step 40: E11 → G9 (Hooks, eyes & chain)
+  - Step 41: E5 → E11 (Bolts & washers)
+  - Step 42: K1 → E5 (Bolts, screws & nuts)
+- Chain 13:
+  - Step 43: D9 → D12 (Hex bolts & nuts)
 
 **Skipped:**
 

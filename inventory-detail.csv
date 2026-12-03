@@ -305,7 +305,10 @@ C,7,"Wood screws, steel/black, medium to long",Fasteners,Wood screws,~20,"Flat h
 C,7,Zinc screws,Fasteners,Assorted screws,~8,"Several lengths; flat and washer head; about 1""-2""; Moved from G5"
 C,7,Gold/yellow coated screw,Fasteners,Assorted screws,1,"Right side; about 2-1/2"" long; coarse thread; Moved from G5"
 C,7,"Long machine screw, zinc",Fasteners,Machine screws,1,"Right-center; about 2"" long; round head; Moved from G5"
-C,8,Zinc washer-head (pocket hole style) screws,Fasteners,Pocket hole screws,~80,"Coarse thread, wide flat washer head; roughly 1-1.5"" long; likely pocket-hole screws"
+C,8,Black flat head self-drilling screws (Phillips),Fasteners,Self-drilling screws,~500,"Bottom left compartment; black oxide; about 3/4"" to 1"" long; sizes not confirmed"
+C,8,"Black machine screws, truss/pan head (Phillips), long",Fasteners,Machine screws,~45,"Bottom right compartment; about 1"" to 2"" long; black oxide; sizes not confirmed (looks like #10 or 1/4"")"
+C,8,Black socket head cap screw,Fasteners,Socket head screws,1,"Bottom right compartment; about 1"" long; mixed in with the machine screws"
+C,8,Self-drilling/self-tapping hex head screws,Fasteners,Self-drilling screws,~6,"Mixed lengths, some rusty; sizes unconfirmed; Moved from J6"
 C,9,"Yellow/tan coated wood screws (deck/construction, star drive)",Fasteners,Wood screws,~450,"Roughly 2-2.5"" long; bugle head, coarse thread; likely a deck or structural wood screw"
 C,9,Driver bit (loose),Driver Bits,Driver Bits,1,Red-banded impact bit in the middle of the pile
 C,10,"Flat head self-drilling screws (zinc, Phillips)",Fasteners,Self-drilling screws,~25,"Right side; countersunk heads with drill points; 1-2"" long; Moved from C9"
@@ -318,6 +321,7 @@ C,10,White-coated flat head screws,Fasteners,Assorted screws,~15,"Third row, mid
 C,10,Stainless/nickel flat head screws (small),Fasteners,Assorted screws,~200,"Third row, right; small and mixed"
 C,10,"Zinc flat head Phillips screws (small), bottom-left",Fasteners,Assorted screws,~1000,Bottom-left compartment; densely packed
 C,10,"Zinc flat head Phillips screws (small), bottom-right",Fasteners,Assorted screws,~1000,Bottom-right compartment; densely packed
+C,11,Zinc washer-head (pocket hole style) screws,Fasteners,Pocket hole screws,~80,"Coarse thread, wide flat washer head; roughly 1-1.5"" long; likely pocket-hole screws"
 C,12,Brass closet (toilet) bolts with flat plates,Fasteners,Plumbing & air fittings,~4,Long brass bolts with slotted plates attached
 C,12,"Brass bolts (loose, long)",Fasteners,Hex bolts,~5,"Machine thread; some with flat heads; 2-3"" long"
 C,12,Brass hex nuts,Fasteners,Hex nuts,~6,Loose; mixed with the bolts
@@ -391,6 +395,22 @@ D,7,Cylinder lock with keys,Hardware,"Hinges, latches & catches",1,Bottom left; 
 D,7,Bagged hardware pieces,Hardware,Misc hardware,~2 bags,Bottom-left and right-middle clear bags; contents partly visible
 D,7,"Box labeled ""Door Latches""",Hardware,"Hinges, latches & catches",1 box,Handwritten label on a white box; contents unknown
 D,7,Long steel bolts / rods,Hardware,Tube & bar stock,~3,Bottom; includes a long threaded bolt and a splined pin
+D,8,Black drywall/coarse screws,Fasteners,Drywall screws,~600,Top left compartment; short; black phosphate or coated; sizes not confirmed
+D,8,Zinc flat head Phillips screws,Fasteners,Assorted screws,~1000,Top right compartment; short; sizes not confirmed
+D,8,"Mixed flat head screws (zinc, brass, black)",Fasteners,Assorted screws,~200,"Second row left; brass ~60, zinc ~120, black ~20; mixed lengths about 1""-1-1/2"""
+D,8,"Zinc flat head Phillips screws (#8 x 1"") pack",Fasteners,Assorted screws,1-2 packs,"Second row middle; blue opened pack labeled flat head Phillips, zinc, #8 x 1""; count not visible"
+D,8,"Dark flat head screws, loose",Fasteners,Assorted screws,~15,"Second row middle; next to the packs; about 1-1/2"" long"
+D,8,Stainless/zinc small flat and pan head screws,Fasteners,Assorted screws,~1000,Second row right; small; mixed heads; sizes not confirmed
+D,8,"Zinc flat head screws, loose",Fasteners,Assorted screws,~200,"Third row left; about 1"" long; includes a small bag of tiny screws"
+D,8,Small plastic boxes (CAUTION sharp objects labels),Accessories,Misc hardware,2,Third row left; closed; contents not visible
+D,8,Stainless flat head Phillips screws,Fasteners,Assorted screws,~500,"Third row middle; about 1"" long; sizes not confirmed"
+D,8,"Stainless pan and flat head screws, small",Fasteners,Assorted screws,~1000,Third row right; small; mixed heads; sizes not confirmed
+D,8,"Stainless flat head screws, small",Fasteners,Assorted screws,~700,Bottom left compartment; sizes not confirmed
+D,8,Black long screws,Fasteners,Assorted screws,~10,"Bottom middle; about 2""-3"" long; coarse thread"
+D,8,Brass washer-head screws (boxed),Fasteners,Assorted screws,~60,Bottom middle; in a small clear box; sizes not confirmed
+D,8,"Stainless flat head screws, loose",Fasteners,Assorted screws,~100,Bottom middle; mixed in with the black screws
+D,8,Bagged zinc/stainless screws,Fasteners,Assorted screws,~150,Bottom right; in a clear bag; sizes not confirmed
+D,8,"Black flat head screws, small",Fasteners,Assorted screws,~40,Bottom right; loose
 D,9,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~60,"Top left compartment; about 4""-5"" long; some rusty or red-painted heads; a few carriage bolts and washers mixed in; sizes not confirmed"
 D,9,"Hex bolts, galvanized, medium",Fasteners,Hex bolts,~15,"Top right compartment; about 3""-4"" long; some rusty"
 D,9,"Hex nuts, galvanized/gray",Fasteners,Hex nuts,~80,Top right compartment; some are lock nuts; sizes not confirmed
@@ -600,22 +620,9 @@ F,17,Long threaded steel nipple,Plumbing,Plumbing & air fittings,1,"Left center;
 F,17,"Threaded steel nipples, long",Plumbing,Plumbing & air fittings,~35,"Middle section; about 4"" long; fully threaded; sizes not confirmed"
 F,17,"Threaded steel nipples, medium",Plumbing,Plumbing & air fittings,~30,"Bottom section; about 3""-4"" long; sizes not confirmed"
 F,17,"Threaded steel nipples, short",Plumbing,Plumbing & air fittings,~10,"Bottom right; about 1-1/2""-2"" long"
-G,2,Black drywall/coarse screws,Fasteners,Drywall screws,~600,Top left compartment; short; black phosphate or coated; sizes not confirmed
-G,2,Zinc flat head Phillips screws,Fasteners,Assorted screws,~1000,Top right compartment; short; sizes not confirmed
-G,2,"Mixed flat head screws (zinc, brass, black)",Fasteners,Assorted screws,~200,"Second row left; brass ~60, zinc ~120, black ~20; mixed lengths about 1""-1-1/2"""
-G,2,"Zinc flat head Phillips screws (#8 x 1"") pack",Fasteners,Assorted screws,1-2 packs,"Second row middle; blue opened pack labeled flat head Phillips, zinc, #8 x 1""; count not visible"
-G,2,"Dark flat head screws, loose",Fasteners,Assorted screws,~15,"Second row middle; next to the packs; about 1-1/2"" long"
-G,2,Stainless/zinc small flat and pan head screws,Fasteners,Assorted screws,~1000,Second row right; small; mixed heads; sizes not confirmed
-G,2,"Zinc flat head screws, loose",Fasteners,Assorted screws,~200,"Third row left; about 1"" long; includes a small bag of tiny screws"
-G,2,Small plastic boxes (CAUTION sharp objects labels),Accessories,Misc hardware,2,Third row left; closed; contents not visible
-G,2,Stainless flat head Phillips screws,Fasteners,Assorted screws,~500,"Third row middle; about 1"" long; sizes not confirmed"
-G,2,"Stainless pan and flat head screws, small",Fasteners,Assorted screws,~1000,Third row right; small; mixed heads; sizes not confirmed
-G,2,"Stainless flat head screws, small",Fasteners,Assorted screws,~700,Bottom left compartment; sizes not confirmed
-G,2,Black long screws,Fasteners,Assorted screws,~10,"Bottom middle; about 2""-3"" long; coarse thread"
-G,2,Brass washer-head screws (boxed),Fasteners,Assorted screws,~60,Bottom middle; in a small clear box; sizes not confirmed
-G,2,"Stainless flat head screws, loose",Fasteners,Assorted screws,~100,Bottom middle; mixed in with the black screws
-G,2,Bagged zinc/stainless screws,Fasteners,Assorted screws,~150,Bottom right; in a clear bag; sizes not confirmed
-G,2,"Black flat head screws, small",Fasteners,Assorted screws,~40,Bottom right; loose
+G,2,"Conduit hangers / pipe clamps with screw, zinc",Electrical,Conduit straps,3,Top left compartment; spring-steel clamp with machine screw; one marked Halex; sizes not confirmed
+G,2,"One-hole EMT straps, zinc",Electrical,Conduit straps,~90,Top right compartment; stamped zinc; some marked with trade size; sizes not confirmed
+G,2,"Two-hole EMT straps, zinc, some with black liner",Electrical,Conduit straps,~30,Bottom compartment; some marked Halex and 1/2 EMT; a few with black rubber liners; one rusty; sizes not confirmed
 G,4,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 G,4,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 G,4,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
@@ -625,9 +632,14 @@ G,6,Conduit strap / pipe clamp,Hardware,Pipe & strap hangers,1,White painted; Mo
 G,6,"Two-hole pipe straps / conduit straps, stainless",Hardware,Pipe & strap hangers,~28,"Stamped stainless; about 1"" wide strap, 2 mounting holes; some with a black rubber/foam liner; pipe sizes not confirmed"
 G,6,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed; Moved from O9
 G,6,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment; nail-guard plates marked Halex Protector Plate; Moved from O9
-G,7,"Conduit hangers / pipe clamps with screw, zinc",Electrical,Conduit straps,3,Top left compartment; spring-steel clamp with machine screw; one marked Halex; sizes not confirmed
-G,7,"One-hole EMT straps, zinc",Electrical,Conduit straps,~90,Top right compartment; stamped zinc; some marked with trade size; sizes not confirmed
-G,7,"Two-hole EMT straps, zinc, some with black liner",Electrical,Conduit straps,~30,Bottom compartment; some marked Halex and 1/2 EMT; a few with black rubber liners; one rusty; sizes not confirmed
+G,7,"Flare fittings, brass/yellow zinc (male flare x male NPT, unions, adapters)",Plumbing,Plumbing & air fittings,~22,"Mix of brass, yellow-zinc and plated steel; flare ends and tapered pipe threads; several with pipe dope or tape; sizes not confirmed"
+G,7,"Brass pipe elbows, street/male-female",Plumbing,Plumbing & air fittings,~4,Left and center; brass; some with thread tape; sizes not confirmed
+G,7,Galvanized and black pipe nipples/fittings,Plumbing,Plumbing & air fittings,~4,Black pipe nipple with galvanized coupling and a galvanized nipple; sizes not confirmed
+G,7,Brass ball valves,Plumbing,Plumbing & air fittings,2,"Bottom left with red handle, marked 20 48; top right with yellow handle marked NOT FOR USE WITH POTABLE WATER (gas valve); sizes not confirmed"
+G,7,"Excess flow valves (gas), brass",Plumbing,Plumbing & air fittings,2,Marked FLOW with arrows; one purple label and one green label (Series 1561 style); sizes not confirmed
+G,7,Brass compression nuts,Plumbing,Plumbing & air fittings,2,Upper left; hex; sizes not confirmed
+G,7,"Everbilt hose barb adapter, 3/8"" ID x 3/8"" FIP (pack)",Plumbing,Plumbing & air fittings,1 pack,"Item 681 387, LFA-298; sealed bag; 1 piece"
+G,7,Brass compression fitting / flare nut union,Plumbing,Plumbing & air fittings,~2,Includes one with a yellow Eastman tag; sizes not confirmed
 G,8,"Two-hole EMT straps, zinc (1/2"" EMT, Halex)",Electrical,Conduit straps,~70,"Stamped zinc; several marked 1/2"" EMT / Halex; some with black liner visible; most about 1/2"" size"
 G,8,"Two-hole EMT straps, larger, zinc/galvanized",Electrical,Conduit straps,~8,"Top right and bottom right; larger diameter, likely 3/4"" or 1""; some dull or rusty; size not confirmed"
 G,9,Black heat shrink tubing assortment kits (compartment cases),Electrical,Heat shrink,2,Two clear 8-compartment cases with lids open; black tubing in sizes from about 2mm to 13mm; marked 125C; WTT TUBE and ReSuoG TUBE branding (partly readable)
@@ -699,14 +711,6 @@ H,4,Dark expansion anchor with hex head,Hardware,Concrete anchors,1,"Left side; 
 H,4,"Stainless steel sleeve anchors (hex bolt type), loose",Hardware,Concrete anchors,~8,"Knurled sleeve with hex head bolt, some with washer and nut attached; about 2""-3"" long; diameter not confirmed; Moved from H5"
 H,4,"Stainless steel sleeve anchors, bagged",Hardware,Concrete anchors,1 bag (~4),Zip bag; about 4 anchors visible; same style as the loose ones; Moved from H5
 H,4,"Sleeve anchors (hex bolt type), zinc/steel",Hardware,Concrete anchors,~5,"About 2""-5"" long; one marked 3/8 (likely 3/8""); some with washer attached; includes 2 long dark ones along the left edge and 2 shorter zinc ones at the bottom; Moved from H6"
-H,7,"Flare fittings, brass/yellow zinc (male flare x male NPT, unions, adapters)",Plumbing,Plumbing & air fittings,~22,"Mix of brass, yellow-zinc and plated steel; flare ends and tapered pipe threads; several with pipe dope or tape; sizes not confirmed"
-H,7,"Brass pipe elbows, street/male-female",Plumbing,Plumbing & air fittings,~4,Left and center; brass; some with thread tape; sizes not confirmed
-H,7,Galvanized and black pipe nipples/fittings,Plumbing,Plumbing & air fittings,~4,Black pipe nipple with galvanized coupling and a galvanized nipple; sizes not confirmed
-H,7,Brass ball valves,Plumbing,Plumbing & air fittings,2,"Bottom left with red handle, marked 20 48; top right with yellow handle marked NOT FOR USE WITH POTABLE WATER (gas valve); sizes not confirmed"
-H,7,"Excess flow valves (gas), brass",Plumbing,Plumbing & air fittings,2,Marked FLOW with arrows; one purple label and one green label (Series 1561 style); sizes not confirmed
-H,7,Brass compression nuts,Plumbing,Plumbing & air fittings,2,Upper left; hex; sizes not confirmed
-H,7,"Everbilt hose barb adapter, 3/8"" ID x 3/8"" FIP (pack)",Plumbing,Plumbing & air fittings,1 pack,"Item 681 387, LFA-298; sealed bag; 1 piece"
-H,7,Brass compression fitting / flare nut union,Plumbing,Plumbing & air fittings,~2,Includes one with a yellow Eastman tag; sizes not confirmed
 H,9,"Wire scratch brushes, mini (steel and brass bristle)",Hand Tools,Cleaning brushes,~6,"Plastic-handled; includes red/black, black/teal, double-ended brass/steel and black/gray types; some with brass bristles"
 H,9,"Nylon bristle brush, long handle (black)",Hand Tools,Cleaning brushes,1,Top; black plastic handle; nylon-style bristles
 H,9,Toothbrushes used as brushes,Hand Tools,Cleaning brushes,2,1 blue Colgate toothbrush and 1 bamboo toothbrush with green bristles
@@ -810,10 +814,6 @@ I,12,Gray rubber-coated wing knobs/thumb screws,Hardware,Knobs,~3,Top left; gray
 I,12,Slotted black steel bracket plate,Hardware,Brackets & plates,1,"Top left; flat plate with slot and right-angle bend, likely an adjustable guide bracket; purpose not confirmed"
 I,12,Brass-colored butt hinge,Hardware,"Hinges, latches & catches",1,"Top center; flat, about 4"" long; gold finish"
 I,12,"Small machine screws and washers, loose",Fasteners,Machine screws,~6,Top; zinc and black; sizes not confirmed
-J,3,Black flat head self-drilling screws (Phillips),Fasteners,Self-drilling screws,~500,"Bottom left compartment; black oxide; about 3/4"" to 1"" long; sizes not confirmed"
-J,3,"Black machine screws, truss/pan head (Phillips), long",Fasteners,Machine screws,~45,"Bottom right compartment; about 1"" to 2"" long; black oxide; sizes not confirmed (looks like #10 or 1/4"")"
-J,3,Black socket head cap screw,Fasteners,Socket head screws,1,"Bottom right compartment; about 1"" long; mixed in with the machine screws"
-J,3,Self-drilling/self-tapping hex head screws,Fasteners,Self-drilling screws,~6,"Mixed lengths, some rusty; sizes unconfirmed; Moved from J6"
 J,5,Red insulated spade/fork terminals (22-18 AWG),Electrical,Crimp terminals,~15,"Spread across top-row and middle compartments; red vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
 J,5,Blue insulated spade/fork terminals (16-14 AWG),Electrical,Crimp terminals,~15,"Spread across top-row, middle and lower-left compartments; blue vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
 J,5,"Insulated ring terminals, red and blue",Electrical,Crimp terminals,~8,Middle and right compartments; ring tongues; stud sizes not confirmed

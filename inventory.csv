@@ -40,10 +40,10 @@ C,4,Colored screws
 C,5,Hex head screws
 C,6,Wafer head screws
 C,7,Wood screws
-C,8,Pocket hole screws
+C,8,Black & assorted screws
 C,9,Deck screws
 C,10,Flat head screws
-C,11,Empty
+C,11,Pocket hole screws
 C,12,Toilet & plumbing bolts
 C,13,Painted screws (bagged)
 C,14,Lag screws
@@ -57,7 +57,7 @@ D,4,Brass screws
 D,5,Machine screws
 D,6,Small screws
 D,7,Door hardware
-D,8,Empty
+D,8,Assorted screws
 D,9,Hex bolts & nuts
 D,10,Empty
 D,11,Empty
@@ -102,12 +102,12 @@ F,15,Conduit pipe
 F,16,Cut tube stock
 F,17,Pipe nipples
 G,1,Empty
-G,2,Assorted screws
+G,2,Conduit straps & clamps
 G,3,Empty
 G,4,Adhesive cable clips
 G,5,Empty
 G,6,Pipe & conduit straps
-G,7,Conduit straps & clamps
+G,7,Gas & flare fittings
 G,8,EMT straps
 G,9,Heat shrink tubing
 G,10,Cable connectors
@@ -124,7 +124,7 @@ H,3,Self-drilling screws
 H,4,Sleeve anchors
 H,5,Empty
 H,6,Empty
-H,7,Gas & flare fittings
+H,7,Empty
 H,8,Empty
 H,9,Cleaning brushes
 H,10,Empty
@@ -149,7 +149,7 @@ I,11,Wire connectors
 I,12,Brackets & knobs
 J,1,Empty
 J,2,Empty
-J,3,Black & assorted screws
+J,3,Empty
 J,4,Empty
 J,5,Wire terminals
 J,6,Empty
