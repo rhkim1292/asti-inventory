@@ -1,17 +1,17 @@
 Bin Letter,Bin Number,Contents
-A,1,Driver bits & bit holders
+A,1,Rotary tool accessories
 A,2,Knives & blades
 A,3,Router bits
-A,4,Taps & dies
+A,4,Driver bits & bit holders
 A,5,Countersinks & spade bits
 A,6,Twist drill bits
-A,7,Rivet nuts & tool
+A,7,Taps & dies
 A,8,Taps & dies
-A,9,Rotary tool accessories
+A,9,Allen keys
 A,10,Washers
 A,11,Wrenches
 A,12,Washers
-A,13,Empty
+A,13,Sockets & wrenches
 A,14,Plastic caps
 A,15,Hose clamps
 A,16,Clear knobs
@@ -19,7 +19,7 @@ A,17,Grinding & brushes
 B,1,Manuals & deburring
 B,2,Misc & oddballs
 B,3,Empty
-B,4,Allen keys
+B,4,Face masks
 B,5,Saw blades
 B,6,Empty
 B,7,Small screwdrivers
@@ -31,7 +31,7 @@ B,12,Empty
 B,13,Empty
 B,14,Glue & brackets
 B,15,Staples & stapler
-B,16,Sockets & wrenches
+B,16,Hex sheet metal screws
 B,17,Stainless self-drilling screws
 C,1,Long screws
 C,2,Hex head screws
@@ -62,7 +62,7 @@ D,9,Deck screws
 D,10,Empty
 D,11,Empty
 D,12,Empty
-D,13,Face masks
+D,13,Hex bolts & cap screws
 D,14,Hose fittings
 D,15,Hex bolt sets
 D,16,Rigging hardware
@@ -84,7 +84,7 @@ E,14,Empty
 E,15,Outlets & switches
 E,16,Conduit fittings
 E,17,Ground clamps
-F,1,Hex sheet metal screws
+F,1,Rivet nuts & tool
 F,2,Nails
 F,3,Nails
 F,4,Nails
@@ -93,7 +93,7 @@ F,6,Toggle & molly anchors
 F,7,Hex bolts
 F,8,Hex bolts & nuts
 F,9,Hex bolts
-F,10,Hex bolts & cap screws
+F,10,Heat shrink tubing
 F,11,Large bolts & nuts
 F,12,Conduit bushings
 F,13,EMT couplings
@@ -164,7 +164,7 @@ K,2,Empty
 K,3,Empty
 K,4,Screws & couplers
 K,5,Drywall anchors & screws
-K,6,Heat shrink tubing
+K,6,Empty
 K,7,Empty
 K,8,Large hex bolts
 K,9,Empty

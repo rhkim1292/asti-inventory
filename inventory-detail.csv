@@ -1,27 +1,23 @@
 Bin Letter,Bin Number,Item,Category,Family,Qty,Notes
-A,1,Phillips #2 impact driver bits,Driver Bits,Driver Bits,~15,Mixed lengths; blue and red color bands; some rusty
-A,1,Phillips driver bits (standard),Driver Bits,Driver Bits,~5,Mixed brands/lengths
-A,1,Slotted driver bit,Driver Bits,Driver Bits,1,
-A,1,Square/Torx driver bits,Driver Bits,Driver Bits,~3,Short insert bits; approximate - hard to tell from photo
-A,1,"Magnetic nut drivers (1/4"" hex shank)",Nut Drivers,Nut Drivers,~8,Assorted sizes; one marked 8mm
-A,1,Quick-release magnetic bit holders,Bit Holders & Adapters,Bit Holders & Adapters,~4,Includes red knurled-collar holder and DeWalt holder
-A,1,Long quick-release bit extension (spiral shaft),Bit Holders & Adapters,Bit Holders & Adapters,1,Knurled chuck on end
-A,1,Hex shank bit extension with red collar,Bit Holders & Adapters,Bit Holders & Adapters,1,
-A,1,Large hex bit / hex adapter,Bit Holders & Adapters,Bit Holders & Adapters,1,Oversized black hex piece
-A,1,Right-angle drill attachment,Bit Holders & Adapters,Bit Holders & Adapters,1,Black
-A,1,Belt-clip bit holder,Accessories,Bit Holders & Adapters,1,Black
-A,1,"Screw extractor set (5 pc, double-ended, gold-coated) in black plastic case",Drill Bits,Screw extractors,5,"1/4"" hex shank; each bit is an extractor on one end and a drill on the other; only the largest is readable (HSS 4341 #4); other sizes unconfirmed; case was first logged as a rubber block/pad"
-A,1,Hex socket bits (bagged),Driver Bits,Driver Bits,~6,Ziploc bag; contents identified by user; count estimated from the bin photo; sizes unconfirmed
-A,1,"Phillips bit in magnetic holder (gold-tipped, 1/4"" hex)",Driver Bits,Driver Bits,1,Moved from Q6
-A,1,"Craftsman 1/4"" ratchet",Hand Tools,Wrenches & ratchets,1,Model 41716; Made in USA
-A,1,Socket (Craftsman chrome),Sockets,Sockets,1,Size not visible
-A,1,Hex-shank socket adapter,Bit Holders & Adapters,Bit Holders & Adapters,1,Rusty; hex drive on one end; Moved from B2
-A,1,Kobalt magnetic bit holder (blue),Bit Holders & Adapters,Bit Holders & Adapters,1,"Top right; 1/4"" hex; Moved from B3"
-A,1,Round metal hub with set screws,Misc,Misc hardware,1,Rusty; ring with ~8 bolts around the center; unidentified; Moved from B2
-A,1,"Magnetic nut drivers (1/4"" hex shank)",Nut Drivers,Nut Drivers,~4,Rusty; top compartment; Moved from B4
-A,1,Bit holders / bit extensions,Bit Holders & Adapters,Bit Holders & Adapters,~5,Includes red-banded magnetic holder; some rusty; Moved from B4
-A,1,Impact socket adapter,Bit Holders & Adapters,Bit Holders & Adapters,1,Black; hex shank; Moved from B4
-A,1,Brass-colored hex socket driver,Nut Drivers,Nut Drivers,1,"Short, 1/4"" hex shank; Moved from B4"
+A,1,Sanding bands / drums (red-brown),Rotary Tool Accessories,Rotary Tool Accessories,~5,Cylindrical sanding sleeves
+A,1,Rubber sanding drum mandrel,Rotary Tool Accessories,Rotary Tool Accessories,1,Black rubber drum on shank
+A,1,Abrasive and felt discs (loose),Rotary Tool Accessories,Rotary Tool Accessories,~8,"Maroon, tan, black; polishing/sanding discs with center hole"
+A,1,Felt polishing wheel,Rotary Tool Accessories,Rotary Tool Accessories,1,Small
+A,1,Diamond cutting discs,Rotary Tool Accessories,Rotary Tool Accessories,~4,Thin diamond-coated discs
+A,1,Mounted grinding stones,Rotary Tool Accessories,Rotary Tool Accessories,~3,Pink/purple and red-orange; on shanks
+A,1,Abrasive cleaning blocks on mandrels,Rotary Tool Accessories,Rotary Tool Accessories,2,Gray blocks
+A,1,Wire cup brush,Rotary Tool Accessories,Rotary Tool Accessories,1,On shank
+A,1,Small wire brushes,Rotary Tool Accessories,Rotary Tool Accessories,~2,Includes a small bristle brush and a wire wheel on shank
+A,1,Mandrels / shanks (bare),Rotary Tool Accessories,Rotary Tool Accessories,~6,"Thin 1/8"" style shanks"
+A,1,Small drill bits,Drill Bits,Drill Bits,~2,Black-coated; thin
+A,1,Collet wrench (small),Rotary Tool Accessories,Rotary Tool Accessories,1,Thin steel
+A,1,Chicago Electric rotary saw blade kit (6 pc),Rotary Tool Accessories,Rotary Tool Accessories,1,"Item 67224; 1/8"" shank; carded; 5 blades + mandrel; Moved from B3"
+A,1,"Wire brushes (cup, wheel and pencil) on 1/8"" shanks",Rotary Tool Accessories,Rotary Tool Accessories,~12,Steel and brass; assorted shapes; Moved from B3
+A,1,Mounted grinding stones,Rotary Tool Accessories,Rotary Tool Accessories,~8,"Pink, gray, blue; various shapes; Moved from B3"
+A,1,Carbide burrs / rotary files (bagged),Rotary Tool Accessories,Rotary Tool Accessories,~15,In clear Ziploc bags; assorted shapes; Moved from B3
+A,1,Sanding drums and bands (bagged),Rotary Tool Accessories,Rotary Tool Accessories,~8,Red-brown bands; in bag; Moved from B3
+A,1,Mandrels and other shanks (loose),Rotary Tool Accessories,Rotary Tool Accessories,~15,Includes some collet pieces; Moved from B3
+A,1,Cutting wheel (abrasive),Rotary Tool Accessories,Rotary Tool Accessories,~2,Thin discs on shanks; Moved from B3
 A,2,"Hook knives (wood handle, red blade)",Knives,Knives,2,Carpet/linoleum style hook blade
 A,2,Wood-handled knife with blue-taped blade,Knives,Knives,1,Makeshift handle wrap
 A,2,Wood-handled knife (dark blade),Knives,Knives,1,Possibly a flooring knife; partly hidden
@@ -44,7 +40,29 @@ A,3,Twist drill bits,Drill Bits,Drill Bits,~2,
 A,3,Forstner bit,Drill Bits,Drill Bits,1,Bottom right of drawer
 A,3,Long black rods,Misc,Tube & bar stock,~2,Unidentified - possibly extensions or pin stock
 A,3,End mill / spiral router bit,Router Bits,Router Bits,1,Top-left compartment; Moved from A5
-A,4,Pittsburgh 21 pc SAE tap & die set,Taps & Dies,Taps & Dies,2,"Harbor Freight item 61398; sizes 6-32 to 1/2""-13 NC plus 1/8""-27 NPT; cased. One case appears to hold a tap wrench marked M3-M12, so contents may be mixed"
+A,4,Phillips #2 impact driver bits,Driver Bits,Driver Bits,~15,Mixed lengths; blue and red color bands; some rusty
+A,4,Phillips driver bits (standard),Driver Bits,Driver Bits,~5,Mixed brands/lengths
+A,4,Slotted driver bit,Driver Bits,Driver Bits,1,
+A,4,Square/Torx driver bits,Driver Bits,Driver Bits,~3,Short insert bits; approximate - hard to tell from photo
+A,4,"Magnetic nut drivers (1/4"" hex shank)",Nut Drivers,Nut Drivers,~8,Assorted sizes; one marked 8mm
+A,4,Quick-release magnetic bit holders,Bit Holders & Adapters,Bit Holders & Adapters,~4,Includes red knurled-collar holder and DeWalt holder
+A,4,Long quick-release bit extension (spiral shaft),Bit Holders & Adapters,Bit Holders & Adapters,1,Knurled chuck on end
+A,4,Hex shank bit extension with red collar,Bit Holders & Adapters,Bit Holders & Adapters,1,
+A,4,Large hex bit / hex adapter,Bit Holders & Adapters,Bit Holders & Adapters,1,Oversized black hex piece
+A,4,Right-angle drill attachment,Bit Holders & Adapters,Bit Holders & Adapters,1,Black
+A,4,Belt-clip bit holder,Accessories,Bit Holders & Adapters,1,Black
+A,4,"Screw extractor set (5 pc, double-ended, gold-coated) in black plastic case",Drill Bits,Screw extractors,5,"1/4"" hex shank; each bit is an extractor on one end and a drill on the other; only the largest is readable (HSS 4341 #4); other sizes unconfirmed; case was first logged as a rubber block/pad"
+A,4,Hex socket bits (bagged),Driver Bits,Driver Bits,~6,Ziploc bag; contents identified by user; count estimated from the bin photo; sizes unconfirmed
+A,4,"Phillips bit in magnetic holder (gold-tipped, 1/4"" hex)",Driver Bits,Driver Bits,1,Moved from Q6
+A,4,"Craftsman 1/4"" ratchet",Hand Tools,Wrenches & ratchets,1,Model 41716; Made in USA
+A,4,Socket (Craftsman chrome),Sockets,Sockets,1,Size not visible
+A,4,Hex-shank socket adapter,Bit Holders & Adapters,Bit Holders & Adapters,1,Rusty; hex drive on one end; Moved from B2
+A,4,Kobalt magnetic bit holder (blue),Bit Holders & Adapters,Bit Holders & Adapters,1,"Top right; 1/4"" hex; Moved from B3"
+A,4,Round metal hub with set screws,Misc,Misc hardware,1,Rusty; ring with ~8 bolts around the center; unidentified; Moved from B2
+A,4,"Magnetic nut drivers (1/4"" hex shank)",Nut Drivers,Nut Drivers,~4,Rusty; top compartment; Moved from B4
+A,4,Bit holders / bit extensions,Bit Holders & Adapters,Bit Holders & Adapters,~5,Includes red-banded magnetic holder; some rusty; Moved from B4
+A,4,Impact socket adapter,Bit Holders & Adapters,Bit Holders & Adapters,1,Black; hex shank; Moved from B4
+A,4,Brass-colored hex socket driver,Nut Drivers,Nut Drivers,1,"Short, 1/4"" hex shank; Moved from B4"
 A,5,Forstner bits (long shank),Drill Bits,Drill Bits,3,Rusty; Moved from A1
 A,5,Countersink bits,Drill Bits,Drill Bits,~7,"Mixed: single-flute, multi-flute, zero-flute, DYC-brand; some rusty"
 A,5,Center drills,Drill Bits,Drill Bits,~4,Double-ended
@@ -64,17 +82,7 @@ A,6,"Small twist drill bits (assorted, sorted)",Drill Bits,Drill Bits,~40,Right-
 A,6,"1/8"" black and gold split-point HSS jobber bits (pack)",Drill Bits,Drill Bits,12,"Package marked Qty 12, item #58-2008"
 A,6,Brad-point / Forstner-style bit,Drill Bits,Drill Bits,1,Found among the medium bits
 A,6,Small drill bits,Drill Bits,Drill Bits,~6,Thin; with the loose pile; Moved from B3
-A,7,"Rivet nut tool (hand, plier-style)",Hand Tools,Hand Tools,1,"Red handles, black body; the tool from the earlier photo"
-A,7,"Rivet nuts (aluminum, flanged)",Fasteners,Rivet nuts,~45,Sorted in compartments; sizes not visible; some knurled/splined type
-A,7,Rivet nuts (brass/gold),Fasteners,Rivet nuts,~3,Knurled body
-A,7,Rivet nut tool mandrels,Fasteners,Rivet nuts,~6,Black threaded mandrels in compartments; sizes not visible
-A,7,Rivet nut tool adapters/nosepieces,Fasteners,Rivet nuts,~3,Knurled and threaded pieces
-A,7,Rivet nut tool spacers/washers,Fasteners,Rivet nuts,~3,Dark ring-shaped pieces
-A,7,Wood and sheet metal screws (loose),Fasteners,Sheet metal screws,~15,Mixed Phillips pan and flat head
-A,7,Eye screws,Fasteners,Eye bolts & U-bolts,2,Screw-in eye hooks
-A,7,Small screws (retail pack),Fasteners,Assorted screws,~20,Clear pack with barcode; stainless-look flat head wood screws
-A,7,Small screws (bag),Fasteners,Assorted screws,~25,Loose in bag; stainless-look flat head
-A,7,Sharpie marker (green cap),Accessories,Writing & Marking,1,Has a hole-punch ring on cap
+A,7,Pittsburgh 21 pc SAE tap & die set,Taps & Dies,Taps & Dies,2,"Harbor Freight item 61398; sizes 6-32 to 1/2""-13 NC plus 1/8""-27 NPT; cased. One case appears to hold a tap wrench marked M3-M12, so contents may be mixed"
 A,8,Drill Master HSS tap/drill/countersink combo bits (metric),Taps & Dies,Taps & Dies,6,"Black case; M3x0.50, M4x0.70, M5x0.80, M6x1.00, M8x1.25 (partly obscured), M10x1.50; 1/4"" hex shank"
 A,8,Drill Master screw bits,Driver Bits,Driver Bits,6,"Same black case; Slot 4, Slot 3, PZ2, PZ1, PH2, PH1"
 A,8,Quick-change bit adaptor,Bit Holders & Adapters,Bit Holders & Adapters,1,Drill Master; in black case
@@ -89,25 +97,9 @@ A,8,"Combination drill/tap bits (loose, in rack)",Taps & Dies,Taps & Dies,~5,"1/
 A,8,T-handle tap wrenches,Hand Tools,Taps & Dies,~2,Includes one with a chuck head
 A,8,Bar-style tap wrenches,Hand Tools,Taps & Dies,2,Long knurled handles
 A,8,Die stocks (round),Hand Tools,Taps & Dies,~2,Includes one with a die installed
-A,9,Sanding bands / drums (red-brown),Rotary Tool Accessories,Rotary Tool Accessories,~5,Cylindrical sanding sleeves
-A,9,Rubber sanding drum mandrel,Rotary Tool Accessories,Rotary Tool Accessories,1,Black rubber drum on shank
-A,9,Abrasive and felt discs (loose),Rotary Tool Accessories,Rotary Tool Accessories,~8,"Maroon, tan, black; polishing/sanding discs with center hole"
-A,9,Felt polishing wheel,Rotary Tool Accessories,Rotary Tool Accessories,1,Small
-A,9,Diamond cutting discs,Rotary Tool Accessories,Rotary Tool Accessories,~4,Thin diamond-coated discs
-A,9,Mounted grinding stones,Rotary Tool Accessories,Rotary Tool Accessories,~3,Pink/purple and red-orange; on shanks
-A,9,Abrasive cleaning blocks on mandrels,Rotary Tool Accessories,Rotary Tool Accessories,2,Gray blocks
-A,9,Wire cup brush,Rotary Tool Accessories,Rotary Tool Accessories,1,On shank
-A,9,Small wire brushes,Rotary Tool Accessories,Rotary Tool Accessories,~2,Includes a small bristle brush and a wire wheel on shank
-A,9,Mandrels / shanks (bare),Rotary Tool Accessories,Rotary Tool Accessories,~6,"Thin 1/8"" style shanks"
-A,9,Small drill bits,Drill Bits,Drill Bits,~2,Black-coated; thin
-A,9,Collet wrench (small),Rotary Tool Accessories,Rotary Tool Accessories,1,Thin steel
-A,9,Chicago Electric rotary saw blade kit (6 pc),Rotary Tool Accessories,Rotary Tool Accessories,1,"Item 67224; 1/8"" shank; carded; 5 blades + mandrel; Moved from B3"
-A,9,"Wire brushes (cup, wheel and pencil) on 1/8"" shanks",Rotary Tool Accessories,Rotary Tool Accessories,~12,Steel and brass; assorted shapes; Moved from B3
-A,9,Mounted grinding stones,Rotary Tool Accessories,Rotary Tool Accessories,~8,"Pink, gray, blue; various shapes; Moved from B3"
-A,9,Carbide burrs / rotary files (bagged),Rotary Tool Accessories,Rotary Tool Accessories,~15,In clear Ziploc bags; assorted shapes; Moved from B3
-A,9,Sanding drums and bands (bagged),Rotary Tool Accessories,Rotary Tool Accessories,~8,Red-brown bands; in bag; Moved from B3
-A,9,Mandrels and other shanks (loose),Rotary Tool Accessories,Rotary Tool Accessories,~15,Includes some collet pieces; Moved from B3
-A,9,Cutting wheel (abrasive),Rotary Tool Accessories,Rotary Tool Accessories,~2,Thin discs on shanks; Moved from B3
+A,9,Allen key (L-shaped),Hand Tools,Hex keys,1,Size not visible; Moved from B2
+A,9,Allen keys / hex keys (loose),Hand Tools,Hex keys,~60,"Mixed sizes SAE and metric likely; L-shaped, mostly black oxide; many large; some rusty or red-painted"
+A,9,Allen keys on wire rings (fold-up sets),Hand Tools,Hex keys,~3,Keys held together with wire rings
 A,10,Flat washers (zinc plated),Fasteners,Washers,~120,"Silver finish; mixed sizes, mostly large OD; some stacked"
 A,10,Flat washers (yellow zinc / gold chromate),Fasteners,Washers,~40,"Rainbow gold finish; some stamped ""S"""
 A,10,Thick flat washers / spacers (plain steel),Fasteners,Washers,~25,"Stacked in top-left; dull gray, some with small center hole"
@@ -127,6 +119,15 @@ A,12,"Small and medium flat washers, mixed (middle-left compartment)",Fasteners,
 A,12,Large fender washers (middle-right compartment),Fasteners,Washers,~120,"Large OD with small holes; some black, red-painted and gold"
 A,12,Mixed large washers and misc. (bottom-left compartment),Fasteners,Washers,~150,"Assorted sizes; zinc, black and dark steel"
 A,12,"Mixed large washers, discs and misc. (bottom-right compartment)",Fasteners,Washers,~100,"Includes blade/arbor-style flanges, a hex nut and a lock washer"
+A,13,"ICON crowfoot wrench set (SAE, red tray)",Hand Tools,Wrenches & ratchets,10,"Square drive crowfoot wrenches; marked sizes include 9/16, 5/8, 11/16, 13/16 and 7/8; two largest unmarked"
+A,13,"Sockets (chrome, loose)",Sockets,Sockets,~30,"Mixed 3/8"" and 1/2"" drive; shallow and some deep; some with hex or 12-point openings; sizes not visible"
+A,13,Impact/deep sockets (black),Sockets,Sockets,~3,Includes Cal-Hawk deep sockets
+A,13,Brass-colored sockets,Sockets,Sockets,2,Gold finish
+A,13,Ratchets,Hand Tools,Wrenches & ratchets,3,"Includes a large 1/2"" flat-handle ratchet (""Forged in USA, Patent Pending, V-44985""), a knurled-handle chrome ratchet and a red-black handle ratchet"
+A,13,Flex-head extension / ratchet bar,Hand Tools,Wrenches & ratchets,1,Chrome; flex joint on one end
+A,13,Quick-release extension bar (knurled),Hand Tools,Wrenches & ratchets,1,"Chrome; marked ""PULL"""
+A,13,Large 12-point box-end wrench,Hand Tools,Wrenches & ratchets,1,Chrome; large head
+A,13,Adjustable wrench (drop forged),Hand Tools,Wrenches & ratchets,1,"Large; stamped ""DROP"""
 A,14,Black square plastic end caps (loose),Plastic Caps,Plastic Caps,~60,"Square tube inserts; many stacked; bin is labeled ""Plastic Cap""; ~1"" (25mm) size per bag labels"
 A,14,Black square tube end caps (bagged),Plastic Caps,Plastic Caps,~30,"3 Ziploc bags; bag labels say ""1in-10 Packs"" and ""25mm""; roughly 10 per bag"
 A,15,Large stainless hose clamps,Hose Clamps,Hose clamps,~5,Big diameter; stainless steel
@@ -159,9 +160,8 @@ B,1,Red-handled tool,Hand Tools,Hand Tools,1,Mostly hidden; likely pliers or sni
 B,1,Small steel pin,Misc,Pins & clips,1,Loose in a bag
 B,2,Clear acrylic strips,Misc,Misc hardware,~14,Thin rectangular pieces in assorted lengths; likely offcuts
 B,2,"Magnet pieces (broken, ceramic/ferrite style)",Misc,Magnets,2,"Per user: magnets; dark gray/black broken pieces, each with a small mounting hole in a square tab; one is a larger curved piece about 6"" long, the other a smaller piece about 2""; strength not tested; Moved from H10"
-B,4,Allen key (L-shaped),Hand Tools,Hex keys,1,Size not visible; Moved from B2
-B,4,Allen keys / hex keys (loose),Hand Tools,Hex keys,~60,"Mixed sizes SAE and metric likely; L-shaped, mostly black oxide; many large; some rusty or red-painted"
-B,4,Allen keys on wire rings (fold-up sets),Hand Tools,Hex keys,~3,Keys held together with wire rings
+B,4,"Disposable face masks (blue/white, 3-ply)",Safety,Safety,~4,Pleated surgical-style masks with ear loops
+B,4,Reusable blue mesh mask with exhalation valve (bagged),Safety,Safety,1,Sealed in a clear bag; black straps; dust-style mask
 B,5,Jigsaw blades,Blades,Blades,2,"T-shank; one marked Bosch ""scroll cut wood"" (Swiss made); Moved from B2"
 B,5,Reciprocating saw blades (Warrior bi-metal),Blades,Blades,~6,"Includes 24 TPI thin metal, 6 TPI and 5-8 TPI wood w/ nails; some marked 24T USA"
 B,5,"Reciprocating saw blades (other, rusty/worn)",Blades,Blades,~14,Mixed brands; many rusty; includes a 8/14 TPI bi-metal blade and a yellow DeWalt blade
@@ -210,15 +210,11 @@ B,15,"Arrow T50 staples 3/8"" (10mm) #506",Fasteners,Staples,1 box,Labeled 1250 
 B,15,Arrow T50 staples box (partly hidden),Fasteners,Staples,1 box,"Appears to be #505 (1/4""); mostly covered by the other box - unconfirmed"
 B,15,Loose staple strips,Fasteners,Staples,~10 strips,Assorted lengths; in several sizes
 B,15,Staple gun spring and rod,Misc,Hand Tools,1,Spare spring/pusher assembly
-B,16,"ICON crowfoot wrench set (SAE, red tray)",Hand Tools,Wrenches & ratchets,10,"Square drive crowfoot wrenches; marked sizes include 9/16, 5/8, 11/16, 13/16 and 7/8; two largest unmarked"
-B,16,"Sockets (chrome, loose)",Sockets,Sockets,~30,"Mixed 3/8"" and 1/2"" drive; shallow and some deep; some with hex or 12-point openings; sizes not visible"
-B,16,Impact/deep sockets (black),Sockets,Sockets,~3,Includes Cal-Hawk deep sockets
-B,16,Brass-colored sockets,Sockets,Sockets,2,Gold finish
-B,16,Ratchets,Hand Tools,Wrenches & ratchets,3,"Includes a large 1/2"" flat-handle ratchet (""Forged in USA, Patent Pending, V-44985""), a knurled-handle chrome ratchet and a red-black handle ratchet"
-B,16,Flex-head extension / ratchet bar,Hand Tools,Wrenches & ratchets,1,Chrome; flex joint on one end
-B,16,Quick-release extension bar (knurled),Hand Tools,Wrenches & ratchets,1,"Chrome; marked ""PULL"""
-B,16,Large 12-point box-end wrench,Hand Tools,Wrenches & ratchets,1,Chrome; large head
-B,16,Adjustable wrench (drop forged),Hand Tools,Wrenches & ratchets,1,"Large; stamped ""DROP"""
+B,16,Hex washer head sheet metal screws (zinc),Fasteners,Sheet metal screws,~60,"Left side; slotted hex heads; roughly 3/4-1.25"" long; a few rusty; Moved from C9"
+B,16,Hex head screws (scattered),Fasteners,Assorted screws,~8,Loose in the middle of the bin; Moved from C9
+B,16,"Hex head sheet metal / self-tapping screws, zinc",Fasteners,Sheet metal screws,~30,"Scattered; mixed lengths about 1-2""; slotted hex washer heads"
+B,16,Black hex screws (not self-tapping),Fasteners,Hex screws,~3,"Per user: normal hex screws, not self-tapping"
+B,16,Hex screw with red washer (not self-tapping),Fasteners,Hex screws,1,"Per user: normal hex screw, not self-tapping; red washer or sealing washer"
 B,17,"Stainless hex washer head self-drilling screws, bagged (short)",Fasteners,Self-drilling screws,~5 bags,"Left and center-left; about 1"" long; zip bags; counts not visible"
 B,17,"Stainless hex washer head self-drilling screws, bagged (medium)",Fasteners,Self-drilling screws,~2 bags,"Center; about 1-1/2"" long"
 B,17,"Stainless self-drilling screws, long, bagged",Fasteners,Self-drilling screws,1 bag,"Top right; about 1-1/2""-2"" long; includes some wafer/truss head types"
@@ -378,8 +374,13 @@ D,7,"Box labeled ""Door Latches""",Hardware,"Hinges, latches & catches",1 box,Ha
 D,7,Long steel bolts / rods,Hardware,Tube & bar stock,~3,Bottom; includes a long threaded bolt and a splined pin
 D,9,"Yellow/tan coated wood screws (deck/construction, star drive)",Fasteners,Wood screws,~450,"Roughly 2-2.5"" long; bugle head, coarse thread; likely a deck or structural wood screw"
 D,9,Driver bit (loose),Driver Bits,Driver Bits,1,Red-banded impact bit in the middle of the pile
-D,13,"Disposable face masks (blue/white, 3-ply)",Safety,Safety,~4,Pleated surgical-style masks with ear loops
-D,13,Reusable blue mesh mask with exhalation valve (bagged),Safety,Safety,1,Sealed in a clear bag; black straps; dust-style mask
+D,13,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
+D,13,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
+D,13,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
+D,13,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
+D,13,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
+D,13,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
+D,13,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed; Moved from O10"
 D,14,"Melnor Quick Connect 4-piece starter set (carded, water stop)",Plumbing,Plumbing & air fittings,1 set,SKU 1006710234; carded; yellow and gray connectors
 D,14,"ProLine brass sillcock (125 PSI, female threaded)",Plumbing,Plumbing & air fittings,1,Tagged; red handle; part 102-203HC
 D,14,Brass hose bibb / sillcock,Plumbing,Plumbing & air fittings,~2,"Brass bodies; one with red wing handle, one older with metal handle"
@@ -484,11 +485,17 @@ E,16,Metal EMT compression connector (blue band),Electrical,Conduit fittings,1,R
 E,16,"Locknuts, steel",Electrical,Conduit fittings,~2,Top left; loose
 E,16,Southwire liquid-tight flexible conduit with metal connectors,Electrical,Flex & cable connectors,1,"Gray; about 18"" long; metal straight connectors on both ends; trade size not confirmed"
 E,17,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground clamps,~60,Serrated-jaw pipe clamps with slotted screws; some with wire-lug holes; pipe sizes not confirmed; tangled together
-F,1,Hex washer head sheet metal screws (zinc),Fasteners,Sheet metal screws,~60,"Left side; slotted hex heads; roughly 3/4-1.25"" long; a few rusty; Moved from C9"
-F,1,Hex head screws (scattered),Fasteners,Assorted screws,~8,Loose in the middle of the bin; Moved from C9
-F,1,"Hex head sheet metal / self-tapping screws, zinc",Fasteners,Sheet metal screws,~30,"Scattered; mixed lengths about 1-2""; slotted hex washer heads"
-F,1,Black hex screws (not self-tapping),Fasteners,Hex screws,~3,"Per user: normal hex screws, not self-tapping"
-F,1,Hex screw with red washer (not self-tapping),Fasteners,Hex screws,1,"Per user: normal hex screw, not self-tapping; red washer or sealing washer"
+F,1,"Rivet nut tool (hand, plier-style)",Hand Tools,Hand Tools,1,"Red handles, black body; the tool from the earlier photo"
+F,1,"Rivet nuts (aluminum, flanged)",Fasteners,Rivet nuts,~45,Sorted in compartments; sizes not visible; some knurled/splined type
+F,1,Rivet nuts (brass/gold),Fasteners,Rivet nuts,~3,Knurled body
+F,1,Rivet nut tool mandrels,Fasteners,Rivet nuts,~6,Black threaded mandrels in compartments; sizes not visible
+F,1,Rivet nut tool adapters/nosepieces,Fasteners,Rivet nuts,~3,Knurled and threaded pieces
+F,1,Rivet nut tool spacers/washers,Fasteners,Rivet nuts,~3,Dark ring-shaped pieces
+F,1,Wood and sheet metal screws (loose),Fasteners,Sheet metal screws,~15,Mixed Phillips pan and flat head
+F,1,Eye screws,Fasteners,Eye bolts & U-bolts,2,Screw-in eye hooks
+F,1,Small screws (retail pack),Fasteners,Assorted screws,~20,Clear pack with barcode; stainless-look flat head wood screws
+F,1,Small screws (bag),Fasteners,Assorted screws,~25,Loose in bag; stainless-look flat head
+F,1,Sharpie marker (green cap),Accessories,Writing & Marking,1,Has a hole-punch ring on cap
 F,2,"Finish nails, steel, mixed",Fasteners,Nails,~40,"Top left compartment; about 2-3"" long; small heads"
 F,2,"Ring shank / brad nails, steel and brass-toned",Fasteners,Nails,~120,"Top right compartment; about 1.5-2"" long; some brass-colored"
 F,2,"Dark steel nails, long, small head",Fasteners,Nails,~15,"Second row left; about 3"" long"
@@ -534,13 +541,7 @@ F,8,"Hex bolts, zinc, medium",Fasteners,Hex bolts,~25,"Bottom right compartment;
 F,9,"Hex head bolts, short, full thread, zinc/gray",Fasteners,Hex bolts,~110,"About 1"" to 1-1/2"" long; some dark/black; some with flange or marked heads; sizes not confirmed"
 F,9,"Hex head bolts, medium, zinc",Fasteners,Hex bolts,~3,"About 2"" to 3"" long"
 F,9,"Hex nut, zinc",Fasteners,Hex nuts,1,Bottom right
-F,10,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
-F,10,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
-F,10,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
-F,10,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
-F,10,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
-F,10,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
-F,10,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed; Moved from O10"
+F,10,"Black heat shrink tubing, assorted (bagged)",Electrical,Heat shrink,~8 bags,Bottom compartment; several zip bags of black heat shrink cut to short lengths in mixed diameters; counts and sizes unconfirmed; top compartment empty
 F,11,"Hex head bolts, long, yellow zinc",Fasteners,Hex bolts,~6,"About 7""-9"" long; thick shank; grade marking not readable; sizes not confirmed"
 F,11,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~5,"About 7""-10"" long; includes 2 long threaded zinc bolts at right"
 F,11,"Hex head bolts, medium, zinc/gray",Fasteners,Hex bolts,~25,"About 2""-4"" long; some rusty or dark; some yellow zinc; sizes not confirmed"
@@ -861,7 +862,6 @@ K,4,"Hex coupling nuts, long (steel)",Fasteners,Threaded rod & studs,~12,Bottom 
 K,4,"Drop-in anchors, zinc",Fasteners,Concrete anchors,~50,Bottom right compartment; sizes unconfirmed
 K,5,"Self-drilling drywall anchors, zinc (screw-in)",Fasteners,Wall anchors,~100,Zinc die-cast threaded drywall anchors with Phillips drive; size unconfirmed
 K,5,"Pan head Phillips screws, zinc",Fasteners,Assorted screws,~60,"Short, likely the matching screws for the drywall anchors; size unconfirmed"
-K,6,"Black heat shrink tubing, assorted (bagged)",Electrical,Heat shrink,~8 bags,Bottom compartment; several zip bags of black heat shrink cut to short lengths in mixed diameters; counts and sizes unconfirmed; top compartment empty
 K,8,"Large hex head bolts, zinc",Fasteners,Hex bolts,~12,"Heavy bolts about 3""-4"" long, some partially threaded; thread size unconfirmed (looks about 1/2"")"
 K,8,"Large hex head bolts, hot-dip galvanized (gray)",Fasteners,Hex bolts,~5,Dull gray finish; thread size unconfirmed
 K,8,"Large hex head bolts, yellow zinc (gold)",Fasteners,Hex bolts,~3,Some with washers and nuts attached; thread size unconfirmed

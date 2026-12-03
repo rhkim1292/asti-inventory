@@ -46,22 +46,24 @@ Always `git pull` first, then commit and push after each update.
 
 ## Progress
 <!-- progress:start -->
-_Last updated 2026-12-01 by reorganize.py. Do not edit this section by hand._
+_Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 4 done, 0 skipped, 123 to go (of 127)
-- **Chains finished:** 1 of 35
+- **Steps:** 14 done, 0 skipped, 113 to go (of 127)
+- **Chains finished:** 2 of 35
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 2:
-  - Step 5: B16 → A13 (Sockets & wrenches)
-  - Step 6: F1 → B16 (Hex sheet metal screws)
-  - Step 7: A7 → F1 (Rivet nuts & tool)
-  - Step 8: A4 → A7 (Taps & dies)
-  - Step 9: A1 → A4 (Driver bits & bit holders)
-  - Step 10: A9 → A1 (Rotary tool accessories)
-  - Step 11: B4 → A9 (Allen keys)
-  - Step 12: D13 → B4 (Face masks)
-  - Step 13: F10 → D13 (Hex bolts & cap screws)
-  - Step 14: K6 → F10 (Heat shrink tubing)
+- Chain 3:
+  - Step 15: C13 → B3 (Welding supplies)
+  - Step 16: G3 → C13 (Painted screws (bagged))
+  - Step 17: M5 → G3 (Conduit fittings)
+- Chain 4:
+  - Step 18: A2 → B6 (Knives & blades)
+  - Step 19: A17 → A2 (Grinding & brushes)
+  - Step 20: B14 → A17 (Glue & brackets)
+  - Step 21: J2 → B14 (Cap nails)
+  - Step 22: E12 → J2 (Door hinges)
+  - Step 23: M2 → E12 (Threaded rod & studs)
+- Chain 5:
+  - Step 24: F3 → B12 (Nails)
 <!-- progress:end -->
