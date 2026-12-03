@@ -9,7 +9,7 @@ Goal: after consolidation, pack every filled bin toward A1 and group similar bin
   - **Small:** rows 1–12 in A–H and rows 1–6 in I–K and O–Q (132 slots).
   - **Medium** (a little bigger): rows 13–16 in A–H and row 7 in I–K and O–Q (38 slots).
   - **Large** (about double small): row 17 in A–H, rows 8–12 in I–K and O–Q, and all of L–N, since L–N rows 1–5 sit level with rows 8–12 beside them (53 slots).
-- 161 bins are filled: 90 small, 28 medium and 43 large.
+- 160 bins are filled: 89 small, 28 medium and 43 large.
 
 ## Decisions already made (don't re-ask)
 - **Each size is organized separately.** A bin only moves to a slot of the same size (decided 2026-12-03, after contents didn't fit in smaller bins). Each size is packed toward A1 on its own.
@@ -18,24 +18,24 @@ Goal: after consolidation, pack every filled bin toward A1 and group similar bin
   - Large order: A17, B17, … H17, then I8–I12, J8–J12, K8–K12, L1–L5, M1–M5, N1–N5, O8–O12, P8–P12, Q8–Q12.
 - **Group by zone, then by family**, in the same zone and group order for every size. Each bin goes by its main contents. Mixed bins are not split in this round.
 - **Bin labels are slot positions** on the shelf. A bin that moves takes the label of its new slot.
-- **Whole bins move.** Nothing is merged, split or thrown out in this round.
-- **Re-planned three times on 2026-12-03** as the bin sizes came to light. Steps 1–28 are kept as done (step 17 skipped). Steps 29–158 are the current plan. Within each group, bins already in the group's slots stay put: 33 bins stay and 128 bins move (two of them twice, via a temporary spot; see the Note column).
+- **Whole bins move.** Nothing is merged, split or thrown out in this round unless the user does it (e.g. step 39: G9 merged into F10). Then update the sheets and re-plan the remaining steps.
+- **Re-planned on 2026-12-03** as the bin sizes came to light, and again after the user merged G9's heat shrink tubing into F10 (step 39). Steps 1–39 are kept as they are (17 and 39 skipped). Steps 40–155 are the current plan. Within each group, bins already in the group's slots stay put: 45 bins stay and 115 move (one of them twice, via a temporary spot; see the Note column).
 - M5 (2-1/2" conduit fittings) is a large bin and moves to a large slot. Step 17 (M5 → G3) stays skipped.
 
 ## Final layout
-**Small bins** (A1–H6 filled; H7–H12, I1–Q6 empty)
+**Small bins** (A1–H5 filled; H6–H12, I1–Q6 empty)
 
 | Zone | Groups, in order |
 |---|---|
-| Tools | Router & rotary (A1–A2) · Bits & drivers (A3–A5) · Taps & dies (A6–A7) · Hand tools (A8–A12) · Shop supplies (B1–B6) · Blades & knives (B7–B9) |
-| Staples & nails | Staples (B10) · Nails (B11–C1) |
-| Screws | Self-drilling & sheet metal (C2–C8) · Wood, deck & drywall (C9–C11) · Painted (C12) · Machine & socket head (D1–D3) · Assorted (D4–D9) |
-| Bolts, nuts & washers | Hex & carriage bolts (D10–E7) · Washers (E8–E12) · Nuts (F1–F3) · Inserts, rivet nuts & rivets (F4–F6) |
-| Electrical | Wire & terminals (F7–F9) · Conduit & fittings (F10–F11) · Straps & clips (F12–G3) · Connectors & glands (G4–G6) |
-| Plumbing | G7 |
-| Hanging & rigging | Suspension & ceiling hangers (G8) · Rigging, hooks & pins (G9–G10) |
-| Anchors | Concrete anchors & screws (G11–H1) · Hollow-wall anchors (H2–H3) |
-| General hardware | Door hardware & hinges (H4–H5) · Grommets & caps (H6) |
+| Tools | Router & rotary (A1–A2) · Bits & drivers (A3–A5) · Taps & dies (A6–A7) · Hand tools (A8–A12) · Shop supplies (B1–B4) · Blades & knives (B5–B7) |
+| Staples & nails | Staples (B8–B9) · Nails (B10–B12) |
+| Screws | Self-drilling & sheet metal (C1–C5) · Wood, deck & drywall (C6–C9) · Painted (C10–C11) · Machine & socket head (C12) · Assorted (D1–D5) |
+| Bolts, nuts & washers | Hex & carriage bolts (D6–E1) · Washers (E2–E6) · Threaded rod & studs (E7) · Nuts (E8–E10) · Inserts, rivet nuts & rivets (E11–E12) |
+| Electrical | Wire & terminals (F1) · Conduit & fittings (F2–F7) · Straps & clips (F8–F11) · Devices (F12) |
+| Plumbing | G1–G3 |
+| Hanging & rigging | Suspension & ceiling hangers (G4–G5) · Rigging, hooks & pins (G6–G8) |
+| Anchors | Concrete anchors & screws (G9–G11) |
+| General hardware | Door hardware & hinges (G12) · Standoffs & spacers (H1) · Brackets, knobs & stock (H2–H3) · Grommets & caps (H4–H5) |
 
 **Medium bins** (A13–G16 filled; H13–H16 and row 7 of I–K, O–Q empty)
 
@@ -66,8 +66,8 @@ Goal: after consolidation, pack every filled bin toward A1 and group similar bin
 | General hardware | Standoffs & spacers (N5–O9) · Brackets, knobs & stock (O10–O11) · Grommets & caps (O12) |
 
 ## How the plan works
-- Steps 29–158 are in chains 9–38: small bins are chains 9–25, medium 26–29 and large 30–38 (see the `Size` column). A chain starts by filling a slot that is empty now; each next step fills the slot the previous step just emptied, so the slot you carry a bin to is always empty.
-- Chains 25 and 29 are loops, so each parks one bin in an empty slot first (Screws & nuts in H8; Hose clamps in H13) and moves it from there to its final slot in the chain's last step.
+- Steps 40–155 are in chains 13–38: small bins are chains 13–25, medium 26–29 and large 30–38 (see the `Size` column). A chain starts by filling a slot that is empty now; each next step fills the slot the previous step just emptied, so the slot you carry a bin to is always empty.
+- Chain 29 is a loop, so it parks one bin (Hose clamps) in an empty slot (H13) first and moves it from there to its final slot in the chain's last step.
 - **Do the steps of a chain in order.** Chains can be done in any order, and the user can stop after any step.
 - Each step's `Contents` column is a snapshot from when the plan was made, to help spot the right bin.
 
@@ -76,38 +76,39 @@ Always `git pull` first, then commit and push after each update.
 
 | User says | Run |
 |---|---|
-| "done 29-35" / "finished chain 9" | `python reorganize.py 29-35` (for a chain, look up its step numbers in the plan) |
-| "skip 31, didn't fit" | `python reorganize.py --skip 31 "didn't fit"`, then re-plan the rest of that chain (its later steps need the skipped bin's slot to be empty). Keep each size separate when re-planning. |
+| "done 40-47" / "finished chain 14" | `python reorganize.py 40-47` (for a chain, look up its step numbers in the plan) |
+| "skip 43, didn't fit" | `python reorganize.py --skip 43 "didn't fit"`, then re-plan the rest of that chain (its later steps need the skipped bin's slot to be empty). Keep each size separate when re-planning. |
 | "what's next?" | read the Progress section below (or `python reorganize.py --list`) |
 
 - `reorganize.py` applies steps in step order. It refuses a step whose To slot is not empty yet and prints a warning. It relabels the bin's rows in both spreadsheets, sets the From slot to `Empty`, renames the bin's photo and marks the step Done. It also rewrites the Progress section below. Never edit those things by hand.
-- Commit message: `Reorganize steps 29-35` (or `Skip reorganization step 31`).
+- Commit message: `Reorganize steps 40-47` (or `Skip reorganization step 43`).
 - If the user re-photographs a bin during the reorganization, use its current slot label (where it sits now).
 
 ## Progress
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 32 done, 1 skipped, 125 to go (of 158)
-- **Chains finished:** 9 of 38
+- **Steps:** 37 done, 2 skipped, 116 to go (of 155)
+- **Chains finished:** 10 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 11:
-  - Step 34: C12 → D10 (Toilet & plumbing bolts)
-  - Step 35: C4 → C12 (Colored screws)
-  - Step 36: H3 → C4 (Self-drilling screws)
-  - Step 37: K5 → H3 (Drywall anchors & screws)
-- Chain 12:
-  - Step 38: F7 → D11 (Hex bolts)
-  - Step 39: G9 → F7 (Heat shrink tubing)
-  - Step 40: E11 → G9 (Hooks, eyes & chain)
-  - Step 41: E5 → E11 (Bolts & washers)
-  - Step 42: K1 → E5 (Bolts, screws & nuts)
 - Chain 13:
-  - Step 43: D9 → D12 (Hex bolts & nuts)
+  - Step 40: O2 → D12 (Red screws & hardware)
+- Chain 14:
+  - Step 41: A10 → E8 (Washers)
+  - Step 42: B8 → A10 (Punches)
+  - Step 43: B5 → B8 (Saw blades)
+  - Step 44: B9 → B5 (Pens & pencils)
+  - Step 45: B6 → B9 (Knives & blades)
+  - Step 46: B10 → B6 (Paint brushes)
+  - Step 47: P2 → B10 (Staples)
+- Chain 15:
+  - Step 48: A12 → E9 (Washers)
+  - Step 49: H9 → A12 (Cleaning brushes)
 
 **Skipped:**
 
 - Step 17: M5 → G3. Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5
+- Step 39: G9 → F7. Skipped: User merged the heat shrink tubing into F10, which already held heat shrink; G9 and F7 left empty
 <!-- progress:end -->

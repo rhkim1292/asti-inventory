@@ -36,7 +36,7 @@ B,17,Stainless self-drilling screws
 C,1,Long screws
 C,2,Hex head screws
 C,3,Washers
-C,4,Colored screws
+C,4,Self-drilling screws
 C,5,Hex head screws
 C,6,Wafer head screws
 C,7,Wood screws
@@ -44,7 +44,7 @@ C,8,Black & assorted screws
 C,9,Deck screws
 C,10,Flat head screws
 C,11,Pocket hole screws
-C,12,Toilet & plumbing bolts
+C,12,Colored screws
 C,13,Painted screws (bagged)
 C,14,Lag screws
 C,15,Rod hangers & anchors
@@ -59,8 +59,8 @@ D,6,Small screws
 D,7,Door hardware
 D,8,Assorted screws
 D,9,Hex bolts & nuts
-D,10,Empty
-D,11,Empty
+D,10,Toilet & plumbing bolts
+D,11,Hex bolts
 D,12,Empty
 D,13,Hex bolts & cap screws
 D,14,Hose fittings
@@ -90,7 +90,7 @@ F,3,Nails
 F,4,EMT & conduit fittings
 F,5,Empty
 F,6,Toggle & molly anchors
-F,7,Hex bolts
+F,7,Empty
 F,8,Empty
 F,9,Hex bolts
 F,10,Heat shrink tubing
@@ -109,7 +109,7 @@ G,5,Empty
 G,6,Pipe & conduit straps
 G,7,Gas & flare fittings
 G,8,EMT straps
-G,9,Heat shrink tubing
+G,9,Empty
 G,10,Cable connectors
 G,11,Cable connectors
 G,12,Flex conduit connectors
@@ -120,7 +120,7 @@ G,16,Snap-in connectors
 G,17,Circuit breakers
 H,1,Wedge anchors
 H,2,Empty
-H,3,Self-drilling screws
+H,3,Drywall anchors & screws
 H,4,Sleeve anchors
 H,5,Empty
 H,6,Empty
@@ -163,7 +163,7 @@ K,1,"Bolts, screws & nuts"
 K,2,Empty
 K,3,Empty
 K,4,Screws & couplers
-K,5,Drywall anchors & screws
+K,5,Empty
 K,6,Empty
 K,7,Empty
 K,8,Large hex bolts

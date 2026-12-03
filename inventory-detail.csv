@@ -265,18 +265,13 @@ C,3,"Flat washers (zinc, mixed), middle-right",Fasteners,Washers,~30,Mixed mediu
 C,3,Split lock washers (zinc),Fasteners,Washers,~250,Bottom-left compartment; assorted sizes; a few brass-colored
 C,3,Small flat washers (zinc),Fasteners,Washers,~600,"Bottom-middle compartment; small sizes, many stacked"
 C,3,"Large flat washers (galvanized, mixed rusty)",Fasteners,Washers,~120,"Bottom-right compartment; some stamped ""RBB""; some rusty"
-C,4,Screw,Fasteners,Assorted screws,1,Single loose screw at bottom edge; Moved from B4
-C,4,Black Phillips truss head self-drilling screws (long),Fasteners,Self-drilling screws,~150,Top-left compartment
-C,4,Zinc and black wafer-head self-drilling screws,Fasteners,Self-drilling screws,~100,Top-middle compartment; mixed with a few black-headed
-C,4,Black screws (bagged),Fasteners,Assorted screws,~300,Top-right compartment; in a clear bag; small
-C,4,Black wafer-head self-drilling screws,Fasteners,Self-drilling screws,~300,Second row left; larger black truss heads
-C,4,Green-painted screws and black screws (bagged),Fasteners,Painted screws,~60,Second row middle; several small bags; green heads plus some black
-C,4,Red-painted pan head screws,Fasteners,Painted screws,~400,Second row right; also ~100 stainless/zinc screws mixed in
-C,4,Blue and white painted screws (bagged),Fasteners,Painted screws,~150,Third row left; in zip bags; blue-headed and white-coated
-C,4,Blue-painted pan head screws,Fasteners,Painted screws,~500,Third row right; plus ~60 zinc screws mixed in
-C,4,Black pan head self-tapping screws,Fasteners,Sheet metal screws,~500,Bottom-left compartment; small
-C,4,Blue wafer-head self-drilling screws,Fasteners,Self-drilling screws,~150,Bottom-middle compartment; plus zinc-headed screws mixed in
-C,4,White/gray-painted pan head screws,Fasteners,Painted screws,~500,Bottom-right compartment; small
+C,4,"Zinc pan/truss head self-drilling screws, short",Fasteners,Self-drilling screws,~800,"Top left compartment; about 1/2""-3/4"" long; sizes not confirmed"
+C,4,Stainless/nickel pan head self-drilling screws,Fasteners,Self-drilling screws,~500,"Top middle compartment; about 3/4""-1"" long; some with wafer heads; sizes not confirmed"
+C,4,"Zinc wafer head self-drilling screws, long",Fasteners,Self-drilling screws,~300,"Top right compartment; about 1-1/2""-2"" long; wafer/truss head; sizes not confirmed"
+C,4,"Zinc wafer head self-drilling screws, short",Fasteners,Self-drilling screws,~700,"Middle right compartment; about 3/4"" long; large wafer heads; sizes not confirmed"
+C,4,"Stainless pan head self-drilling screws, loose",Fasteners,Self-drilling screws,~25,"Middle left compartment; about 1"" long; mostly empty; plus 1 black screw"
+C,4,"Mixed self-drilling and wood screws (zinc, black, brass, rusty)",Fasteners,Self-drilling screws,~600,"Bottom left compartment; pan, flat and truss heads; includes a small zip bag of zinc screws; sizes not confirmed"
+C,4,"Zinc and stainless pan head self-drilling screws, mixed",Fasteners,Self-drilling screws,~1500,"Bottom right compartment; about 3/4""-1-1/4"" long; a few with different head types mixed in; sizes not confirmed"
 C,5,"Self-drilling hex head screws (zinc, short-medium)",Fasteners,Self-drilling screws,~450,Top compartment; mixed lengths; some with washers; a few painted or rusty
 C,5,"Self-drilling hex head screws (zinc, long)",Fasteners,Self-drilling screws,~150,Bottom-left compartment; includes some with black EPDM sealing washers; a few rusty
 C,5,"Self-drilling hex head screws (zinc, long)",Fasteners,Self-drilling screws,~250,"Bottom-right compartment; mostly 1.5-2.5"" long; some rusty"
@@ -322,16 +317,18 @@ C,10,Stainless/nickel flat head screws (small),Fasteners,Assorted screws,~200,"T
 C,10,"Zinc flat head Phillips screws (small), bottom-left",Fasteners,Assorted screws,~1000,Bottom-left compartment; densely packed
 C,10,"Zinc flat head Phillips screws (small), bottom-right",Fasteners,Assorted screws,~1000,Bottom-right compartment; densely packed
 C,11,Zinc washer-head (pocket hole style) screws,Fasteners,Pocket hole screws,~80,"Coarse thread, wide flat washer head; roughly 1-1.5"" long; likely pocket-hole screws"
-C,12,Brass closet (toilet) bolts with flat plates,Fasteners,Plumbing & air fittings,~4,Long brass bolts with slotted plates attached
-C,12,"Brass bolts (loose, long)",Fasteners,Hex bolts,~5,"Machine thread; some with flat heads; 2-3"" long"
-C,12,Brass hex nuts,Fasteners,Hex nuts,~6,Loose; mixed with the bolts
-C,12,Black rubber washers,Hardware,Grommets & rubber,3,Large flat rubber washers
-C,12,Flat-head bolts (stainless and brass),Fasteners,Flat head bolts,18,"Per user: 18 flat-head bolts, not true carriage bolts; includes the long stainless one and brass fully threaded ones; may overlap with the brass bolts row (~5)"
-C,12,Hanger bolt with acorn cap nut (brass),Fasteners,Hanger bolts,1,"Per user: only round-head item in C12; machine thread on top, wood thread on tip; dome-and-hex head is a cap nut"
-C,12,Bolt with washers and hex nut,Fasteners,Hex bolts,1,Center; large stacked washers
-C,12,Machine bolt with nut,Fasteners,Hex bolts,1,Right side; stainless-look
-C,12,Lag screw,Fasteners,Lag screws,1,Wood thread; center
-C,12,Bagged bolt and washer sets,Fasteners,Hex bolts,~5 bags,"Sealed plastic bags with brass bolts, nuts and washers; likely toilet bolt kits, but package labels are mostly unreadable; one bag has a Phillips plastic cap"
+C,12,Screw,Fasteners,Assorted screws,1,Single loose screw at bottom edge; Moved from B4
+C,12,Black Phillips truss head self-drilling screws (long),Fasteners,Self-drilling screws,~150,Top-left compartment
+C,12,Zinc and black wafer-head self-drilling screws,Fasteners,Self-drilling screws,~100,Top-middle compartment; mixed with a few black-headed
+C,12,Black screws (bagged),Fasteners,Assorted screws,~300,Top-right compartment; in a clear bag; small
+C,12,Black wafer-head self-drilling screws,Fasteners,Self-drilling screws,~300,Second row left; larger black truss heads
+C,12,Green-painted screws and black screws (bagged),Fasteners,Painted screws,~60,Second row middle; several small bags; green heads plus some black
+C,12,Red-painted pan head screws,Fasteners,Painted screws,~400,Second row right; also ~100 stainless/zinc screws mixed in
+C,12,Blue and white painted screws (bagged),Fasteners,Painted screws,~150,Third row left; in zip bags; blue-headed and white-coated
+C,12,Blue-painted pan head screws,Fasteners,Painted screws,~500,Third row right; plus ~60 zinc screws mixed in
+C,12,Black pan head self-tapping screws,Fasteners,Sheet metal screws,~500,Bottom-left compartment; small
+C,12,Blue wafer-head self-drilling screws,Fasteners,Self-drilling screws,~150,Bottom-middle compartment; plus zinc-headed screws mixed in
+C,12,White/gray-painted pan head screws,Fasteners,Painted screws,~500,Bottom-right compartment; small
 C,13,"Red painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; Korean-language label reads #5 X 15, 1000 EA; self-tapping/self-drilling type likely; count from label"
 C,13,"Black painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; label reads #5 X 15, 1000 EA"
 C,13,"Orange painted Phillips pan head screws, bag",Fasteners,Painted screws,~1000,1 bag; label partly visible and shows 1000 EA; size partly cut off
@@ -416,6 +413,28 @@ D,9,"Hex bolts, galvanized, medium",Fasteners,Hex bolts,~15,"Top right compartme
 D,9,"Hex nuts, galvanized/gray",Fasteners,Hex nuts,~80,Top right compartment; some are lock nuts; sizes not confirmed
 D,9,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Bottom right compartment; some marked ACD; sizes not confirmed
 D,9,"Hex bolts, zinc, medium",Fasteners,Hex bolts,~25,"Bottom right compartment; about 3"" long; full thread"
+D,10,Brass closet (toilet) bolts with flat plates,Fasteners,Plumbing & air fittings,~4,Long brass bolts with slotted plates attached
+D,10,"Brass bolts (loose, long)",Fasteners,Hex bolts,~5,"Machine thread; some with flat heads; 2-3"" long"
+D,10,Brass hex nuts,Fasteners,Hex nuts,~6,Loose; mixed with the bolts
+D,10,Black rubber washers,Hardware,Grommets & rubber,3,Large flat rubber washers
+D,10,Flat-head bolts (stainless and brass),Fasteners,Flat head bolts,18,"Per user: 18 flat-head bolts, not true carriage bolts; includes the long stainless one and brass fully threaded ones; may overlap with the brass bolts row (~5)"
+D,10,Hanger bolt with acorn cap nut (brass),Fasteners,Hanger bolts,1,"Per user: only round-head item in C12; machine thread on top, wood thread on tip; dome-and-hex head is a cap nut"
+D,10,Bolt with washers and hex nut,Fasteners,Hex bolts,1,Center; large stacked washers
+D,10,Machine bolt with nut,Fasteners,Hex bolts,1,Right side; stainless-look
+D,10,Lag screw,Fasteners,Lag screws,1,Wood thread; center
+D,10,Bagged bolt and washer sets,Fasteners,Hex bolts,~5 bags,"Sealed plastic bags with brass bolts, nuts and washers; likely toilet bolt kits, but package labels are mostly unreadable; one bag has a Phillips plastic cap"
+D,11,Machine screw with hex nut,Fasteners,Machine screws,1,"Zinc; about 2"" long; center; Moved from F5 to F7 (user)"
+D,11,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~25,"About 4"" to 7"" long; partial thread and full thread; sizes not confirmed"
+D,11,"Hex head bolts, short, zinc",Fasteners,Hex bolts,~25,"Bottom area; about 1"" to 2"" long; some rusty"
+D,11,"Machine screws, long",Fasteners,Machine screws,~10,"Round and pan head; about 3"" to 5"" long"
+D,11,Nylon lock nuts,Fasteners,Specialty nuts & inserts,~15,Zinc and brass-colored; sizes not confirmed
+D,11,Hex nuts,Fasteners,Hex nuts,~8,Zinc and black; sizes not confirmed
+D,11,Flange bolts and washer-head bolts,Fasteners,Hex bolts,~6,Mixed; some with washers or flanges attached
+D,11,Wing nut,Fasteners,Specialty nuts & inserts,1,"Bottom center, zinc"
+D,11,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,~3,"About 5""-6"" long; threaded; includes 1 loose nut; Moved from H4"
+D,11,"Long hex head bolts, zinc (partially threaded)",Fasteners,Hex bolts,~40,"About 3""-4"" long; looks about 1/4"" diameter; some slightly rusty; sizes unconfirmed; Moved from O6"
+D,11,Long thin machine screw,Fasteners,Machine screws,1,"Right edge; about 4"" long; size unconfirmed; Moved from O6"
+D,11,"Hex nut, small",Fasteners,Hex nuts,1,Lower right; Moved from O6
 D,13,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
 D,13,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
 D,13,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
@@ -570,22 +589,14 @@ F,6,"Spring toggle bolts, zinc",Hardware,Toggle & hollow-wall anchors,~30,"Top c
 F,6,"Spring toggle bolts, zinc and yellow zinc",Hardware,Toggle & hollow-wall anchors,~35,Bottom compartment; spring-wing toggles with machine screws; some yellow zinc or rusty; a few channel-style toggles; sizes not confirmed
 F,6,Loose machine screws,Fasteners,Machine screws,~15,"Both compartments; zinc, some black; about 2-4"" long; round/pan heads"
 F,6,"Small hollow wall anchor, steel with orange tip",Hardware,Toggle & hollow-wall anchors,1,Top left; metal expansion type; size not confirmed; Moved from H2
-F,7,Machine screw with hex nut,Fasteners,Machine screws,1,"Zinc; about 2"" long; center; Moved from F5 to F7 (user)"
-F,7,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~25,"About 4"" to 7"" long; partial thread and full thread; sizes not confirmed"
-F,7,"Hex head bolts, short, zinc",Fasteners,Hex bolts,~25,"Bottom area; about 1"" to 2"" long; some rusty"
-F,7,"Machine screws, long",Fasteners,Machine screws,~10,"Round and pan head; about 3"" to 5"" long"
-F,7,Nylon lock nuts,Fasteners,Specialty nuts & inserts,~15,Zinc and brass-colored; sizes not confirmed
-F,7,Hex nuts,Fasteners,Hex nuts,~8,Zinc and black; sizes not confirmed
-F,7,Flange bolts and washer-head bolts,Fasteners,Hex bolts,~6,Mixed; some with washers or flanges attached
-F,7,Wing nut,Fasteners,Specialty nuts & inserts,1,"Bottom center, zinc"
-F,7,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,~3,"About 5""-6"" long; threaded; includes 1 loose nut; Moved from H4"
-F,7,"Long hex head bolts, zinc (partially threaded)",Fasteners,Hex bolts,~40,"About 3""-4"" long; looks about 1/4"" diameter; some slightly rusty; sizes unconfirmed; Moved from O6"
-F,7,Long thin machine screw,Fasteners,Machine screws,1,"Right edge; about 4"" long; size unconfirmed; Moved from O6"
-F,7,"Hex nut, small",Fasteners,Hex nuts,1,Lower right; Moved from O6
 F,9,"Hex head bolts, short, full thread, zinc/gray",Fasteners,Hex bolts,~110,"About 1"" to 1-1/2"" long; some dark/black; some with flange or marked heads; sizes not confirmed"
 F,9,"Hex head bolts, medium, zinc",Fasteners,Hex bolts,~3,"About 2"" to 3"" long"
 F,9,"Hex nut, zinc",Fasteners,Hex nuts,1,Bottom right
 F,10,"Black heat shrink tubing, assorted (bagged)",Electrical,Heat shrink,~8 bags,Bottom compartment; several zip bags of black heat shrink cut to short lengths in mixed diameters; counts and sizes unconfirmed; top compartment empty
+F,10,Black heat shrink tubing assortment kits (compartment cases),Electrical,Heat shrink,2,Two clear 8-compartment cases with lids open; black tubing in sizes from about 2mm to 13mm; marked 125C; WTT TUBE and ReSuoG TUBE branding (partly readable); Moved from G9
+F,10,"Heat shrink tubing, small diameter (2-3mm)",Electrical,Heat shrink,~50,"Top-left compartments of each case; about 4-6"" lengths; counts approximate; Moved from G9"
+F,10,"Heat shrink tubing, medium diameter (5-8mm)",Electrical,Heat shrink,~60,Middle and bottom compartments of each case; counts approximate; Moved from G9
+F,10,"Heat shrink tubing, large diameter (10-13mm)",Electrical,Heat shrink,~16,Top-right compartments of each case; marked 10 and 13; includes flattened pieces; Moved from G9
 F,11,"Hex head bolts, long, yellow zinc",Fasteners,Hex bolts,~6,"About 7""-9"" long; thick shank; grade marking not readable; sizes not confirmed"
 F,11,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~5,"About 7""-10"" long; includes 2 long threaded zinc bolts at right"
 F,11,"Hex head bolts, medium, zinc/gray",Fasteners,Hex bolts,~25,"About 2""-4"" long; some rusty or dark; some yellow zinc; sizes not confirmed"
@@ -642,10 +653,6 @@ G,7,"Everbilt hose barb adapter, 3/8"" ID x 3/8"" FIP (pack)",Plumbing,Plumbing 
 G,7,Brass compression fitting / flare nut union,Plumbing,Plumbing & air fittings,~2,Includes one with a yellow Eastman tag; sizes not confirmed
 G,8,"Two-hole EMT straps, zinc (1/2"" EMT, Halex)",Electrical,Conduit straps,~70,"Stamped zinc; several marked 1/2"" EMT / Halex; some with black liner visible; most about 1/2"" size"
 G,8,"Two-hole EMT straps, larger, zinc/galvanized",Electrical,Conduit straps,~8,"Top right and bottom right; larger diameter, likely 3/4"" or 1""; some dull or rusty; size not confirmed"
-G,9,Black heat shrink tubing assortment kits (compartment cases),Electrical,Heat shrink,2,Two clear 8-compartment cases with lids open; black tubing in sizes from about 2mm to 13mm; marked 125C; WTT TUBE and ReSuoG TUBE branding (partly readable)
-G,9,"Heat shrink tubing, small diameter (2-3mm)",Electrical,Heat shrink,~50,"Top-left compartments of each case; about 4-6"" lengths; counts approximate"
-G,9,"Heat shrink tubing, medium diameter (5-8mm)",Electrical,Heat shrink,~60,Middle and bottom compartments of each case; counts approximate
-G,9,"Heat shrink tubing, large diameter (10-13mm)",Electrical,Heat shrink,~16,Top-right compartments of each case; marked 10 and 13; includes flattened pieces
 G,10,"Squeeze-type cable connectors (NM/romex style), zinc",Electrical,Flex & cable connectors,~10,Two-screw clamp type; some with locknuts attached; trade sizes not confirmed
 G,10,"Screw-in cable connectors with clamp (armored cable style), zinc",Electrical,Flex & cable connectors,~8,Clamp with saddle and two screws; some have a stamped size number; sizes not confirmed
 G,10,"Loose locknuts, zinc",Electrical,Conduit fittings,~3,Serrated-rim locknuts; sizes not confirmed
@@ -696,13 +703,8 @@ G,17,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",El
 H,1,"Wedge anchors (expansion bolts), galvanized, red-banded",Hardware,Concrete anchors,~15,"Concrete wedge-type anchors with nut, some with flat washer; red bands on the shank; stamping partly readable and may be Hilti (unconfirmed); about 4"" long and about 1/2"" diameter (estimated); one has a rusty nut"
 H,1,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8""); Moved from H2"
 H,1,"Wedge anchors, zinc/steel, long",Hardware,Concrete anchors,~3,"About 5""-6"" long with nut/washer; one dark/black finish; Moved from H4"
-H,3,"Zinc pan/truss head self-drilling screws, short",Fasteners,Self-drilling screws,~800,"Top left compartment; about 1/2""-3/4"" long; sizes not confirmed"
-H,3,Stainless/nickel pan head self-drilling screws,Fasteners,Self-drilling screws,~500,"Top middle compartment; about 3/4""-1"" long; some with wafer heads; sizes not confirmed"
-H,3,"Zinc wafer head self-drilling screws, long",Fasteners,Self-drilling screws,~300,"Top right compartment; about 1-1/2""-2"" long; wafer/truss head; sizes not confirmed"
-H,3,"Zinc wafer head self-drilling screws, short",Fasteners,Self-drilling screws,~700,"Middle right compartment; about 3/4"" long; large wafer heads; sizes not confirmed"
-H,3,"Stainless pan head self-drilling screws, loose",Fasteners,Self-drilling screws,~25,"Middle left compartment; about 1"" long; mostly empty; plus 1 black screw"
-H,3,"Mixed self-drilling and wood screws (zinc, black, brass, rusty)",Fasteners,Self-drilling screws,~600,"Bottom left compartment; pan, flat and truss heads; includes a small zip bag of zinc screws; sizes not confirmed"
-H,3,"Zinc and stainless pan head self-drilling screws, mixed",Fasteners,Self-drilling screws,~1500,"Bottom right compartment; about 3/4""-1-1/4"" long; a few with different head types mixed in; sizes not confirmed"
+H,3,"Self-drilling drywall anchors, zinc (screw-in)",Fasteners,Wall anchors,~100,Zinc die-cast threaded drywall anchors with Phillips drive; size unconfirmed
+H,3,"Pan head Phillips screws, zinc",Fasteners,Assorted screws,~60,"Short, likely the matching screws for the drywall anchors; size unconfirmed"
 H,4,"Sleeve anchors, zinc (hex head bolt type)",Hardware,Concrete anchors,~5,"About 3""-4"" long; zinc; slotted sleeve with hex bolt; diameter not confirmed (appears about 3/8""-1/2"")"
 H,4,"Sleeve anchor bodies (sleeves only), zinc",Hardware,Concrete anchors,~5,"Loose sleeves without bolts; one marked 1/2; about 3""-4"" long"
 H,4,Yellow-zinc sleeve anchors (with nut and washer),Hardware,Concrete anchors,2,"Bottom right; about 2"" long; yellow zinc finish"
@@ -860,8 +862,6 @@ K,4,Rivet nuts/small inserts,Hardware,Rivet nuts,~2,Middle left compartment; unc
 K,4,"Hex coupling nuts, long (steel)",Fasteners,Threaded rod & studs,~4,Middle right compartment; threaded rod couplers; thread size unconfirmed
 K,4,"Hex coupling nuts, long (steel)",Fasteners,Threaded rod & studs,~12,Bottom left compartment; threaded rod couplers; some dark; thread size unconfirmed; also one flat steel bar
 K,4,"Drop-in anchors, zinc",Fasteners,Concrete anchors,~50,Bottom right compartment; sizes unconfirmed
-K,5,"Self-drilling drywall anchors, zinc (screw-in)",Fasteners,Wall anchors,~100,Zinc die-cast threaded drywall anchors with Phillips drive; size unconfirmed
-K,5,"Pan head Phillips screws, zinc",Fasteners,Assorted screws,~60,"Short, likely the matching screws for the drywall anchors; size unconfirmed"
 K,8,"Large hex head bolts, zinc",Fasteners,Hex bolts,~12,"Heavy bolts about 3""-4"" long, some partially threaded; thread size unconfirmed (looks about 1/2"")"
 K,8,"Large hex head bolts, hot-dip galvanized (gray)",Fasteners,Hex bolts,~5,Dull gray finish; thread size unconfirmed
 K,8,"Large hex head bolts, yellow zinc (gold)",Fasteners,Hex bolts,~3,Some with washers and nuts attached; thread size unconfirmed
