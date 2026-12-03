@@ -18,7 +18,7 @@ A,16,Clear knobs
 A,17,Grinding & brushes
 B,1,Manuals & deburring
 B,2,Misc & oddballs
-B,3,Empty
+B,3,Welding supplies
 B,4,Face masks
 B,5,Saw blades
 B,6,Empty
@@ -45,7 +45,7 @@ C,9,Empty
 C,10,Flat head screws
 C,11,Empty
 C,12,Toilet & plumbing bolts
-C,13,Welding supplies
+C,13,Painted screws (bagged)
 C,14,Lag screws
 C,15,Rod hangers & anchors
 C,16,Cable & ferrules
@@ -103,7 +103,7 @@ F,16,Cut tube stock
 F,17,Pipe nipples
 G,1,Empty
 G,2,Assorted screws
-G,3,Painted screws (bagged)
+G,3,Empty
 G,4,Adhesive cable clips
 G,5,Empty
 G,6,Pipe & conduit straps

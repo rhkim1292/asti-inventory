@@ -160,6 +160,13 @@ B,1,Red-handled tool,Hand Tools,Hand Tools,1,Mostly hidden; likely pliers or sni
 B,1,Small steel pin,Misc,Pins & clips,1,Loose in a bag
 B,2,Clear acrylic strips,Misc,Misc hardware,~14,Thin rectangular pieces in assorted lengths; likely offcuts
 B,2,"Magnet pieces (broken, ceramic/ferrite style)",Misc,Magnets,2,"Per user: magnets; dark gray/black broken pieces, each with a small mounting hole in a square tab; one is a larger curved piece about 6"" long, the other a smaller piece about 2""; strength not tested; Moved from H10"
+B,3,Chicago Electric MIG welder contact tips (20 pc card),Welding,Welding,1 card,"Item 65435; copper tips; 0.023"" and 0.03"" sizes, 5 each per labeled slot; card appears partly used"
+B,3,Tweco Weldskill contact tips WS1435 (bag),Welding,Welding,1 bag,"Labeled 25 each; stock no. 1140-1167; opened bag, fewer remain (~15 visible)"
+B,3,Tweco Weldskill WS2250 (bag),Welding,Welding,1 bag,Quantity 2 per label; stock no. 1220-1341; part not identified from photo
+B,3,Welding lens / filter shade plate (green),Welding,Welding,1,In zip bag; green filter plate for a welding helmet
+B,3,Loose copper contact tips,Welding,Welding,~5,Scattered; bottom of bin
+B,3,Copper electrode / ground clamp piece,Welding,Welding,1,"Top-left; copper tapered piece, possibly a nozzle or electrode holder tip"
+B,3,"Blister pack (unlabeled, dark contents)",Welding,Welding,1,Top-left; dusty; contents unclear
 B,4,"Disposable face masks (blue/white, 3-ply)",Safety,Safety,~4,Pleated surgical-style masks with ear loops
 B,4,Reusable blue mesh mask with exhalation valve (bagged),Safety,Safety,1,Sealed in a clear bag; black straps; dust-style mask
 B,5,Jigsaw blades,Blades,Blades,2,"T-shank; one marked Bosch ""scroll cut wood"" (Swiss made); Moved from B2"
@@ -306,13 +313,10 @@ C,12,Bolt with washers and hex nut,Fasteners,Hex bolts,1,Center; large stacked w
 C,12,Machine bolt with nut,Fasteners,Hex bolts,1,Right side; stainless-look
 C,12,Lag screw,Fasteners,Lag screws,1,Wood thread; center
 C,12,Bagged bolt and washer sets,Fasteners,Hex bolts,~5 bags,"Sealed plastic bags with brass bolts, nuts and washers; likely toilet bolt kits, but package labels are mostly unreadable; one bag has a Phillips plastic cap"
-C,13,Chicago Electric MIG welder contact tips (20 pc card),Welding,Welding,1 card,"Item 65435; copper tips; 0.023"" and 0.03"" sizes, 5 each per labeled slot; card appears partly used"
-C,13,Tweco Weldskill contact tips WS1435 (bag),Welding,Welding,1 bag,"Labeled 25 each; stock no. 1140-1167; opened bag, fewer remain (~15 visible)"
-C,13,Tweco Weldskill WS2250 (bag),Welding,Welding,1 bag,Quantity 2 per label; stock no. 1220-1341; part not identified from photo
-C,13,Welding lens / filter shade plate (green),Welding,Welding,1,In zip bag; green filter plate for a welding helmet
-C,13,Loose copper contact tips,Welding,Welding,~5,Scattered; bottom of bin
-C,13,Copper electrode / ground clamp piece,Welding,Welding,1,"Top-left; copper tapered piece, possibly a nozzle or electrode holder tip"
-C,13,"Blister pack (unlabeled, dark contents)",Welding,Welding,1,Top-left; dusty; contents unclear
+C,13,"Red painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; Korean-language label reads #5 X 15, 1000 EA; self-tapping/self-drilling type likely; count from label"
+C,13,"Black painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; label reads #5 X 15, 1000 EA"
+C,13,"Orange painted Phillips pan head screws, bag",Fasteners,Painted screws,~1000,1 bag; label partly visible and shows 1000 EA; size partly cut off
+C,13,"White/gray painted Phillips pan head screws (#5 x 15), bags",Fasteners,Painted screws,~4000,"4 bags; 3 labels read #5 X 15 / 1000 EA, 1 label partly hidden; some bags may not be full"
 C,14,Hex head lag screws / lag bolts (zinc),Fasteners,Lag screws,~15,"Long, roughly 3-6""; some with unthreaded shank; a few rusty"
 C,14,Hex head lag screws (rusty/galvanized),Fasteners,Lag screws,~6,"Darker, heavily weathered"
 C,14,Self-drilling hex head screws (long),Fasteners,Self-drilling screws,~3,Zinc with drill points
@@ -592,10 +596,6 @@ G,2,Brass washer-head screws (boxed),Fasteners,Assorted screws,~60,Bottom middle
 G,2,"Stainless flat head screws, loose",Fasteners,Assorted screws,~100,Bottom middle; mixed in with the black screws
 G,2,Bagged zinc/stainless screws,Fasteners,Assorted screws,~150,Bottom right; in a clear bag; sizes not confirmed
 G,2,"Black flat head screws, small",Fasteners,Assorted screws,~40,Bottom right; loose
-G,3,"Red painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; Korean-language label reads #5 X 15, 1000 EA; self-tapping/self-drilling type likely; count from label"
-G,3,"Black painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; label reads #5 X 15, 1000 EA"
-G,3,"Orange painted Phillips pan head screws, bag",Fasteners,Painted screws,~1000,1 bag; label partly visible and shows 1000 EA; size partly cut off
-G,3,"White/gray painted Phillips pan head screws (#5 x 15), bags",Fasteners,Painted screws,~4000,"4 bags; 3 labels read #5 X 15 / 1000 EA, 1 label partly hidden; some bags may not be full"
 G,4,Metal cable staples/clips,Hardware,Cable clips & mounts,~6,Bottom right; gray steel; marked 1/2; purpose not confirmed; Moved from F1
 G,4,White plastic cable clips with nails,Hardware,Cable clips & mounts,~3,Bottom right; one with a white tie attached; Moved from F1
 G,4,"Adhesive-backed cable clips/mounts, black (50 pcs per bag)",Electrical,Cable clips & mounts,~300,"About 6 zip bags with barcode labels reading ""50 PCS"" (one labeled 20 pcs); square black clips with green-grid adhesive backing; count estimated from labels"
