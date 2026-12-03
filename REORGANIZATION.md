@@ -48,13 +48,11 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 16 done, 0 skipped, 111 to go (of 127)
+- **Steps:** 16 done, 1 skipped, 110 to go (of 127)
 - **Chains finished:** 2 of 35
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 3:
-  - Step 17: M5 → G3 (Conduit fittings)
 - Chain 4:
   - Step 18: A2 → B6 (Knives & blades)
   - Step 19: A17 → A2 (Grinding & brushes)
@@ -67,4 +65,9 @@ _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
   - Step 25: K4 → F3 (Screws & couplers)
 - Chain 6:
   - Step 26: F4 → B13 (Nails)
+  - Step 27: Q6 → F4 (Blind rivets)
+
+**Skipped:**
+
+- Step 17: M5 → G3. Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5
 <!-- progress:end -->
