@@ -70,16 +70,11 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 22 done, 1 skipped, 129 to go (of 152)
-- **Chains finished:** 4 of 36
+- **Steps:** 25 done, 1 skipped, 126 to go (of 152)
+- **Chains finished:** 6 of 36
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 6:
-  - Step 24: F4 → B12 (Nails)
-  - Step 25: H16 → F4 (EMT & conduit fittings)
-- Chain 7:
-  - Step 26: J2 → B13 (Cap nails)
 - Chain 8:
   - Step 27: D9 → C9 (Deck screws)
   - Step 28: F8 → D9 (Hex bolts & nuts)
@@ -88,6 +83,9 @@ _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
   - Step 31: H4 → G12 (Sleeve anchors)
   - Step 32: F16 → H4 (Cut tube stock)
   - Step 33: G16 → F16 (Snap-in connectors)
+  - Step 34: D7 → G16 (Door hardware)
+  - Step 35: E6 → D7 (Hex bolts & nuts)
+  - Step 36: C3 → E6 (Washers)
 
 **Skipped:**
 

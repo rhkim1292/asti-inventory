@@ -22,9 +22,9 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 21,5,A8,A6,Taps & dies,Tools,Taps & dies,Done,,Small
 22,5,B7,A8,Small screwdrivers,Tools,Hand tools,Done,,Small
 23,5,H13,B7,Diamond blades & tools,Tools,Blades & knives,Done,,Small
-24,6,F4,B12,Nails,Staples & nails,Nails,,,Small
-25,6,H16,F4,EMT & conduit fittings,Electrical,Conduit & fittings,,,Small
-26,7,J2,B13,Cap nails,Staples & nails,Nails,,,Small
+24,6,F4,B12,Nails,Staples & nails,Nails,Done,,Small
+25,6,H16,F4,EMT & conduit fittings,Electrical,Conduit & fittings,Done,,Small
+26,7,J2,B13,Cap nails,Staples & nails,Nails,Done,,Small
 27,8,D9,C9,Deck screws,Screws,"Wood, deck & drywall",,,Small
 28,8,F8,D9,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
 29,8,F15,F8,Conduit pipe,Electrical,Conduit & fittings,,,Small

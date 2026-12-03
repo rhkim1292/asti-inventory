@@ -27,8 +27,8 @@ B,8,Punches
 B,9,Pens & pencils
 B,10,Paint brushes
 B,11,Hangers
-B,12,Empty
-B,13,Empty
+B,12,Nails
+B,13,Cap nails
 B,14,Glue & brackets
 B,15,Staples & stapler
 B,16,Hex sheet metal screws
@@ -87,7 +87,7 @@ E,17,Ground clamps
 F,1,Rivet nuts & tool
 F,2,Nails
 F,3,Nails
-F,4,Nails
+F,4,EMT & conduit fittings
 F,5,Empty
 F,6,Toggle & molly anchors
 F,7,Hex bolts
@@ -133,7 +133,7 @@ H,12,Grommets & rubber washers
 H,13,Empty
 H,14,Empty
 H,15,Conduit couplings & nipples
-H,16,EMT & conduit fittings
+H,16,Empty
 H,17,Conduit connectors
 I,1,"Pins, clips & U-bolts"
 I,2,Empty
@@ -148,7 +148,7 @@ I,10,Plastic caps
 I,11,Wire connectors
 I,12,Brackets & knobs
 J,1,Empty
-J,2,Cap nails
+J,2,Empty
 J,3,Black & assorted screws
 J,4,Empty
 J,5,Wire terminals

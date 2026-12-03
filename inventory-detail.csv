@@ -215,6 +215,13 @@ B,11,Ceiling hanger screws with eye tab (gold/yellow zinc),Fasteners,Ceiling han
 B,11,Brass strap clips / wire hangers,Hardware,Pipe & strap hangers,~12,Top-right compartment
 B,11,Pipe / J-hooks and hanger clamps,Hardware,Pipe & strap hangers,~3,Top-right compartment; zinc
 B,11,Perforated metal strapping (plumber tape),Hardware,Pipe & strap hangers,2,"Two coils, large and small"
+B,12,"Finish nails, steel (stray)",Fasteners,Nails,~8,"Top left and middle row: 1 small nail in the top compartment, about 4 in the middle-left, 1 bent nail in the middle"
+B,12,Galvanized nails,Fasteners,Nails,2,"Middle right compartment; about 2-1/2"" long"
+B,12,Black steel finish nails,Fasteners,Nails,~150,"Bottom middle compartment; about 2"" long"
+B,12,"Black steel finish nails, small",Fasteners,Nails,~400,"Bottom right compartment; about 1-1/2"" to 2"" long; a few rusty"
+B,12,"Common/finish nails, steel (bright/black)",Fasteners,Nails,~60,"Middle bottom compartment; about 2""-2-1/2"" long, small round heads; some rusty; gauge unconfirmed; Moved from Q5"
+B,12,Long nail,Fasteners,Nails,~2,"Right bottom compartment; about 5""-6"" long; type and gauge unconfirmed; Moved from Q5"
+B,13,"Grip-Rite plastic cap nails (orange caps), ring shank",Fasteners,Nails,~500,"Full tray; orange plastic caps about 1"" diameter embossed GRIP-RITE; ring shank nails; nail length and gauge not visible, likely about 1"" to 1-1/4"
 B,14,"Nianba ""Nails Free Glue"" tubes (20 ml)",Adhesives,Adhesives,~11,Black/yellow tubes; Chinese-language labels; 24-month shelf life
 B,14,Stainless steel mounting brackets (individually bagged),Hardware,Brackets & plates,~25 bags,Slotted bent brackets in sealed plastic bags; exact piece count unknown; possibly wall or panel clips - unidentified
 B,15,"Hand staple gun (chrome, manual)",Hand Tools,Staple guns,1,Squeeze-handle type; some rust at the base
@@ -517,12 +524,19 @@ F,2,"Gray roofing-style nails, large head",Fasteners,Nails,~600,"Bottom right co
 F,3,"Galvanized ring shank nails, small head",Fasteners,Nails,~1200,"Top compartment; about 1-1/2"" long; a few screws and debris mixed in"
 F,3,"Black roofing-style nails, large head",Fasteners,Nails,~700,"Bottom left; about 1-1/2"" long; includes a few screws"
 F,3,"Zinc roofing/clout nails, large head",Fasteners,Nails,~800,"Bottom right; about 1-1/2"" to 2"" long; some ring shank; a few rusty"
-F,4,"Finish nails, steel (stray)",Fasteners,Nails,~8,"Top left and middle row: 1 small nail in the top compartment, about 4 in the middle-left, 1 bent nail in the middle"
-F,4,Galvanized nails,Fasteners,Nails,2,"Middle right compartment; about 2-1/2"" long"
-F,4,Black steel finish nails,Fasteners,Nails,~150,"Bottom middle compartment; about 2"" long"
-F,4,"Black steel finish nails, small",Fasteners,Nails,~400,"Bottom right compartment; about 1-1/2"" to 2"" long; a few rusty"
-F,4,"Common/finish nails, steel (bright/black)",Fasteners,Nails,~60,"Middle bottom compartment; about 2""-2-1/2"" long, small round heads; some rusty; gauge unconfirmed; Moved from Q5"
-F,4,Long nail,Fasteners,Nails,~2,"Right bottom compartment; about 5""-6"" long; type and gauge unconfirmed; Moved from Q5"
+F,4,"EMT compression connectors / couplings, die-cast zinc, large",Electrical,Conduit fittings,~6,Larger trade size; hex nuts; some marked; trade sizes not confirmed; Moved from G15
+F,4,"Conduit body (LL/LB style, outlet body), galvanized",Electrical,Conduit fittings,1,Top right; painted/dirty galvanized; cover missing; trade size not confirmed; Moved from G15
+F,4,"Threaded reducing bushings, zinc",Electrical,Conduit fittings,2,Top left; reduces threaded opening size; sizes not confirmed; Moved from G15
+F,4,"EMT or flex conduit connector, zinc",Electrical,Flex & cable connectors,~3,Smaller zinc connectors; one marked AMC; sizes not confirmed; Moved from G15
+F,4,"Large hex locknut/bushing, gray",Electrical,Conduit fittings,2,"Center; heavy hex nuts, different sizes; sizes not confirmed; Moved from G15"
+F,4,"Locknut, steel (serrated rim)",Electrical,Conduit fittings,1,Bottom center; Moved from G15
+F,4,"Small insulated bushing / nut, steel",Electrical,Conduit fittings,2,Center left; small; purpose not confirmed; Moved from G15
+F,4,"EMT conduit body (LB/LL type), Halex",Electrical,Conduit fittings,1,"Top left; gray die-cast body with sticker (Halex, Hamilton IN); cover with gasket; trade size not confirmed"
+F,4,"EMT set-screw elbow fittings, zinc",Electrical,Conduit fittings,2,Left side; 90-degree elbows with set screws; one painted; trade size not confirmed
+F,4,"EMT compression connectors with locknut, steel",Electrical,Conduit fittings,~4,Center; longer body with serrated locknut and threaded end; trade size not confirmed
+F,4,"EMT compression coupling, zinc (marked 50)",Electrical,Conduit fittings,1,Bottom center; ribbed; size marking partly readable
+F,4,"EMT/flex connectors, bagged",Electrical,Flex & cable connectors,~6,Right; clear bag; mix of threaded connectors and a blue-tagged one; counts not fully visible
+F,4,"EMT connector, brass-ring (yellow zinc)",Electrical,Conduit fittings,1,Top center; yellow-zinc with a brass-colored nut; size not confirmed
 F,6,"Hollow wall anchors (Molly-style), zinc",Hardware,Toggle & hollow-wall anchors,~8,"Metal expansion anchors with screws; two sizes (about 3 small, about 5 larger); trade sizes not confirmed; Moved from F5"
 F,6,"Hollow wall anchor, black",Hardware,Toggle & hollow-wall anchors,1,Dark/black finish; left edge; likely a Molly-style anchor; Moved from F5
 F,6,Snap-toggle style anchors (nylon strap with metal toggle and bolt),Hardware,Toggle & hollow-wall anchors,2,White nylon channel with metal toggle bar and machine screw; sizes not confirmed; Moved from F5
@@ -732,19 +746,6 @@ H,15,"EMT set-screw couplings, zinc",Electrical,Conduit fittings,~8,"Bottom; sli
 H,15,"Long threaded nipples/all-thread conduit pieces, steel",Electrical,Conduit fittings,~5,"Center; about 8""-12"" long; coarse and fine threads; one has a white plastic collar at the end; one black nipple wrapped with PVC tape"
 H,15,"Short threaded pipe nipples with locknuts, galvanized",Electrical,Conduit fittings,~4,"Right and center; about 4""-6"" long; some with locknuts; one rusty"
 H,15,"Plain steel couplings (internal thread), zinc",Electrical,Conduit fittings,~4,Bottom left; short; trade size not confirmed
-H,16,"EMT compression connectors / couplings, die-cast zinc, large",Electrical,Conduit fittings,~6,Larger trade size; hex nuts; some marked; trade sizes not confirmed; Moved from G15
-H,16,"Conduit body (LL/LB style, outlet body), galvanized",Electrical,Conduit fittings,1,Top right; painted/dirty galvanized; cover missing; trade size not confirmed; Moved from G15
-H,16,"Threaded reducing bushings, zinc",Electrical,Conduit fittings,2,Top left; reduces threaded opening size; sizes not confirmed; Moved from G15
-H,16,"EMT or flex conduit connector, zinc",Electrical,Flex & cable connectors,~3,Smaller zinc connectors; one marked AMC; sizes not confirmed; Moved from G15
-H,16,"Large hex locknut/bushing, gray",Electrical,Conduit fittings,2,"Center; heavy hex nuts, different sizes; sizes not confirmed; Moved from G15"
-H,16,"Locknut, steel (serrated rim)",Electrical,Conduit fittings,1,Bottom center; Moved from G15
-H,16,"Small insulated bushing / nut, steel",Electrical,Conduit fittings,2,Center left; small; purpose not confirmed; Moved from G15
-H,16,"EMT conduit body (LB/LL type), Halex",Electrical,Conduit fittings,1,"Top left; gray die-cast body with sticker (Halex, Hamilton IN); cover with gasket; trade size not confirmed"
-H,16,"EMT set-screw elbow fittings, zinc",Electrical,Conduit fittings,2,Left side; 90-degree elbows with set screws; one painted; trade size not confirmed
-H,16,"EMT compression connectors with locknut, steel",Electrical,Conduit fittings,~4,Center; longer body with serrated locknut and threaded end; trade size not confirmed
-H,16,"EMT compression coupling, zinc (marked 50)",Electrical,Conduit fittings,1,Bottom center; ribbed; size marking partly readable
-H,16,"EMT/flex connectors, bagged",Electrical,Flex & cable connectors,~6,Right; clear bag; mix of threaded connectors and a blue-tagged one; counts not fully visible
-H,16,"EMT connector, brass-ring (yellow zinc)",Electrical,Conduit fittings,1,Top center; yellow-zinc with a brass-colored nut; size not confirmed
 H,17,"Liquid-tight nonmetallic connectors, gray (straight and angled), 1/2""",Electrical,Flex & cable connectors,~22,"Top left compartment; gray plastic with yellow seal ring; several marked 1/2"" and LFNC-B; includes 45- and 90-degree types"
 H,17,"EMT compression connectors, zinc, large",Electrical,Conduit fittings,~12,"Top right compartment; steel/zinc; compression nuts; includes 2 set-screw couplings; trade size not confirmed (looks larger than 1/2"")"
 H,17,Gray plastic cable gland with white nut,Electrical,Cable glands,1,Top left compartment; white nut with dark body; size not confirmed
@@ -809,7 +810,6 @@ I,12,Gray rubber-coated wing knobs/thumb screws,Hardware,Knobs,~3,Top left; gray
 I,12,Slotted black steel bracket plate,Hardware,Brackets & plates,1,"Top left; flat plate with slot and right-angle bend, likely an adjustable guide bracket; purpose not confirmed"
 I,12,Brass-colored butt hinge,Hardware,"Hinges, latches & catches",1,"Top center; flat, about 4"" long; gold finish"
 I,12,"Small machine screws and washers, loose",Fasteners,Machine screws,~6,Top; zinc and black; sizes not confirmed
-J,2,"Grip-Rite plastic cap nails (orange caps), ring shank",Fasteners,Nails,~500,"Full tray; orange plastic caps about 1"" diameter embossed GRIP-RITE; ring shank nails; nail length and gauge not visible, likely about 1"" to 1-1/4"
 J,3,Black flat head self-drilling screws (Phillips),Fasteners,Self-drilling screws,~500,"Bottom left compartment; black oxide; about 3/4"" to 1"" long; sizes not confirmed"
 J,3,"Black machine screws, truss/pan head (Phillips), long",Fasteners,Machine screws,~45,"Bottom right compartment; about 1"" to 2"" long; black oxide; sizes not confirmed (looks like #10 or 1/4"")"
 J,3,Black socket head cap screw,Fasteners,Socket head screws,1,"Bottom right compartment; about 1"" long; mixed in with the machine screws"
