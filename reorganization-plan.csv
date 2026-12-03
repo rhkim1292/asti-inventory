@@ -3,18 +3,18 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 2,1,B17,B1,Manuals & deburring,Tools,Shop supplies,Done,,Small
 3,1,G4,B17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,Done,,Large
 4,1,O11,G4,Adhesive cable clips,Electrical,Straps & clips,Done,,Small
-5,2,B16,A13,Sockets & wrenches,Tools,Hand tools,Done,,Small
-6,2,F1,B16,Hex sheet metal screws,Screws,Self-drilling & sheet metal,Done,,Small
+5,2,B16,A13,Sockets & wrenches,Tools,Hand tools,Done,,Medium
+6,2,F1,B16,Hex sheet metal screws,Screws,Self-drilling & sheet metal,Done,,Medium
 7,2,A7,F1,Rivet nuts & tool,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",Done,,Small
 8,2,A4,A7,Taps & dies,Tools,Taps & dies,Done,,Small
 9,2,A1,A4,Driver bits & bit holders,Tools,Bits & drivers,Done,,Small
 10,2,A9,A1,Rotary tool accessories,Tools,Router & rotary,Done,,Small
 11,2,B4,A9,Allen keys,Tools,Hand tools,Done,,Small
 12,2,D13,B4,Face masks,Tools,Shop supplies,Done,,Small
-13,2,F10,D13,Hex bolts & cap screws,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
+13,2,F10,D13,Hex bolts & cap screws,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Medium
 14,2,K6,F10,Heat shrink tubing,Electrical,Wire & terminals,Done,,Small
 15,3,C13,B3,Welding supplies,Tools,Shop supplies,Done,,Small
-16,3,G3,C13,Painted screws (bagged),Screws,Painted screws,Done,,Small
+16,3,G3,C13,Painted screws (bagged),Screws,Painted screws,Done,,Medium
 17,3,M5,G3,Conduit fittings,Electrical,Conduit & fittings,Skipped,Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5,Small
 18,4,A2,B6,Knives & blades,Tools,Blades & knives,Done,,Small
 19,5,A3,A2,Router bits,Tools,Router & rotary,Done,,Small
@@ -24,130 +24,136 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 23,5,H13,B7,Diamond blades & tools,Tools,Blades & knives,Done,,Small
 24,6,F4,B12,Nails,Staples & nails,Nails,Done,,Small
 25,6,H16,F4,EMT & conduit fittings,Electrical,Conduit & fittings,Done,,Small
-26,7,J2,B13,Cap nails,Staples & nails,Nails,Done,,Small
+26,7,J2,B13,Cap nails,Staples & nails,Nails,Done,,Medium
 27,8,D9,C9,Deck screws,Screws,"Wood, deck & drywall",Done,,Small
 28,8,F8,D9,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
-29,8,F15,F8,Conduit pipe,Electrical,Conduit & fittings,,,Small
-30,8,G12,F15,Flex conduit connectors,Electrical,Connectors & glands,,,Small
-31,8,H4,G12,Sleeve anchors,Anchors,Concrete anchors & screws,,,Small
-32,8,F16,H4,Cut tube stock,General hardware,"Brackets, knobs & stock",,,Small
-33,8,G16,F16,Snap-in connectors,Electrical,Connectors & glands,,,Small
-34,8,D7,G16,Door hardware,General hardware,Door hardware & hinges,,,Small
-35,8,E6,D7,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-36,8,C3,E6,Washers,"Bolts, nuts & washers",Washers,,,Small
-37,8,J3,C3,Black & assorted screws,Screws,Self-drilling & sheet metal,,,Small
-38,9,C13,C11,Painted screws (bagged),Screws,Painted,,,Small
-39,9,D5,C13,Machine screws,Screws,Machine & socket head,,,Small
-40,9,D6,D5,Small screws,Screws,Assorted,,,Small
-41,9,C12,D6,Toilet & plumbing bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-42,9,D3,C12,Screw kits & washers,Screws,Machine & socket head,,,Small
-43,9,O2,D3,Red screws & hardware,Screws,Assorted,,,Small
-44,10,F7,D8,Hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-45,10,F14,F7,EMT compression fittings,Electrical,Conduit & fittings,,,Small
-46,10,G11,F14,Cable connectors,Electrical,Connectors & glands,,,Small
-47,10,I3,G11,Concrete fasteners,Anchors,Concrete anchors & screws,,,Small
-48,11,F9,D10,Hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-49,11,G4,F9,Adhesive cable clips,Electrical,Straps & clips,,,Small
-50,11,H7,G4,Gas & flare fittings,Plumbing,Plumbing,,,Small
-51,12,F11,D11,Large bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-52,12,G7,F11,Conduit straps & clamps,Electrical,Straps & clips,,,Small
-53,12,D16,G7,Rigging hardware,Hanging & rigging,"Rigging, hooks & pins",,,Small
-54,12,E2,D16,Stainless bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-55,12,A10,E2,Washers,"Bolts, nuts & washers",Washers,,,Small
-56,12,B8,A10,Punches,Tools,Hand tools,,,Small
-57,12,B15,B8,Staples & stapler,Staples & nails,Staples,,,Small
-58,12,H3,B15,Self-drilling screws,Screws,Self-drilling & sheet metal,,,Small
-59,12,A16,H3,Clear knobs,General hardware,"Brackets, knobs & stock",,,Small
-60,12,B14,A16,Glue & brackets,Tools,Shop supplies,,,Small
-61,12,D2,B14,Stainless screws,Screws,Self-drilling & sheet metal,,,Small
-62,12,G2,D2,Assorted screws,Screws,Assorted,,,Small
-63,12,A15,G2,Hose clamps,Plumbing,Plumbing,,,Small
-64,12,B10,A15,Paint brushes,Tools,Shop supplies,,,Small
-65,12,F2,B10,Nails,Staples & nails,Nails,,,Small
-66,12,E16,F2,Conduit fittings,Electrical,Conduit & fittings,,,Small
-67,12,J5,E16,Wire terminals,Electrical,Wire & terminals,,,Small
-68,13,K1,D12,"Bolts, screws & nuts","Bolts, nuts & washers",Hex & carriage bolts,,,Small
-69,14,E1,E8,Screws & nuts,"Bolts, nuts & washers",Nuts,,,Small
-70,14,P4,E1,Carriage bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-71,15,E3,E9,Threaded rod & nuts,"Bolts, nuts & washers",Nuts,,,Small
-72,15,A12,E3,Washers,"Bolts, nuts & washers",Washers,,,Small
-73,15,H9,A12,Cleaning brushes,Tools,Hand tools,,,Small
-74,16,H11,E10,"Hex, lock & acorn nuts","Bolts, nuts & washers",Nuts,,,Small
-75,17,K4,E13,Screws & couplers,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
-76,18,Q6,E14,Blind rivets,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
-77,19,F12,F5,Conduit bushings,Electrical,Conduit & fittings,,,Small
-78,19,G8,F12,EMT straps,Electrical,Straps & clips,,,Small
-79,19,E11,G8,"Hooks, eyes & chain",Hanging & rigging,"Rigging, hooks & pins",,,Small
-80,19,J7,E11,Threaded inserts,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
-81,20,E15,G1,Outlets & switches,Electrical,Devices,,,Small
-82,20,G9,E15,Heat shrink tubing,Electrical,Wire & terminals,,,Small
-83,20,I1,G9,"Pins, clips & U-bolts",Hanging & rigging,"Rigging, hooks & pins",,,Small
-84,21,D14,G3,Hose fittings,Plumbing,Plumbing,,,Small
-85,21,E4,D14,Long stainless bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-86,21,E7,E4,Flat washers,"Bolts, nuts & washers",Washers,,,Small
-87,21,C15,E7,Rod hangers & anchors,"Bolts, nuts & washers",Threaded rod & studs,,,Small
-88,21,I6,C15,Socket head screws,Screws,Machine & socket head,,,Small
-89,22,B11,G5,Hangers,Hanging & rigging,Suspension & ceiling hangers,,,Small
-90,22,F3,B11,Nails,Staples & nails,Nails,,,Small
-91,22,H15,F3,Conduit couplings & nipples,Electrical,Conduit & fittings,,,Small
-92,23,K5,G15,Drywall anchors & screws,Anchors,Hollow-wall anchors,,,Small
-93,24,Q7,H2,Standoff mounts & spacers,General hardware,Standoffs & spacers,,,Small
-94,25,A14,H5,Plastic caps,General hardware,Grommets & caps,,,Small
-95,25,B9,A14,Pens & pencils,Tools,Shop supplies,,,Small
-96,25,P2,B9,Staples,Staples & nails,Staples,,,Small
-97,26,H12,H6,Grommets & rubber washers,General hardware,Grommets & caps,,,Small
-98,27,C4,H8,Colored screws,Screws,Painted,,Temporary spot; moves on later in this chain,Small
-99,27,C6,C4,Wafer head screws,Screws,Self-drilling & sheet metal,,,Small
-100,27,C14,C6,Lag screws,Screws,"Wood, deck & drywall",,,Small
-101,27,G13,C14,Machine screws & metric kit,Screws,Machine & socket head,,,Small
-102,27,F6,G13,Toggle & molly anchors,Anchors,Hollow-wall anchors,,,Small
-103,27,F13,F6,EMT couplings,Electrical,Conduit & fittings,,,Small
-104,27,G10,F13,Cable connectors,Electrical,Connectors & glands,,,Small
-105,27,H1,G10,Wedge anchors,Anchors,Concrete anchors & screws,,,Small
-106,27,E12,H1,Door hinges,General hardware,Door hardware & hinges,,,Small
-107,27,F1,E12,Rivet nuts & tool,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
-108,27,F10,F1,Heat shrink tubing,Electrical,Wire & terminals,,,Small
-109,27,G6,F10,Pipe & conduit straps,Electrical,Straps & clips,,,Small
-110,27,C16,G6,Cable & ferrules,Hanging & rigging,Suspension & ceiling hangers,,,Small
-111,27,C10,C16,Flat head screws,Screws,Assorted,,,Small
-112,27,H8,C10,Colored screws,Screws,Painted,,From its temporary spot,Small
-113,28,J11,J9,Cable ties,Electrical,Wire & terminals,,,Large
-114,28,H17,J11,Conduit connectors,Electrical,Conduit & fittings,,,Large
-115,28,K11,H17,Long bolts & screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-116,28,L4,K11,Switches & plugs,Electrical,Devices,,,Large
-117,28,P8,L4,Air fittings,Plumbing,Plumbing,,,Large
-118,29,M1,K9,Cable glands & splice boxes,Electrical,Connectors & glands,,,Large
-119,29,C17,M1,Steel cables,Hanging & rigging,Suspension & ceiling hangers,,,Large
-120,29,B17,C17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,,,Large
-121,29,J12,B17,Staple guns & staples,Staples & nails,Staples,,,Large
-122,29,P12,J12,Nylon cable clips,Electrical,Straps & clips,,,Large
-123,30,E17,K12,Ground clamps,Electrical,Devices,,,Large
-124,30,L5,E17,Long screws & lamp parts,Screws,Assorted,,,Large
-125,30,N3,L5,Cable suspension kits,Hanging & rigging,Suspension & ceiling hangers,,,Large
-126,30,N1,N3,Screws & wall anchors,Anchors,Hollow-wall anchors,,,Large
-127,30,P11,N1,Concrete screws,Anchors,Concrete anchors & screws,,,Large
-128,31,N2,N4,Plastic wall anchors,Anchors,Hollow-wall anchors,,,Large
-129,31,Q11,N2,Concrete screws,Anchors,Concrete anchors & screws,,,Large
-130,32,Q9,O8,Standoff mounts,General hardware,Standoffs & spacers,,,Large
-131,33,Q10,O9,Standoff mounts,General hardware,Standoffs & spacers,,,Large
-132,34,I12,O10,Brackets & knobs,General hardware,"Brackets, knobs & stock",,,Large
-133,34,L2,I12,Quick wire connectors,Electrical,Wire & terminals,,,Large
-134,34,M4,L2,Pipe nipples,Plumbing,Plumbing,,,Large
-135,34,D17,M4,Rigging & chain,Hanging & rigging,"Rigging, hooks & pins",,,Large
-136,34,I8,D17,Wood & drywall screws,Screws,"Wood, deck & drywall",,,Large
-137,34,M2,I8,Threaded rod & studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
-138,34,P9,M2,Cable hanging hardware,Hanging & rigging,Suspension & ceiling hangers,,,Large
-139,35,J10,O11,Metal plates & brackets,General hardware,"Brackets, knobs & stock",,,Large
-140,35,M5,J10,Conduit fittings,Electrical,Conduit & fittings,,,Large
-141,35,I9,M5,Drop-in anchors,Anchors,Concrete anchors & screws,,,Large
-142,35,M3,I9,Zinc threaded studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
-143,35,Q8,M3,Ceiling hangers & screws,Hanging & rigging,Suspension & ceiling hangers,,,Large
-144,36,I10,O12,Plastic caps,General hardware,Grommets & caps,,,Large
-145,36,N5,I10,Large nuts & studs,"Bolts, nuts & washers",Nuts,,,Large
-146,36,K10,N5,Aluminum spacers,General hardware,Standoffs & spacers,,,Large
-147,36,L3,K10,Switches & wiring,Electrical,Devices,,,Large
-148,36,F17,L3,Pipe nipples,Plumbing,Plumbing,,,Large
-149,36,L1,F17,Bolts & plastic clamps,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-150,36,G17,L1,Circuit breakers,Electrical,Devices,,,Large
-151,36,K8,G17,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-152,36,Q12,K8,Nylon cable clips,Electrical,Straps & clips,,,Large
+29,9,C8,C11,Pocket hole screws,Screws,"Wood, deck & drywall",,,Small
+30,9,J3,C8,Black & assorted screws,Screws,Self-drilling & sheet metal,,,Small
+31,10,G2,D8,Assorted screws,Screws,Assorted,,,Small
+32,10,G7,G2,Conduit straps & clamps,Electrical,Straps & clips,,,Small
+33,10,H7,G7,Gas & flare fittings,Plumbing,Plumbing,,,Small
+34,11,C12,D10,Toilet & plumbing bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+35,11,C4,C12,Colored screws,Screws,Painted,,,Small
+36,11,H3,C4,Self-drilling screws,Screws,Self-drilling & sheet metal,,,Small
+37,11,K5,H3,Drywall anchors & screws,Anchors,Hollow-wall anchors,,,Small
+38,12,F7,D11,Hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+39,12,G9,F7,Heat shrink tubing,Electrical,Wire & terminals,,,Small
+40,12,E11,G9,"Hooks, eyes & chain",Hanging & rigging,"Rigging, hooks & pins",,,Small
+41,12,E5,E11,Bolts & washers,"Bolts, nuts & washers",Washers,,,Small
+42,12,K1,E5,"Bolts, screws & nuts","Bolts, nuts & washers",Hex & carriage bolts,,,Small
+43,13,D9,D12,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+44,13,O2,D9,Red screws & hardware,Screws,Assorted,,,Small
+45,14,A10,E8,Washers,"Bolts, nuts & washers",Washers,,,Small
+46,14,B8,A10,Punches,Tools,Hand tools,,,Small
+47,14,B5,B8,Saw blades,Tools,Blades & knives,,,Small
+48,14,B9,B5,Pens & pencils,Tools,Shop supplies,,,Small
+49,14,B6,B9,Knives & blades,Tools,Blades & knives,,,Small
+50,14,B10,B6,Paint brushes,Tools,Shop supplies,,,Small
+51,14,P2,B10,Staples,Staples & nails,Staples,,,Small
+52,15,A12,E9,Washers,"Bolts, nuts & washers",Washers,,,Small
+53,15,H9,A12,Cleaning brushes,Tools,Hand tools,,,Small
+54,16,E7,E10,Flat washers,"Bolts, nuts & washers",Washers,,,Small
+55,16,P4,E7,Carriage bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+56,17,K4,F5,Screws & couplers,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
+57,18,J5,F8,Wire terminals,Electrical,Wire & terminals,,,Small
+58,19,G6,G1,Pipe & conduit straps,Electrical,Straps & clips,,,Small
+59,19,G12,G6,Flex conduit connectors,Electrical,Connectors & glands,,,Small
+60,19,H4,G12,Sleeve anchors,Anchors,Concrete anchors & screws,,,Small
+61,19,D7,H4,Door hardware,General hardware,Door hardware & hinges,,,Small
+62,19,D1,D7,Pan head screws,Screws,Assorted,,,Small
+63,19,D5,D1,Machine screws,Screws,Machine & socket head,,,Small
+64,19,C10,D5,Flat head screws,Screws,Assorted,,,Small
+65,19,C7,C10,Wood screws,Screws,"Wood, deck & drywall",,,Small
+66,19,C1,C7,Long screws,Screws,Self-drilling & sheet metal,,,Small
+67,19,F3,C1,Nails,Staples & nails,Nails,,,Small
+68,19,H11,F3,"Hex, lock & acorn nuts","Bolts, nuts & washers",Nuts,,,Small
+69,20,G8,G3,EMT straps,Electrical,Straps & clips,,,Small
+70,20,B11,G8,Hangers,Hanging & rigging,Suspension & ceiling hangers,,,Small
+71,20,F2,B11,Nails,Staples & nails,Nails,,,Small
+72,20,E3,F2,Threaded rod & nuts,"Bolts, nuts & washers",Nuts,,,Small
+73,20,F11,E3,Large bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+74,20,F12,F11,Conduit bushings,Electrical,Conduit & fittings,,,Small
+75,20,G4,F12,Adhesive cable clips,Electrical,Straps & clips,,,Small
+76,20,G10,G4,Cable connectors,Electrical,Connectors & glands,,,Small
+77,20,I1,G10,"Pins, clips & U-bolts",Hanging & rigging,"Rigging, hooks & pins",,,Small
+78,21,G11,G5,Cable connectors,Electrical,Connectors & glands,,,Small
+79,21,I3,G11,Concrete fasteners,Anchors,Concrete anchors & screws,,,Small
+80,22,F6,H2,Toggle & molly anchors,Anchors,Hollow-wall anchors,,,Small
+81,22,Q6,F6,Blind rivets,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
+82,23,E12,H5,Door hinges,General hardware,Door hardware & hinges,,,Small
+83,23,C3,E12,Washers,"Bolts, nuts & washers",Washers,,,Small
+84,23,D2,C3,Stainless screws,Screws,Self-drilling & sheet metal,,,Small
+85,23,I6,D2,Socket head screws,Screws,Machine & socket head,,,Small
+86,24,H12,H6,Grommets & rubber washers,General hardware,Grommets & caps,,,Small
+87,25,E1,H8,Screws & nuts,"Bolts, nuts & washers",Nuts,,Temporary spot; moves on later in this chain,Small
+88,25,F9,E1,Hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+89,25,F10,F9,Heat shrink tubing,Electrical,Wire & terminals,,,Small
+90,25,F4,F10,EMT & conduit fittings,Electrical,Conduit & fittings,,,Small
+91,25,F1,F4,Rivet nuts & tool,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Small
+92,25,H8,F1,Screws & nuts,"Bolts, nuts & washers",Nuts,,From its temporary spot,Small
+93,26,F15,E13,Conduit pipe,Electrical,Conduit & fittings,,,Medium
+94,26,D16,F15,Rigging hardware,Hanging & rigging,"Rigging, hooks & pins",,,Medium
+95,26,F14,D16,EMT compression fittings,Electrical,Conduit & fittings,,,Medium
+96,26,C16,F14,Cable & ferrules,Hanging & rigging,Suspension & ceiling hangers,,,Medium
+97,26,J7,C16,Threaded inserts,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Medium
+98,27,G16,E14,Snap-in connectors,Electrical,Connectors & glands,,,Medium
+99,27,A14,G16,Plastic caps,General hardware,Grommets & caps,,,Medium
+100,27,B14,A14,Glue & brackets,Tools,Shop supplies,,,Medium
+101,27,C14,B14,Lag screws,Screws,"Wood, deck & drywall",,,Medium
+102,27,D15,C14,Hex bolt sets,"Bolts, nuts & washers",Hex & carriage bolts,,,Medium
+103,27,F13,D15,EMT couplings,Electrical,Conduit & fittings,,,Medium
+104,27,D14,F13,Hose fittings,Plumbing,Plumbing,,,Medium
+105,27,H15,D14,Conduit couplings & nipples,Electrical,Conduit & fittings,,,Medium
+106,28,F16,G15,Cut tube stock,General hardware,"Brackets, knobs & stock",,,Medium
+107,28,G14,F16,Toggle bolts,Anchors,Hollow-wall anchors,,,Medium
+108,28,A16,G14,Clear knobs,General hardware,"Brackets, knobs & stock",,,Medium
+109,28,B13,A16,Cap nails,Staples & nails,Nails,,,Medium
+110,28,B16,B13,Hex sheet metal screws,Screws,Self-drilling & sheet metal,,,Medium
+111,28,G13,B16,Machine screws & metric kit,Screws,Machine & socket head,,,Medium
+112,28,Q7,G13,Standoff mounts & spacers,General hardware,Standoffs & spacers,,,Medium
+113,29,A15,H13,Hose clamps,Plumbing,Plumbing,,Temporary spot; moves on later in this chain,Medium
+114,29,B15,A15,Staples & stapler,Staples & nails,Staples,,,Medium
+115,29,C13,B15,Painted screws (bagged),Screws,Painted,,,Medium
+116,29,D13,C13,Hex bolts & cap screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Medium
+117,29,E16,D13,Conduit fittings,Electrical,Conduit & fittings,,,Medium
+118,29,H13,E16,Hose clamps,Plumbing,Plumbing,,From its temporary spot,Medium
+119,30,J11,J9,Cable ties,Electrical,Wire & terminals,,,Large
+120,30,H17,J11,Conduit connectors,Electrical,Conduit & fittings,,,Large
+121,30,K11,H17,Long bolts & screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
+122,30,L4,K11,Switches & plugs,Electrical,Devices,,,Large
+123,30,P8,L4,Air fittings,Plumbing,Plumbing,,,Large
+124,31,M1,K9,Cable glands & splice boxes,Electrical,Connectors & glands,,,Large
+125,31,C17,M1,Steel cables,Hanging & rigging,Suspension & ceiling hangers,,,Large
+126,31,B17,C17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,,,Large
+127,31,J12,B17,Staple guns & staples,Staples & nails,Staples,,,Large
+128,31,P12,J12,Nylon cable clips,Electrical,Straps & clips,,,Large
+129,32,E17,K12,Ground clamps,Electrical,Devices,,,Large
+130,32,L5,E17,Long screws & lamp parts,Screws,Assorted,,,Large
+131,32,N3,L5,Cable suspension kits,Hanging & rigging,Suspension & ceiling hangers,,,Large
+132,32,N1,N3,Screws & wall anchors,Anchors,Hollow-wall anchors,,,Large
+133,32,P11,N1,Concrete screws,Anchors,Concrete anchors & screws,,,Large
+134,33,N2,N4,Plastic wall anchors,Anchors,Hollow-wall anchors,,,Large
+135,33,Q11,N2,Concrete screws,Anchors,Concrete anchors & screws,,,Large
+136,34,Q9,O8,Standoff mounts,General hardware,Standoffs & spacers,,,Large
+137,35,Q10,O9,Standoff mounts,General hardware,Standoffs & spacers,,,Large
+138,36,I12,O10,Brackets & knobs,General hardware,"Brackets, knobs & stock",,,Large
+139,36,L2,I12,Quick wire connectors,Electrical,Wire & terminals,,,Large
+140,36,M4,L2,Pipe nipples,Plumbing,Plumbing,,,Large
+141,36,D17,M4,Rigging & chain,Hanging & rigging,"Rigging, hooks & pins",,,Large
+142,36,I8,D17,Wood & drywall screws,Screws,"Wood, deck & drywall",,,Large
+143,36,M2,I8,Threaded rod & studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
+144,36,P9,M2,Cable hanging hardware,Hanging & rigging,Suspension & ceiling hangers,,,Large
+145,37,J10,O11,Metal plates & brackets,General hardware,"Brackets, knobs & stock",,,Large
+146,37,M5,J10,Conduit fittings,Electrical,Conduit & fittings,,,Large
+147,37,I9,M5,Drop-in anchors,Anchors,Concrete anchors & screws,,,Large
+148,37,M3,I9,Zinc threaded studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
+149,37,Q8,M3,Ceiling hangers & screws,Hanging & rigging,Suspension & ceiling hangers,,,Large
+150,38,I10,O12,Plastic caps,General hardware,Grommets & caps,,,Large
+151,38,N5,I10,Large nuts & studs,"Bolts, nuts & washers",Nuts,,,Large
+152,38,K10,N5,Aluminum spacers,General hardware,Standoffs & spacers,,,Large
+153,38,L3,K10,Switches & wiring,Electrical,Devices,,,Large
+154,38,F17,L3,Pipe nipples,Plumbing,Plumbing,,,Large
+155,38,L1,F17,Bolts & plastic clamps,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
+156,38,G17,L1,Circuit breakers,Electrical,Devices,,,Large
+157,38,K8,G17,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
+158,38,Q12,K8,Nylon cable clips,Electrical,Straps & clips,,,Large
