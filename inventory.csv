@@ -1,6 +1,6 @@
 Bin Letter,Bin Number,Contents
 A,1,Rotary tool accessories
-A,2,Knives & blades
+A,2,Empty
 A,3,Router bits
 A,4,Driver bits & bit holders
 A,5,Countersinks & spade bits
@@ -21,7 +21,7 @@ B,2,Misc & oddballs
 B,3,Welding supplies
 B,4,Face masks
 B,5,Saw blades
-B,6,Empty
+B,6,Knives & blades
 B,7,Small screwdrivers
 B,8,Punches
 B,9,Pens & pencils

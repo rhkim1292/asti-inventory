@@ -16,7 +16,7 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note
 15,3,C13,B3,Welding supplies,Tools,Shop supplies,Done,
 16,3,G3,C13,Painted screws (bagged),Screws,Painted screws,Done,
 17,3,M5,G3,Conduit fittings,Electrical,Conduit & fittings,Skipped,Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5
-18,4,A2,B6,Knives & blades,Tools,Blades & knives,,
+18,4,A2,B6,Knives & blades,Tools,Blades & knives,Done,
 19,4,A17,A2,Grinding & brushes,Tools,Router & rotary,,
 20,4,B14,A17,Glue & brackets,Tools,Shop supplies,,
 21,4,J2,B14,Cap nails,Staples & nails,Nails,,
