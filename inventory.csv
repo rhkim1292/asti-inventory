@@ -41,7 +41,7 @@ C,5,Hex head screws
 C,6,Wafer head screws
 C,7,Wood screws
 C,8,Pocket hole screws
-C,9,Empty
+C,9,Deck screws
 C,10,Flat head screws
 C,11,Empty
 C,12,Toilet & plumbing bolts
@@ -58,7 +58,7 @@ D,5,Machine screws
 D,6,Small screws
 D,7,Door hardware
 D,8,Empty
-D,9,Deck screws
+D,9,Hex bolts & nuts
 D,10,Empty
 D,11,Empty
 D,12,Empty
@@ -91,7 +91,7 @@ F,4,EMT & conduit fittings
 F,5,Empty
 F,6,Toggle & molly anchors
 F,7,Hex bolts
-F,8,Hex bolts & nuts
+F,8,Empty
 F,9,Hex bolts
 F,10,Heat shrink tubing
 F,11,Large bolts & nuts

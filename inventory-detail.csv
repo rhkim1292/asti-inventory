@@ -306,6 +306,8 @@ C,7,Zinc screws,Fasteners,Assorted screws,~8,"Several lengths; flat and washer h
 C,7,Gold/yellow coated screw,Fasteners,Assorted screws,1,"Right side; about 2-1/2"" long; coarse thread; Moved from G5"
 C,7,"Long machine screw, zinc",Fasteners,Machine screws,1,"Right-center; about 2"" long; round head; Moved from G5"
 C,8,Zinc washer-head (pocket hole style) screws,Fasteners,Pocket hole screws,~80,"Coarse thread, wide flat washer head; roughly 1-1.5"" long; likely pocket-hole screws"
+C,9,"Yellow/tan coated wood screws (deck/construction, star drive)",Fasteners,Wood screws,~450,"Roughly 2-2.5"" long; bugle head, coarse thread; likely a deck or structural wood screw"
+C,9,Driver bit (loose),Driver Bits,Driver Bits,1,Red-banded impact bit in the middle of the pile
 C,10,"Flat head self-drilling screws (zinc, Phillips)",Fasteners,Self-drilling screws,~25,"Right side; countersunk heads with drill points; 1-2"" long; Moved from C9"
 C,10,Blue-tipped/dark pan head self-drilling screws,Fasteners,Self-drilling screws,~100,"Second row, far left; some with blue paint, some rusty"
 C,10,Small flat head screws (zinc),Fasteners,Assorted screws,~5,"Second row, left-middle; very few; short"
@@ -389,8 +391,11 @@ D,7,Cylinder lock with keys,Hardware,"Hinges, latches & catches",1,Bottom left; 
 D,7,Bagged hardware pieces,Hardware,Misc hardware,~2 bags,Bottom-left and right-middle clear bags; contents partly visible
 D,7,"Box labeled ""Door Latches""",Hardware,"Hinges, latches & catches",1 box,Handwritten label on a white box; contents unknown
 D,7,Long steel bolts / rods,Hardware,Tube & bar stock,~3,Bottom; includes a long threaded bolt and a splined pin
-D,9,"Yellow/tan coated wood screws (deck/construction, star drive)",Fasteners,Wood screws,~450,"Roughly 2-2.5"" long; bugle head, coarse thread; likely a deck or structural wood screw"
-D,9,Driver bit (loose),Driver Bits,Driver Bits,1,Red-banded impact bit in the middle of the pile
+D,9,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~60,"Top left compartment; about 4""-5"" long; some rusty or red-painted heads; a few carriage bolts and washers mixed in; sizes not confirmed"
+D,9,"Hex bolts, galvanized, medium",Fasteners,Hex bolts,~15,"Top right compartment; about 3""-4"" long; some rusty"
+D,9,"Hex nuts, galvanized/gray",Fasteners,Hex nuts,~80,Top right compartment; some are lock nuts; sizes not confirmed
+D,9,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Bottom right compartment; some marked ACD; sizes not confirmed
+D,9,"Hex bolts, zinc, medium",Fasteners,Hex bolts,~25,"Bottom right compartment; about 3"" long; full thread"
 D,13,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
 D,13,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
 D,13,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
@@ -557,11 +562,6 @@ F,7,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,~
 F,7,"Long hex head bolts, zinc (partially threaded)",Fasteners,Hex bolts,~40,"About 3""-4"" long; looks about 1/4"" diameter; some slightly rusty; sizes unconfirmed; Moved from O6"
 F,7,Long thin machine screw,Fasteners,Machine screws,1,"Right edge; about 4"" long; size unconfirmed; Moved from O6"
 F,7,"Hex nut, small",Fasteners,Hex nuts,1,Lower right; Moved from O6
-F,8,"Hex head bolts, long, zinc/galvanized",Fasteners,Hex bolts,~60,"Top left compartment; about 4""-5"" long; some rusty or red-painted heads; a few carriage bolts and washers mixed in; sizes not confirmed"
-F,8,"Hex bolts, galvanized, medium",Fasteners,Hex bolts,~15,"Top right compartment; about 3""-4"" long; some rusty"
-F,8,"Hex nuts, galvanized/gray",Fasteners,Hex nuts,~80,Top right compartment; some are lock nuts; sizes not confirmed
-F,8,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Bottom right compartment; some marked ACD; sizes not confirmed
-F,8,"Hex bolts, zinc, medium",Fasteners,Hex bolts,~25,"Bottom right compartment; about 3"" long; full thread"
 F,9,"Hex head bolts, short, full thread, zinc/gray",Fasteners,Hex bolts,~110,"About 1"" to 1-1/2"" long; some dark/black; some with flange or marked heads; sizes not confirmed"
 F,9,"Hex head bolts, medium, zinc",Fasteners,Hex bolts,~3,"About 2"" to 3"" long"
 F,9,"Hex nut, zinc",Fasteners,Hex nuts,1,Bottom right

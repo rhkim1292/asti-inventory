@@ -25,8 +25,8 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 24,6,F4,B12,Nails,Staples & nails,Nails,Done,,Small
 25,6,H16,F4,EMT & conduit fittings,Electrical,Conduit & fittings,Done,,Small
 26,7,J2,B13,Cap nails,Staples & nails,Nails,Done,,Small
-27,8,D9,C9,Deck screws,Screws,"Wood, deck & drywall",,,Small
-28,8,F8,D9,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
+27,8,D9,C9,Deck screws,Screws,"Wood, deck & drywall",Done,,Small
+28,8,F8,D9,Hex bolts & nuts,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
 29,8,F15,F8,Conduit pipe,Electrical,Conduit & fittings,,,Small
 30,8,G12,F15,Flex conduit connectors,Electrical,Connectors & glands,,,Small
 31,8,H4,G12,Sleeve anchors,Anchors,Concrete anchors & screws,,,Small
