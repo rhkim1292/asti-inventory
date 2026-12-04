@@ -38,16 +38,16 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 37,11,K5,H3,Drywall anchors & screws,Anchors,Hollow-wall anchors,Done,,Small
 38,12,F7,D11,Hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
 39,12,G9,F7,Heat shrink tubing,Electrical,Wire & terminals,Skipped,"Skipped: User merged the heat shrink tubing into F10, which already held heat shrink; G9 and F7 left empty",Small
-40,13,O2,D12,Red screws & hardware,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-41,14,A10,E8,Washers,"Bolts, nuts & washers",Nuts,,,Small
-42,14,B8,A10,Punches,Tools,Hand tools,,,Small
-43,14,B5,B8,Saw blades,Staples & nails,Staples,,,Small
-44,14,B9,B5,Pens & pencils,Tools,Blades & knives,,,Small
-45,14,B6,B9,Knives & blades,Staples & nails,Staples,,,Small
-46,14,B10,B6,Paint brushes,Tools,Blades & knives,,,Small
-47,14,P2,B10,Staples,Staples & nails,Nails,,,Small
-48,15,A12,E9,Washers,"Bolts, nuts & washers",Nuts,,,Small
-49,15,H9,A12,Cleaning brushes,Tools,Hand tools,,,Small
+40,13,O2,D12,Red screws & hardware,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
+41,14,A10,E8,Washers,"Bolts, nuts & washers",Nuts,Done,,Small
+42,14,B8,A10,Punches,Tools,Hand tools,Done,,Small
+43,14,B5,B8,Saw blades,Staples & nails,Staples,Done,,Small
+44,14,B9,B5,Pens & pencils,Tools,Blades & knives,Done,,Small
+45,14,B6,B9,Knives & blades,Staples & nails,Staples,Done,,Small
+46,14,B10,B6,Paint brushes,Tools,Blades & knives,Done,,Small
+47,14,P2,B10,Staples,Staples & nails,Nails,Done,,Small
+48,15,A12,E9,Washers,"Bolts, nuts & washers",Nuts,Done,,Small
+49,15,H9,A12,Cleaning brushes,Tools,Hand tools,Done,,Small
 50,16,E7,E10,Flat washers,"Bolts, nuts & washers",Nuts,,,Small
 51,16,P4,E7,Carriage bolts,"Bolts, nuts & washers",Threaded rod & studs,,,Small
 52,17,K4,F5,Screws & couplers,Electrical,Conduit & fittings,,,Small

@@ -102,11 +102,10 @@ A,8,"Pocket screwdrivers (metal, Phillips tip)",Hand Tools,Screwdrivers,2,Slim m
 A,9,Allen key (L-shaped),Hand Tools,Hex keys,1,Size not visible; Moved from B2
 A,9,Allen keys / hex keys (loose),Hand Tools,Hex keys,~60,"Mixed sizes SAE and metric likely; L-shaped, mostly black oxide; many large; some rusty or red-painted"
 A,9,Allen keys on wire rings (fold-up sets),Hand Tools,Hex keys,~3,Keys held together with wire rings
-A,10,Flat washers (zinc plated),Fasteners,Washers,~120,"Silver finish; mixed sizes, mostly large OD; some stacked"
-A,10,Flat washers (yellow zinc / gold chromate),Fasteners,Washers,~40,"Rainbow gold finish; some stamped ""S"""
-A,10,Thick flat washers / spacers (plain steel),Fasteners,Washers,~25,"Stacked in top-left; dull gray, some with small center hole"
-A,10,Rusty flat washers,Fasteners,Washers,~3,"Stamped ""B"""
-A,10,Small thin washer,Fasteners,Washers,1,Tiny shim style
+A,10,Pin punch (red handle),Hand Tools,Punches,1,"Marked 1/16"""
+A,10,Center punch / nail set (knurled),Hand Tools,Punches,1,"Black head, knurled grip"
+A,10,"Hollow punches (knurled, slotted end)",Hand Tools,Punches,~2,Look like gasket or leather hole punches; bottom-right compartment
+A,10,Knurled pin/drive punches,Hand Tools,Punches,~2,Stainless-look; sizes not visible
 A,11,Thin open-end tool wrenches,Hand Tools,Wrenches & ratchets,2,"Stamped steel, hanging hole; likely router/arbor wrenches; Moved from A5"
 A,11,Multi-size stamped wrenches (gold/yellow zinc),Hand Tools,Wrenches & ratchets,~6,Flat steel with several jaw sizes; appliance/bike/pipe style
 A,11,Multi-size stamped wrenches (black),Hand Tools,Wrenches & ratchets,~4,Flat steel; slotted and multi-jaw
@@ -115,12 +114,14 @@ A,11,"Hex-hole flat wrenches (long, bent handle)",Hand Tools,Wrenches & ratchets
 A,11,Star-shaped multi-size wrench,Hand Tools,Wrenches & ratchets,1,"Size numbers stamped on arms (e.g. 8, 9, 10, 12, 14)"
 A,11,Tube / spark plug style socket wrench,Hand Tools,Wrenches & ratchets,1,Long tubular chrome; with a bar
 A,11,Bagged multi-tool wrenches,Hand Tools,Wrenches & ratchets,1,Clear bag; gold wrenches with a wire brush
-A,12,"Small flat washers (zinc), top-left compartment",Fasteners,Washers,~600,Stacked; small to medium OD
-A,12,"Medium flat washers (zinc), top-right compartment",Fasteners,Washers,~350,Stacked and loose
-A,12,"Small and medium flat washers, mixed (middle-left compartment)",Fasteners,Washers,~500,Mixed sizes; includes a few dark/brass ones
-A,12,Large fender washers (middle-right compartment),Fasteners,Washers,~120,"Large OD with small holes; some black, red-painted and gold"
-A,12,Mixed large washers and misc. (bottom-left compartment),Fasteners,Washers,~150,"Assorted sizes; zinc, black and dark steel"
-A,12,"Mixed large washers, discs and misc. (bottom-right compartment)",Fasteners,Washers,~100,"Includes blade/arbor-style flanges, a hex nut and a lock washer"
+A,12,"Wire scratch brushes, mini (steel and brass bristle)",Hand Tools,Cleaning brushes,~6,"Plastic-handled; includes red/black, black/teal, double-ended brass/steel and black/gray types; some with brass bristles"
+A,12,"Nylon bristle brush, long handle (black)",Hand Tools,Cleaning brushes,1,Top; black plastic handle; nylon-style bristles
+A,12,Toothbrushes used as brushes,Hand Tools,Cleaning brushes,2,1 blue Colgate toothbrush and 1 bamboo toothbrush with green bristles
+A,12,Paintbrush-style brush with gray bristles,Hand Tools,Cleaning brushes,1,Top; thin wooden handle; gray bristles
+A,12,"Twisted-wire bottle/tube brushes, natural bristle",Hand Tools,Cleaning brushes,~3,Bottom compartment; large and small; looped wire handle ends
+A,12,Small twisted-wire brush with black bristles,Hand Tools,Cleaning brushes,1,"Bottom compartment, top edge; long thin handle with a loop end"
+A,12,Yellow-handled twisted-wire tube brush,Hand Tools,Cleaning brushes,1,Bottom compartment; natural bristle
+A,12,Small plastic mesh screens/filters with stems,Accessories,Misc hardware,2,Bottom compartment; clear with mesh tips; purpose not confirmed
 A,13,"ICON crowfoot wrench set (SAE, red tray)",Hand Tools,Wrenches & ratchets,10,"Square drive crowfoot wrenches; marked sizes include 9/16, 5/8, 11/16, 13/16 and 7/8; two largest unmarked"
 A,13,"Sockets (chrome, loose)",Sockets,Sockets,~30,"Mixed 3/8"" and 1/2"" drive; shallow and some deep; some with hex or 12-point openings; sizes not visible"
 A,13,Impact/deep sockets (black),Sockets,Sockets,~3,Includes Cal-Hawk deep sockets
@@ -171,42 +172,43 @@ B,3,Copper electrode / ground clamp piece,Welding,Welding,1,"Top-left; copper ta
 B,3,"Blister pack (unlabeled, dark contents)",Welding,Welding,1,Top-left; dusty; contents unclear
 B,4,"Disposable face masks (blue/white, 3-ply)",Safety,Safety,~4,Pleated surgical-style masks with ear loops
 B,4,Reusable blue mesh mask with exhalation valve (bagged),Safety,Safety,1,Sealed in a clear bag; black straps; dust-style mask
-B,5,Jigsaw blades,Blades,Blades,2,"T-shank; one marked Bosch ""scroll cut wood"" (Swiss made); Moved from B2"
-B,5,Reciprocating saw blades (Warrior bi-metal),Blades,Blades,~6,"Includes 24 TPI thin metal, 6 TPI and 5-8 TPI wood w/ nails; some marked 24T USA"
-B,5,"Reciprocating saw blades (other, rusty/worn)",Blades,Blades,~14,Mixed brands; many rusty; includes a 8/14 TPI bi-metal blade and a yellow DeWalt blade
-B,5,Oscillating multi-tool blade (round),Blades,Blades,1,Large black circular blade; rusty
-B,5,Jigsaw blades,Blades,Blades,~7,T-shank; wood and metal; includes a red blade and a 10 TPI blade
-B,5,"Large reciprocating saw blade (bent, wide)",Blades,Blades,1,Heavy wide blade; far right
-B,6,"Hook knives (wood handle, red blade)",Knives,Knives,2,Carpet/linoleum style hook blade
-B,6,Wood-handled knife with blue-taped blade,Knives,Knives,1,Makeshift handle wrap
-B,6,Wood-handled knife (dark blade),Knives,Knives,1,Possibly a flooring knife; partly hidden
-B,6,Snap-off utility blades (loose),Blades,Blades,~15,Long snap-off style; many rusty
-B,6,Snap-off blade dispensers (red cap),Blades,Blades,2,Clear plastic tubes; contain blades
-B,6,Utility knife blades (trapezoid),Blades,Blades,~6,Loose; some rusty
-B,6,Scraper blades (loose),Blades,Blades,~3,Single-edge
-B,6,Crain No. 9 scraper blades (tube),Blades,Blades,1,"Crain Cutter Co, Milpitas; cardboard tube, opened"
+B,5,Carpenter pencils (Home Depot),Writing & Marking,Writing & Marking,~6,Flat; about 3 orange and 2-3 natural; one sharpened with no printing
+B,5,Yellow #2 pencils,Writing & Marking,Writing & Marking,2,One worn and dirty
+B,5,Ballpoint and gel pens (blue),Writing & Marking,Writing & Marking,~4,Includes a stylus pen and a retractable gel pen
+B,5,Emergency Services retractable pen,Writing & Marking,Writing & Marking,1,Black and white; promotional
+B,5,Black felt-tip pen,Writing & Marking,Writing & Marking,1,Capped
+B,5,Mechanical pencil (pink),Writing & Marking,Writing & Marking,1,
+B,5,Pentel lead refill tubes,Writing & Marking,Writing & Marking,2,0.5mm HB; one tube has an eraser
+B,6,"Artlicious foam brushes (1"")",Painting,Painting,2,Wood handles; black foam tips; in bag
+B,6,Chip brush (natural bristle),Painting,Painting,1,Wide flat; in bag
+B,6,Small art brushes (bagged set),Painting,Painting,~9,"Red, yellow and natural handles; flat and round; bristle and synthetic"
+B,6,"Artlicious art brushes (loose, blue and green handles)",Painting,Painting,~8,Flat and round; includes sizes 5/0 and 10; synthetic gold-tip bristles
+B,6,Round art brushes (red and green handles),Painting,Painting,~4,Natural/dark bristle
 B,7,"Diamond continuous-rim blade, about 7""",Blades,Blades,1,Left; rusty center; yellow warning sticker; square-with-round arbor; used
 B,7,Red diamond sharpening/honing tools,Hand Tools,Hand Tools,~8,Red plastic/metal; includes 1 folding two-bar sharpener marked DMT (partly readable) and several flat red paddles/plates; some with small diamond tips
 B,7,Wood-handled carving/knife tool,Knives,Knives,1,Light wood handle; small steel blade tip
 B,7,Flat steel scraper/chisel blade (polished),Blades,Blades,1,"Top; thin; polished steel; about 5"" long"
 B,7,Rusty steel blades/plates,Blades,Blades,~3,"Right side; heavily rusted; flat; about 5""-8"" long"
 B,7,Gray steel blade piece,Blades,Blades,1,Right of the blade; small gray flat piece; type not confirmed
-B,8,Pin punch (red handle),Hand Tools,Punches,1,"Marked 1/16"""
-B,8,Center punch / nail set (knurled),Hand Tools,Punches,1,"Black head, knurled grip"
-B,8,"Hollow punches (knurled, slotted end)",Hand Tools,Punches,~2,Look like gasket or leather hole punches; bottom-right compartment
-B,8,Knurled pin/drive punches,Hand Tools,Punches,~2,Stainless-look; sizes not visible
-B,9,Carpenter pencils (Home Depot),Writing & Marking,Writing & Marking,~6,Flat; about 3 orange and 2-3 natural; one sharpened with no printing
-B,9,Yellow #2 pencils,Writing & Marking,Writing & Marking,2,One worn and dirty
-B,9,Ballpoint and gel pens (blue),Writing & Marking,Writing & Marking,~4,Includes a stylus pen and a retractable gel pen
-B,9,Emergency Services retractable pen,Writing & Marking,Writing & Marking,1,Black and white; promotional
-B,9,Black felt-tip pen,Writing & Marking,Writing & Marking,1,Capped
-B,9,Mechanical pencil (pink),Writing & Marking,Writing & Marking,1,
-B,9,Pentel lead refill tubes,Writing & Marking,Writing & Marking,2,0.5mm HB; one tube has an eraser
-B,10,"Artlicious foam brushes (1"")",Painting,Painting,2,Wood handles; black foam tips; in bag
-B,10,Chip brush (natural bristle),Painting,Painting,1,Wide flat; in bag
-B,10,Small art brushes (bagged set),Painting,Painting,~9,"Red, yellow and natural handles; flat and round; bristle and synthetic"
-B,10,"Artlicious art brushes (loose, blue and green handles)",Painting,Painting,~8,Flat and round; includes sizes 5/0 and 10; synthetic gold-tip bristles
-B,10,Round art brushes (red and green handles),Painting,Painting,~4,Natural/dark bristle
+B,8,Jigsaw blades,Blades,Blades,2,"T-shank; one marked Bosch ""scroll cut wood"" (Swiss made); Moved from B2"
+B,8,Reciprocating saw blades (Warrior bi-metal),Blades,Blades,~6,"Includes 24 TPI thin metal, 6 TPI and 5-8 TPI wood w/ nails; some marked 24T USA"
+B,8,"Reciprocating saw blades (other, rusty/worn)",Blades,Blades,~14,Mixed brands; many rusty; includes a 8/14 TPI bi-metal blade and a yellow DeWalt blade
+B,8,Oscillating multi-tool blade (round),Blades,Blades,1,Large black circular blade; rusty
+B,8,Jigsaw blades,Blades,Blades,~7,T-shank; wood and metal; includes a red blade and a 10 TPI blade
+B,8,"Large reciprocating saw blade (bent, wide)",Blades,Blades,1,Heavy wide blade; far right
+B,9,"Hook knives (wood handle, red blade)",Knives,Knives,2,Carpet/linoleum style hook blade
+B,9,Wood-handled knife with blue-taped blade,Knives,Knives,1,Makeshift handle wrap
+B,9,Wood-handled knife (dark blade),Knives,Knives,1,Possibly a flooring knife; partly hidden
+B,9,Snap-off utility blades (loose),Blades,Blades,~15,Long snap-off style; many rusty
+B,9,Snap-off blade dispensers (red cap),Blades,Blades,2,Clear plastic tubes; contain blades
+B,9,Utility knife blades (trapezoid),Blades,Blades,~6,Loose; some rusty
+B,9,Scraper blades (loose),Blades,Blades,~3,Single-edge
+B,9,Crain No. 9 scraper blades (tube),Blades,Blades,1,"Crain Cutter Co, Milpitas; cardboard tube, opened"
+B,10,"Fence/cable staples, gray, large (rusty)",Fasteners,Staples,~150,"Top left compartment; U-shaped wire staples, some rusty; length and gauge unconfirmed"
+B,10,"Insulated cable staples, yellow-coated",Fasteners,Staples,~60,Top right compartment; yellow plastic-coated crown staples (one blue-coated mixed in); size unconfirmed
+B,10,"Fence/cable staples, gray, medium (rusty)",Fasteners,Staples,~200,"Middle compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
+B,10,"Fence/cable staples, gray, small (rusty)",Fasteners,Staples,~80,"Bottom left compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
+B,10,Galvanized conduit/pipe straps and nail-in clips,Hardware,Pins & clips,~25,Bottom right compartment; stamped galvanized steel straps; type and size unconfirmed
 B,11,"Hanger bolts (zinc, double-ended)",Fasteners,Threaded rod & studs,~120,"Wood-screw thread one end, machine thread the other; top-left compartment; some with fiber/plastic anchors"
 B,11,"Hanger bolts (rusty, larger)",Fasteners,Threaded rod & studs,~8,Middle compartment; heavy rust on some
 B,11,"Ceiling hanger screws with eye tab (bagged, black)",Fasteners,Ceiling hanger screws,~60,In clear bag; flat tab with hole
@@ -435,6 +437,11 @@ D,11,"Hex head bolts/studs, long, zinc and black",Hardware,Threaded rod & studs,
 D,11,"Long hex head bolts, zinc (partially threaded)",Fasteners,Hex bolts,~40,"About 3""-4"" long; looks about 1/4"" diameter; some slightly rusty; sizes unconfirmed; Moved from O6"
 D,11,Long thin machine screw,Fasteners,Machine screws,1,"Right edge; about 4"" long; size unconfirmed; Moved from O6"
 D,11,"Hex nut, small",Fasteners,Hex nuts,1,Lower right; Moved from O6
+D,12,"Red-coated pan head self-tapping screws, #5 x 15 mm (bagged)",Fasteners,Painted screws,~1000,"Top compartment; bag label (Korean text) reads ""#5 x 15"", ""1000 EA""; count taken from label"
+D,12,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknown,"Sealed red bags; contents hard to see, appear to be small screws; unidentified"
+D,12,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
+D,12,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
+D,12,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
 D,13,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
 D,13,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
 D,13,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
@@ -521,6 +528,17 @@ E,6,"Hex head bolts, green-coated, about 2-1/2"" long",Fasteners,Hex bolts,~45,B
 E,7,"Flat washers, zinc, small",Fasteners,Washers,~700,"Top compartment; about 3/4"" OD; sizes not confirmed"
 E,7,"Flat washers, zinc, medium",Fasteners,Washers,~250,Bottom left compartment; partly in a KPX Tool bag; some rusty; sizes not confirmed
 E,7,"Flat washers, zinc, small-medium",Fasteners,Washers,~250,Bottom right compartment; partly in a KPX Tool bag; sizes not confirmed
+E,8,Flat washers (zinc plated),Fasteners,Washers,~120,"Silver finish; mixed sizes, mostly large OD; some stacked"
+E,8,Flat washers (yellow zinc / gold chromate),Fasteners,Washers,~40,"Rainbow gold finish; some stamped ""S"""
+E,8,Thick flat washers / spacers (plain steel),Fasteners,Washers,~25,"Stacked in top-left; dull gray, some with small center hole"
+E,8,Rusty flat washers,Fasteners,Washers,~3,"Stamped ""B"""
+E,8,Small thin washer,Fasteners,Washers,1,Tiny shim style
+E,9,"Small flat washers (zinc), top-left compartment",Fasteners,Washers,~600,Stacked; small to medium OD
+E,9,"Medium flat washers (zinc), top-right compartment",Fasteners,Washers,~350,Stacked and loose
+E,9,"Small and medium flat washers, mixed (middle-left compartment)",Fasteners,Washers,~500,Mixed sizes; includes a few dark/brass ones
+E,9,Large fender washers (middle-right compartment),Fasteners,Washers,~120,"Large OD with small holes; some black, red-painted and gold"
+E,9,Mixed large washers and misc. (bottom-left compartment),Fasteners,Washers,~150,"Assorted sizes; zinc, black and dark steel"
+E,9,"Mixed large washers, discs and misc. (bottom-right compartment)",Fasteners,Washers,~100,"Includes blade/arbor-style flanges, a hex nut and a lock washer"
 E,11,"Zinc eye bolts/long hooks, wire form",Hardware,Hooks & eyes,4,"Long straight shanks about 8-10"" with open loop ends; zinc"
 E,11,Forged eye bolt (rusty),Hardware,Eye bolts & U-bolts,1,"Large; marked M12 on the eye; rusty threads; about 4"" long"
 E,11,Gate hook and eye sets,Hardware,Hooks & eyes,~3,Zinc/plated; 1 loose set plus a few loose hooks
@@ -713,14 +731,6 @@ H,4,Dark expansion anchor with hex head,Hardware,Concrete anchors,1,"Left side; 
 H,4,"Stainless steel sleeve anchors (hex bolt type), loose",Hardware,Concrete anchors,~8,"Knurled sleeve with hex head bolt, some with washer and nut attached; about 2""-3"" long; diameter not confirmed; Moved from H5"
 H,4,"Stainless steel sleeve anchors, bagged",Hardware,Concrete anchors,1 bag (~4),Zip bag; about 4 anchors visible; same style as the loose ones; Moved from H5
 H,4,"Sleeve anchors (hex bolt type), zinc/steel",Hardware,Concrete anchors,~5,"About 2""-5"" long; one marked 3/8 (likely 3/8""); some with washer attached; includes 2 long dark ones along the left edge and 2 shorter zinc ones at the bottom; Moved from H6"
-H,9,"Wire scratch brushes, mini (steel and brass bristle)",Hand Tools,Cleaning brushes,~6,"Plastic-handled; includes red/black, black/teal, double-ended brass/steel and black/gray types; some with brass bristles"
-H,9,"Nylon bristle brush, long handle (black)",Hand Tools,Cleaning brushes,1,Top; black plastic handle; nylon-style bristles
-H,9,Toothbrushes used as brushes,Hand Tools,Cleaning brushes,2,1 blue Colgate toothbrush and 1 bamboo toothbrush with green bristles
-H,9,Paintbrush-style brush with gray bristles,Hand Tools,Cleaning brushes,1,Top; thin wooden handle; gray bristles
-H,9,"Twisted-wire bottle/tube brushes, natural bristle",Hand Tools,Cleaning brushes,~3,Bottom compartment; large and small; looped wire handle ends
-H,9,Small twisted-wire brush with black bristles,Hand Tools,Cleaning brushes,1,"Bottom compartment, top edge; long thin handle with a loop end"
-H,9,Yellow-handled twisted-wire tube brush,Hand Tools,Cleaning brushes,1,Bottom compartment; natural bristle
-H,9,Small plastic mesh screens/filters with stems,Accessories,Misc hardware,2,Bottom compartment; clear with mesh tips; purpose not confirmed
 H,11,Hex nut,Fasteners,Hex nuts,1,Zinc; Moved from B5; Moved from E5
 H,11,"Hex nuts, small",Fasteners,Hex nuts,~10,Bottom right compartment; includes 1 small bolt; sizes not readable; Moved from E5
 H,11,"Hex nuts, zinc",Fasteners,Hex nuts,2,Right side; sizes not confirmed; Moved from H6; Moved from E5
@@ -971,16 +981,6 @@ N,5,Large zinc hex nuts,Fasteners,Hex nuts,~70,"Left side; heavy hex nuts, looks
 N,5,"Long threaded studs/bolts with nuts, zinc",Fasteners,Threaded rod & studs,~6,"Right side; about 8""-10"" long, nuts on both ends; diameter unconfirmed (looks about 1/2"")"
 N,5,Rusty long hex bolts,Fasteners,Hex bolts,~3,"Right side; heavily rusted, about 9"" long; diameter unconfirmed"
 N,5,"Large flat washers, zinc",Fasteners,Washers,~2,"Right side, on studs; size unconfirmed"
-O,2,"Red-coated pan head self-tapping screws, #5 x 15 mm (bagged)",Fasteners,Painted screws,~1000,"Top compartment; bag label (Korean text) reads ""#5 x 15"", ""1000 EA""; count taken from label"
-O,2,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unknown,"Sealed red bags; contents hard to see, appear to be small screws; unidentified"
-O,2,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
-O,2,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
-O,2,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-P,2,"Fence/cable staples, gray, large (rusty)",Fasteners,Staples,~150,"Top left compartment; U-shaped wire staples, some rusty; length and gauge unconfirmed"
-P,2,"Insulated cable staples, yellow-coated",Fasteners,Staples,~60,Top right compartment; yellow plastic-coated crown staples (one blue-coated mixed in); size unconfirmed
-P,2,"Fence/cable staples, gray, medium (rusty)",Fasteners,Staples,~200,"Middle compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
-P,2,"Fence/cable staples, gray, small (rusty)",Fasteners,Staples,~80,"Bottom left compartment; U-shaped wire staples, many rusty; length and gauge unconfirmed"
-P,2,Galvanized conduit/pipe straps and nail-in clips,Hardware,Pins & clips,~25,Bottom right compartment; stamped galvanized steel straps; type and size unconfirmed
 P,4,Carriage bolt,Fasteners,Carriage bolts,~1,Threadlock/dye on threads; size unconfirmed; Moved from J6
 P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~14,"Middle-left compartment; about 1"" long, looks about 1/4""; flat washers and hex nuts on bolts; sizes unconfirmed"
 P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~8,Bottom middle compartment; similar size; sizes unconfirmed

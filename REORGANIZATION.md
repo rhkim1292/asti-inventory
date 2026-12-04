@@ -88,24 +88,25 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 37 done, 2 skipped, 116 to go (of 155)
-- **Chains finished:** 10 of 38
+- **Steps:** 47 done, 2 skipped, 106 to go (of 155)
+- **Chains finished:** 13 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 13:
-  - Step 40: O2 → D12 (Red screws & hardware)
-- Chain 14:
-  - Step 41: A10 → E8 (Washers)
-  - Step 42: B8 → A10 (Punches)
-  - Step 43: B5 → B8 (Saw blades)
-  - Step 44: B9 → B5 (Pens & pencils)
-  - Step 45: B6 → B9 (Knives & blades)
-  - Step 46: B10 → B6 (Paint brushes)
-  - Step 47: P2 → B10 (Staples)
-- Chain 15:
-  - Step 48: A12 → E9 (Washers)
-  - Step 49: H9 → A12 (Cleaning brushes)
+- Chain 16:
+  - Step 50: E7 → E10 (Flat washers)
+  - Step 51: P4 → E7 (Carriage bolts)
+- Chain 17:
+  - Step 52: K4 → F5 (Screws & couplers)
+- Chain 18:
+  - Step 53: J5 → F7 (Wire terminals)
+- Chain 19:
+  - Step 54: F4 → F8 (EMT & conduit fittings)
+  - Step 55: F1 → F4 (Rivet nuts & tool)
+  - Step 56: E1 → F1 (Screws & nuts)
+  - Step 57: F9 → E1 (Hex bolts)
+  - Step 58: F12 → F9 (Conduit bushings)
+  - Step 59: G6 → F12 (Pipe & conduit straps)
 
 **Skipped:**
 
