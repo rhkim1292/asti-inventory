@@ -88,16 +88,11 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 47 done, 2 skipped, 106 to go (of 155)
-- **Chains finished:** 13 of 38
+- **Steps:** 49 done, 3 skipped, 103 to go (of 155)
+- **Chains finished:** 14 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 16:
-  - Step 50: E7 → E10 (Flat washers)
-  - Step 51: P4 → E7 (Carriage bolts)
-- Chain 17:
-  - Step 52: K4 → F5 (Screws & couplers)
 - Chain 18:
   - Step 53: J5 → F7 (Wire terminals)
 - Chain 19:
@@ -107,9 +102,13 @@ _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
   - Step 57: F9 → E1 (Hex bolts)
   - Step 58: F12 → F9 (Conduit bushings)
   - Step 59: G6 → F12 (Pipe & conduit straps)
+  - Step 60: B11 → G6 (Hangers)
+  - Step 61: F2 → B11 (Nails)
+  - Step 62: E3 → F2 (Threaded rod & nuts)
 
 **Skipped:**
 
 - Step 17: M5 → G3. Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5
 - Step 39: G9 → F7. Skipped: User merged the heat shrink tubing into F10, which already held heat shrink; G9 and F7 left empty
+- Step 52: K4 → F5. Skipped: User is emptying K4 into existing bins instead
 <!-- progress:end -->

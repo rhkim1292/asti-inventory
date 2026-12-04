@@ -525,9 +525,13 @@ E,6,"Nylon lock nuts, zinc and green-coated",Fasteners,Specialty nuts & inserts,
 E,6,"Hex nuts, zinc",Fasteners,Hex nuts,~150,Top right compartment; some nylon-insert lock nuts mixed in; sizes not readable
 E,6,"Hex head bolts, zinc, about 2-1/2"" long",Fasteners,Hex bolts,~60,Bottom compartment; partial thread; sizes not readable
 E,6,"Hex head bolts, green-coated, about 2-1/2"" long",Fasteners,Hex bolts,~45,Bottom compartment; dark green coating; partial thread; sizes not readable
-E,7,"Flat washers, zinc, small",Fasteners,Washers,~700,"Top compartment; about 3/4"" OD; sizes not confirmed"
-E,7,"Flat washers, zinc, medium",Fasteners,Washers,~250,Bottom left compartment; partly in a KPX Tool bag; some rusty; sizes not confirmed
-E,7,"Flat washers, zinc, small-medium",Fasteners,Washers,~250,Bottom right compartment; partly in a KPX Tool bag; sizes not confirmed
+E,7,Carriage bolt,Fasteners,Carriage bolts,~1,Threadlock/dye on threads; size unconfirmed; Moved from J6
+E,7,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~14,"Middle-left compartment; about 1"" long, looks about 1/4""; flat washers and hex nuts on bolts; sizes unconfirmed"
+E,7,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~8,Bottom middle compartment; similar size; sizes unconfirmed
+E,7,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~10,Bottom right compartment; similar size; sizes unconfirmed
+E,7,"Hex bolts with nut and washer, zinc",Fasteners,Hex bolts,1,"Top right compartment; about 1-1/2"" long; size unconfirmed"
+E,7,"Large hex bolts, dark/rusty (black oxide)",Fasteners,Hex bolts,~5,"Bottom left compartment; coarse thread, heavier than the zinc bolts; sizes unconfirmed"
+E,7,"Zinc carriage bolts, loose (bottom left)",Fasteners,Carriage bolts,~3,Bottom left compartment; with nuts; sizes unconfirmed
 E,8,Flat washers (zinc plated),Fasteners,Washers,~120,"Silver finish; mixed sizes, mostly large OD; some stacked"
 E,8,Flat washers (yellow zinc / gold chromate),Fasteners,Washers,~40,"Rainbow gold finish; some stamped ""S"""
 E,8,Thick flat washers / spacers (plain steel),Fasteners,Washers,~25,"Stacked in top-left; dull gray, some with small center hole"
@@ -539,6 +543,9 @@ E,9,"Small and medium flat washers, mixed (middle-left compartment)",Fasteners,W
 E,9,Large fender washers (middle-right compartment),Fasteners,Washers,~120,"Large OD with small holes; some black, red-painted and gold"
 E,9,Mixed large washers and misc. (bottom-left compartment),Fasteners,Washers,~150,"Assorted sizes; zinc, black and dark steel"
 E,9,"Mixed large washers, discs and misc. (bottom-right compartment)",Fasteners,Washers,~100,"Includes blade/arbor-style flanges, a hex nut and a lock washer"
+E,10,"Flat washers, zinc, small",Fasteners,Washers,~700,"Top compartment; about 3/4"" OD; sizes not confirmed"
+E,10,"Flat washers, zinc, medium",Fasteners,Washers,~250,Bottom left compartment; partly in a KPX Tool bag; some rusty; sizes not confirmed
+E,10,"Flat washers, zinc, small-medium",Fasteners,Washers,~250,Bottom right compartment; partly in a KPX Tool bag; sizes not confirmed
 E,11,"Zinc eye bolts/long hooks, wire form",Hardware,Hooks & eyes,4,"Long straight shanks about 8-10"" with open loop ends; zinc"
 E,11,Forged eye bolt (rusty),Hardware,Eye bolts & U-bolts,1,"Large; marked M12 on the eye; rusty threads; about 4"" long"
 E,11,Gate hook and eye sets,Hardware,Hooks & eyes,~3,Zinc/plated; 1 loose set plus a few loose hooks
@@ -981,13 +988,6 @@ N,5,Large zinc hex nuts,Fasteners,Hex nuts,~70,"Left side; heavy hex nuts, looks
 N,5,"Long threaded studs/bolts with nuts, zinc",Fasteners,Threaded rod & studs,~6,"Right side; about 8""-10"" long, nuts on both ends; diameter unconfirmed (looks about 1/2"")"
 N,5,Rusty long hex bolts,Fasteners,Hex bolts,~3,"Right side; heavily rusted, about 9"" long; diameter unconfirmed"
 N,5,"Large flat washers, zinc",Fasteners,Washers,~2,"Right side, on studs; size unconfirmed"
-P,4,Carriage bolt,Fasteners,Carriage bolts,~1,Threadlock/dye on threads; size unconfirmed; Moved from J6
-P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~14,"Middle-left compartment; about 1"" long, looks about 1/4""; flat washers and hex nuts on bolts; sizes unconfirmed"
-P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~8,Bottom middle compartment; similar size; sizes unconfirmed
-P,4,"Carriage bolts with nuts and washers, zinc",Fasteners,Carriage bolts,~10,Bottom right compartment; similar size; sizes unconfirmed
-P,4,"Hex bolts with nut and washer, zinc",Fasteners,Hex bolts,1,"Top right compartment; about 1-1/2"" long; size unconfirmed"
-P,4,"Large hex bolts, dark/rusty (black oxide)",Fasteners,Hex bolts,~5,"Bottom left compartment; coarse thread, heavier than the zinc bolts; sizes unconfirmed"
-P,4,"Zinc carriage bolts, loose (bottom left)",Fasteners,Carriage bolts,~3,Bottom left compartment; with nuts; sizes unconfirmed
 P,8,"Merlin 5-pc brass coupler connector kit, 1/4"" (carded, #63557)",Plumbing,Plumbing & air fittings,1 kit,"Carded; 300 max PSI; 1/4"" industrial; 4 plugs and 1 coupler"
 P,8,"Merlin 1/4"" male industrial swivel plug (carded)",Plumbing,Plumbing & air fittings,1,Carded; 300 max PSI
 P,8,"Air hose quick-connect couplers (female), steel/zinc and aluminum",Plumbing,Plumbing & air fittings,~15,"Knurled sleeve couplers, some painted red/pink; 1/4"" industrial style looks likely; sizes unconfirmed"

@@ -73,10 +73,10 @@ E,3,Threaded rod & nuts
 E,4,Long stainless bolts
 E,5,Bolts & washers
 E,6,Hex bolts & nuts
-E,7,Flat washers
+E,7,Carriage bolts
 E,8,Washers
 E,9,Washers
-E,10,Empty
+E,10,Flat washers
 E,11,"Hooks, eyes & chain"
 E,12,Door hinges
 E,13,Empty
@@ -201,7 +201,7 @@ O,12,Empty
 P,1,Empty
 P,2,Empty
 P,3,Empty
-P,4,Carriage bolts
+P,4,Empty
 P,5,Empty
 P,6,Empty
 P,7,Empty
