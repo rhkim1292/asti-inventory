@@ -50,13 +50,13 @@ C,14,Lag screws
 C,15,Rod hangers & anchors
 C,16,Cable & ferrules
 C,17,Steel cables
-D,1,Pan head screws
+D,1,Socket head screws
 D,2,Flat head screws
 D,3,Screw kits & washers
 D,4,Brass screws
 D,5,Machine screws
 D,6,Small screws
-D,7,Door hardware
+D,7,Pan head screws
 D,8,Assorted screws
 D,9,Hex bolts & nuts
 D,10,Toilet & plumbing bolts
@@ -89,7 +89,7 @@ F,2,Threaded rod & nuts
 F,3,"Hex, lock & acorn nuts"
 F,4,Rivet nuts & tool
 F,5,Empty
-F,6,Toggle & molly anchors
+F,6,Blind rivets
 F,7,Wire terminals
 F,8,EMT & conduit fittings
 F,9,Conduit bushings
@@ -103,23 +103,23 @@ F,16,Cut tube stock
 F,17,Pipe nipples
 G,1,EMT straps
 G,2,Conduit straps & clamps
-G,3,Empty
+G,3,Cable connectors
 G,4,Cable connectors
-G,5,Empty
+G,5,Flex conduit connectors
 G,6,Hangers
 G,7,Gas & flare fittings
 G,8,"Hooks, eyes & chain"
-G,9,Empty
-G,10,Cable connectors
+G,9,"Pins, clips & U-bolts"
+G,10,Concrete fasteners
 G,11,Sleeve anchors
-G,12,Flex conduit connectors
+G,12,Wedge anchors
 G,13,Machine screws & metric kit
 G,14,Toggle bolts
 G,15,Empty
 G,16,Snap-in connectors
 G,17,Circuit breakers
-H,1,Wedge anchors
-H,2,Empty
+H,1,Toggle & molly anchors
+H,2,Door hardware
 H,3,Drywall anchors & screws
 H,4,Door hinges
 H,5,Empty
@@ -135,12 +135,12 @@ H,14,Empty
 H,15,Conduit couplings & nipples
 H,16,Empty
 H,17,Conduit connectors
-I,1,"Pins, clips & U-bolts"
+I,1,Empty
 I,2,Empty
-I,3,Concrete fasteners
+I,3,Empty
 I,4,Empty
 I,5,Empty
-I,6,Socket head screws
+I,6,Empty
 I,7,Empty
 I,8,Wood & drywall screws
 I,9,Drop-in anchors
@@ -215,7 +215,7 @@ Q,2,Empty
 Q,3,Empty
 Q,4,Empty
 Q,5,Empty
-Q,6,Blind rivets
+Q,6,Empty
 Q,7,Standoff mounts & spacers
 Q,8,Ceiling hangers & screws
 Q,9,Standoff mounts

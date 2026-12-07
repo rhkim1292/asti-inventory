@@ -88,25 +88,24 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 74 done, 4 skipped, 77 to go (of 155)
-- **Chains finished:** 16 of 38
+- **Steps:** 84 done, 4 skipped, 67 to go (of 155)
+- **Chains finished:** 20 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 21:
-  - Step 79: G10 → G3 (Cable connectors)
-  - Step 80: I3 → G10 (Concrete fasteners)
-- Chain 22:
-  - Step 81: G12 → G5 (Flex conduit connectors)
-  - Step 82: H1 → G12 (Wedge anchors)
-  - Step 83: F6 → H1 (Toggle & molly anchors)
-  - Step 84: Q6 → F6 (Blind rivets)
-- Chain 23:
-  - Step 85: I1 → G9 (Pins, clips & U-bolts)
-- Chain 24:
-  - Step 86: D7 → H2 (Door hardware)
-  - Step 87: D1 → D7 (Pan head screws)
-  - Step 88: I6 → D1 (Socket head screws)
+- Chain 25:
+  - Step 89: H12 → H5 (Grommets & rubber washers)
+- Chain 26:
+  - Step 90: F15 → E13 (Conduit pipe)
+  - Step 91: D16 → F15 (Rigging hardware)
+  - Step 92: F14 → D16 (EMT compression fittings)
+  - Step 93: C16 → F14 (Cable & ferrules)
+  - Step 94: J7 → C16 (Threaded inserts)
+- Chain 27:
+  - Step 95: G16 → E14 (Snap-in connectors)
+  - Step 96: A14 → G16 (Plastic caps)
+  - Step 97: B14 → A14 (Glue & brackets)
+  - Step 98: C14 → B14 (Lag screws)
 
 **Skipped:**
 

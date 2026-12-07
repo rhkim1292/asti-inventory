@@ -340,10 +340,12 @@ C,16,S-hooks / cable hooks,Hardware,Rigging,~5,On cable ends in the bags
 C,17,Steel wire rope suspension cables with adjustable grippers,Hardware,Suspension cable kits,~12,Looped stainless/galvanized cable with adjustable lock-and-release gripper ends; coiled; lengths vary
 C,17,Larger steel wire rope coils (galvanized),Hardware,Suspension cable kits,~3,Thicker cable in large loose coils on left
 C,17,Thin loop cables with ferrule ends,Hardware,Suspension cable kits,~8,Thin stainless cable with swaged loop ends; coiled
-D,1,Zinc pan head Phillips screws (sheet metal/wood),Fasteners,Assorted screws,~400,"Mixed lengths, roughly 3/4-1.5""; some rusty"
-D,1,Dark/black screws (flat and pan head),Fasteners,Assorted screws,~15,Left edge; mixed with the zinc ones
-D,1,Crown Bolt metal screw packs,Fasteners,Sheet metal screws,2 packs,"Red/white Crown Bolt packaging; opened; ""4 PCS"" and #251-style labels; screws partly visible"
-D,1,Small bag of zinc screws,Fasteners,Assorted screws,1 bag,Clear bag; flat head zinc screws; ~8 visible
+D,1,Stainless socket head cap screws with nuts and washers (assembled sets),Fasteners,Socket head screws,~10,"Right compartment; knurled heads; flat and split lock washers and hex nuts threaded on; about 1""-1-1/2"" long; sizes not confirmed (about 5/16"" to 3/8"")"
+D,1,Black oxide socket head cap screws,Fasteners,Socket head screws,~6,"Bottom left compartment; about 3/4""-1"" long; sizes not confirmed"
+D,1,Black oxide hex nuts,Fasteners,Hex nuts,~8,Bottom left compartment; small; sizes not confirmed
+D,1,Black oxide flat washers,Fasteners,Washers,~10,Bottom left compartment; sizes not confirmed
+D,1,Black rubber washer/grommet,Hardware,Grommets & rubber,1,"Bottom left compartment, top edge; thick; small"
+D,1,"Set screw (grub screw), black oxide, hex socket",Fasteners,Socket head screws,1,"Headless, fully threaded, hex socket in one end; short; size unconfirmed"
 D,2,"Flat head self-drilling screws (zinc, Phillips)",Fasteners,Self-drilling screws,~25,"Right side; countersunk heads with drill points; 1-2"" long; Moved from C9"
 D,2,Blue-tipped/dark pan head self-drilling screws,Fasteners,Self-drilling screws,~100,"Second row, far left; some with blue paint, some rusty"
 D,2,Small flat head screws (zinc),Fasteners,Assorted screws,~5,"Second row, left-middle; very few; short"
@@ -373,19 +375,10 @@ D,6,Small stainless screws (bagged),Fasteners,Assorted screws,~500,"Middle-right
 D,6,"Small zinc and stainless screws (bagged, several bags)",Fasteners,Assorted screws,~300,Bottom-right; includes a red-tab zip bag and a few loose pan-head screws
 D,6,Small stainless flat head screws (bagged),Fasteners,Assorted screws,~200,Far right edge; bag partly visible
 D,6,Black pan head sheet metal/wood screws (loose),Fasteners,Assorted screws,~20,"Per user: sheet metal/wood screws, not self-tapping; Phillips pan head, short; sizes unconfirmed"
-D,7,"Door stops (floor/wall, round with rubber tip)",Hardware,"Hinges, latches & catches",2,Brushed steel and dark bronze finishes
-D,7,Metal ring/escutcheon,Hardware,"Hinges, latches & catches",1,Silver; no label
-D,7,"Everbilt double roller catch with clip (nickel, bagged)",Hardware,"Hinges, latches & catches",1,Bagged
-D,7,"Everbilt window bolt, 2 in (bagged)",Hardware,"Hinges, latches & catches",1,Package 509 740; bagged
-D,7,"Everbilt barrel bolt, 4 in (stainless, carded)",Hardware,"Hinges, latches & catches",1,Carded with screws
-D,7,"Everbilt narrow utility hinge, 2-1/2 in, satin nickel (2-pack)",Hardware,"Hinges, latches & catches",1 pack,Package 1006 633 587; non-removable pin; carded with screws
-D,7,D.G.N. patented cabinet door latches (nickel),Hardware,"Hinges, latches & catches",2,Spring-loaded; mounting plates on both sides
-D,7,Magnetic cabinet catch (brown),Hardware,"Hinges, latches & catches",1,Plastic body
-D,7,Cam locks / cabinet latches (zinc),Hardware,"Hinges, latches & catches",~3,Bottom right; with a long threaded bolt
-D,7,Cylinder lock with keys,Hardware,"Hinges, latches & catches",1,Bottom left; keys attached
-D,7,Bagged hardware pieces,Hardware,Misc hardware,~2 bags,Bottom-left and right-middle clear bags; contents partly visible
-D,7,"Box labeled ""Door Latches""",Hardware,"Hinges, latches & catches",1 box,Handwritten label on a white box; contents unknown
-D,7,Long steel bolts / rods,Hardware,Tube & bar stock,~3,Bottom; includes a long threaded bolt and a splined pin
+D,7,Zinc pan head Phillips screws (sheet metal/wood),Fasteners,Assorted screws,~400,"Mixed lengths, roughly 3/4-1.5""; some rusty"
+D,7,Dark/black screws (flat and pan head),Fasteners,Assorted screws,~15,Left edge; mixed with the zinc ones
+D,7,Crown Bolt metal screw packs,Fasteners,Sheet metal screws,2 packs,"Red/white Crown Bolt packaging; opened; ""4 PCS"" and #251-style labels; screws partly visible"
+D,7,Small bag of zinc screws,Fasteners,Assorted screws,1 bag,Clear bag; flat head zinc screws; ~8 visible
 D,8,Black drywall/coarse screws,Fasteners,Drywall screws,~600,Top left compartment; short; black phosphate or coated; sizes not confirmed
 D,8,Zinc flat head Phillips screws,Fasteners,Assorted screws,~1000,Top right compartment; short; sizes not confirmed
 D,8,"Mixed flat head screws (zinc, brass, black)",Fasteners,Assorted screws,~200,"Second row left; brass ~60, zinc ~120, black ~20; mixed lengths about 1""-1-1/2"""
@@ -597,14 +590,12 @@ F,4,Eye screws,Fasteners,Eye bolts & U-bolts,2,Screw-in eye hooks
 F,4,Small screws (retail pack),Fasteners,Assorted screws,~20,Clear pack with barcode; stainless-look flat head wood screws
 F,4,Small screws (bag),Fasteners,Assorted screws,~25,Loose in bag; stainless-look flat head
 F,4,Sharpie marker (green cap),Accessories,Writing & Marking,1,Has a hole-punch ring on cap
-F,6,"Hollow wall anchors (Molly-style), zinc",Hardware,Toggle & hollow-wall anchors,~8,"Metal expansion anchors with screws; two sizes (about 3 small, about 5 larger); trade sizes not confirmed; Moved from F5"
-F,6,"Hollow wall anchor, black",Hardware,Toggle & hollow-wall anchors,1,Dark/black finish; left edge; likely a Molly-style anchor; Moved from F5
-F,6,Snap-toggle style anchors (nylon strap with metal toggle and bolt),Hardware,Toggle & hollow-wall anchors,2,White nylon channel with metal toggle bar and machine screw; sizes not confirmed; Moved from F5
-F,6,Rubber toggle-style hollow wall anchors,Fasteners,Toggle & hollow-wall anchors,2,"Black rubber body; with metal plate, for hollow doors or walls; Moved from C12"
-F,6,"Spring toggle bolts, zinc",Hardware,Toggle & hollow-wall anchors,~30,"Top compartment; spring-wing toggles with machine screws about 2-4"" long; sizes not confirmed"
-F,6,"Spring toggle bolts, zinc and yellow zinc",Hardware,Toggle & hollow-wall anchors,~35,Bottom compartment; spring-wing toggles with machine screws; some yellow zinc or rusty; a few channel-style toggles; sizes not confirmed
-F,6,Loose machine screws,Fasteners,Machine screws,~15,"Both compartments; zinc, some black; about 2-4"" long; round/pan heads"
-F,6,"Small hollow wall anchor, steel with orange tip",Hardware,Toggle & hollow-wall anchors,1,Top left; metal expansion type; size not confirmed; Moved from H2
+F,6,"White aluminum blind rivets, #42 (bagged)",Fasteners,Rivets,~1000,"Bag label reads ""Qty 1,000"", ""#42 all aluminum blind rivet white""; label partly torn, so count taken from label; Moved from K12"
+F,6,Black blind rivets (plastic box),Fasteners,Rivets,~400,Loose in a clear plastic box; mixed lengths; size unconfirmed; Moved from K12
+F,6,"Aluminum blind rivets, small (bagged)",Fasteners,Rivets,~60,Small bag at top left; silver; size unconfirmed; Moved from K12
+F,6,Loose blind rivet,Fasteners,Rivets,~1,"Stray, bottom center; Moved from K12"
+F,6,Black blind rivets,Fasteners,Rivets,~800,Middle compartment; densely packed; mixed lengths; size unconfirmed
+F,6,"Aluminum and black blind rivets, mixed",Fasteners,Rivets,~80,"Bottom compartment; silver and black rivets, various lengths; sizes unconfirmed"
 F,7,Red insulated spade/fork terminals (22-18 AWG),Electrical,Crimp terminals,~15,"Spread across top-row and middle compartments; red vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
 F,7,Blue insulated spade/fork terminals (16-14 AWG),Electrical,Crimp terminals,~15,"Spread across top-row, middle and lower-left compartments; blue vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
 F,7,"Insulated ring terminals, red and blue",Electrical,Crimp terminals,~8,Middle and right compartments; ring tongues; stud sizes not confirmed
@@ -670,10 +661,18 @@ G,1,"Two-hole EMT straps, larger, zinc/galvanized",Electrical,Conduit straps,~8,
 G,2,"Conduit hangers / pipe clamps with screw, zinc",Electrical,Conduit straps,3,Top left compartment; spring-steel clamp with machine screw; one marked Halex; sizes not confirmed
 G,2,"One-hole EMT straps, zinc",Electrical,Conduit straps,~90,Top right compartment; stamped zinc; some marked with trade size; sizes not confirmed
 G,2,"Two-hole EMT straps, zinc, some with black liner",Electrical,Conduit straps,~30,Bottom compartment; some marked Halex and 1/2 EMT; a few with black rubber liners; one rusty; sizes not confirmed
+G,3,"Squeeze-type cable connectors (NM/romex style), zinc",Electrical,Flex & cable connectors,~10,Two-screw clamp type; some with locknuts attached; trade sizes not confirmed
+G,3,"Screw-in cable connectors with clamp (armored cable style), zinc",Electrical,Flex & cable connectors,~8,Clamp with saddle and two screws; some have a stamped size number; sizes not confirmed
+G,3,"Loose locknuts, zinc",Electrical,Conduit fittings,~3,Serrated-rim locknuts; sizes not confirmed
+G,3,Bagged round cover plates / blank covers and grounding screws,Electrical,"Switches, outlets & boxes",~3 bags,"Zip bags; contain flat round covers, small mounting tabs and green ground screws; counts not visible"
+G,3,"Hex nut / locknut, zinc, large",Electrical,Conduit fittings,1,"Top center, partly under a bag"
 G,4,"Squeeze-type cable connectors (NM/romex style), zinc (Halex)",Electrical,Flex & cable connectors,~75,Two-screw clamp type; many marked Halex with a size letter; most with locknut attached; trade sizes not confirmed
 G,4,"Large hex locknut, zinc",Electrical,Conduit fittings,1,Bottom left; large
 G,4,Gray plastic ring/locknut,Electrical,Conduit fittings,1,Upper right; gray plastic; purpose not confirmed
 G,4,"Cable connectors, loose, bottom left",Electrical,Flex & cable connectors,~4,Several have wire residue or are partially assembled; sizes not confirmed
+G,5,"Flexible conduit (FMC/greenfield) screw-in connectors, die-cast zinc, 1/2""",Electrical,Flex & cable connectors,~70,"Straight connectors; several marked NEER and 1/2; most with locknut or hex ring; sizes mostly 1/2"" (some not readable)"
+G,5,Flexible conduit connectors with 45/90-degree bend,Electrical,Flex & cable connectors,~3,Angled body; bottom left; sizes not confirmed
+G,5,"Flexible conduit connectors, larger body",Electrical,Flex & cable connectors,~4,Larger or squeeze-type body; center; trade size not confirmed
 G,6,"Hanger bolts (zinc, double-ended)",Fasteners,Threaded rod & studs,~120,"Wood-screw thread one end, machine thread the other; top-left compartment; some with fiber/plastic anchors"
 G,6,"Hanger bolts (rusty, larger)",Fasteners,Threaded rod & studs,~8,Middle compartment; heavy rust on some
 G,6,"Ceiling hanger screws with eye tab (bagged, black)",Fasteners,Ceiling hanger screws,~60,In clear bag; flat tab with hole
@@ -698,11 +697,19 @@ G,8,"Alambre 3"" gate hook and eye set (pack)",Hardware,Hooks & eyes,1 pack,Zinc
 G,8,Round head machine screws with washers,Fasteners,Machine screws,~4,"Zinc; about 3-4"" long; flat washers on"
 G,8,"Adhesive wall hooks, clear with stainless hook",Hardware,Hooks & eyes,4,Each on its own clear adhesive pad; bottom compartment; Moved from O12
 G,8,"Small chain, silver (bagged)",Hardware,Rigging,1 bag,Bottom left; fine metal chain with a hook; length unconfirmed; Moved from O12
-G,10,"Squeeze-type cable connectors (NM/romex style), zinc",Electrical,Flex & cable connectors,~10,Two-screw clamp type; some with locknuts attached; trade sizes not confirmed
-G,10,"Screw-in cable connectors with clamp (armored cable style), zinc",Electrical,Flex & cable connectors,~8,Clamp with saddle and two screws; some have a stamped size number; sizes not confirmed
-G,10,"Loose locknuts, zinc",Electrical,Conduit fittings,~3,Serrated-rim locknuts; sizes not confirmed
-G,10,Bagged round cover plates / blank covers and grounding screws,Electrical,"Switches, outlets & boxes",~3 bags,"Zip bags; contain flat round covers, small mounting tabs and green ground screws; counts not visible"
-G,10,"Hex nut / locknut, zinc, large",Electrical,Conduit fittings,1,"Top center, partly under a bag"
+G,9,"Square U-bolts, zinc, with nuts",Hardware,Eye bolts & U-bolts,4,"Rectangular bend; threaded ends with hex nuts; about 4""-6"" long; some rust spotting; wire/rod diameter not confirmed"
+G,9,"Clevis/hitch pins with ring clip, zinc",Hardware,Pins & clips,~6,"Straight pins with flat head and a split ring through the shank; about 3""-4"" long; diameters not confirmed"
+G,9,"Safety lock pins (lynch/linch style), zinc",Hardware,Pins & clips,~2,One with a wire loop clip; includes 1 with a ring
+G,9,Hairpin cotter / R-clip,Hardware,Pins & clips,1,Top left; steel wire
+G,9,Rusty square-wire lock pin,Hardware,Pins & clips,1,"Right side; dark/rusty; square wire loop holds a thick pin; about 3"" long"
+G,9,Hitch pin with curved wire retainer,Hardware,Pins & clips,1,Top right; steel pin with a curved wire clip; some rust
+G,9,"Steel spring clips (snap-on retainer clips), loose",Hardware,Pins & clips,~20,"Bent spring-steel clips, about 1"" to 1-1/2""; steel/zinc; some with tabs; purpose not confirmed; Moved from J1"
+G,9,"Steel spring clips, bagged",Hardware,Pins & clips,1 bag (~30),"Zip bag; similar clips, partly visible with mounting tabs; count not visible; Moved from J1"
+G,10,Powder-actuated fasteners (drive pins) with orange washers/fluted shank guides,Fasteners,Powder-actuated pins,~55,"Top compartment; about 1"" to 1-1/2"" long; metal washer and orange plastic guide on each; zinc/steel"
+G,10,"Powder-actuated pins with orange guides, loose",Fasteners,Powder-actuated pins,~5,Bottom left compartment; same style
+G,10,Powder-actuated pins with yellow guides,Fasteners,Powder-actuated pins,~4,"Bottom left compartment; yellow plastic guides; about 1-1/2"" to 2"" long"
+G,10,Plain steel drive pin (no washer),Fasteners,Powder-actuated pins,~2,Bottom left compartment; long thin nail style
+G,10,"Blue concrete screws (Tapcon-style), hex and flat head",Fasteners,Concrete screws,~130,"Bottom right compartment; blue-coated; slotted hex washer and flat Phillips heads; about 1-1/2"" to 3"" long; diameters not confirmed; a few with concrete dust on the threads"
 G,11,"Sleeve anchors, zinc (hex head bolt type)",Hardware,Concrete anchors,~5,"About 3""-4"" long; zinc; slotted sleeve with hex bolt; diameter not confirmed (appears about 3/8""-1/2"")"
 G,11,"Sleeve anchor bodies (sleeves only), zinc",Hardware,Concrete anchors,~5,"Loose sleeves without bolts; one marked 1/2; about 3""-4"" long"
 G,11,Yellow-zinc sleeve anchors (with nut and washer),Hardware,Concrete anchors,2,"Bottom right; about 2"" long; yellow zinc finish"
@@ -711,9 +718,9 @@ G,11,Dark expansion anchor with hex head,Hardware,Concrete anchors,1,"Left side;
 G,11,"Stainless steel sleeve anchors (hex bolt type), loose",Hardware,Concrete anchors,~8,"Knurled sleeve with hex head bolt, some with washer and nut attached; about 2""-3"" long; diameter not confirmed; Moved from H5"
 G,11,"Stainless steel sleeve anchors, bagged",Hardware,Concrete anchors,1 bag (~4),Zip bag; about 4 anchors visible; same style as the loose ones; Moved from H5
 G,11,"Sleeve anchors (hex bolt type), zinc/steel",Hardware,Concrete anchors,~5,"About 2""-5"" long; one marked 3/8 (likely 3/8""); some with washer attached; includes 2 long dark ones along the left edge and 2 shorter zinc ones at the bottom; Moved from H6"
-G,12,"Flexible conduit (FMC/greenfield) screw-in connectors, die-cast zinc, 1/2""",Electrical,Flex & cable connectors,~70,"Straight connectors; several marked NEER and 1/2; most with locknut or hex ring; sizes mostly 1/2"" (some not readable)"
-G,12,Flexible conduit connectors with 45/90-degree bend,Electrical,Flex & cable connectors,~3,Angled body; bottom left; sizes not confirmed
-G,12,"Flexible conduit connectors, larger body",Electrical,Flex & cable connectors,~4,Larger or squeeze-type body; center; trade size not confirmed
+G,12,"Wedge anchors (expansion bolts), galvanized, red-banded",Hardware,Concrete anchors,~15,"Concrete wedge-type anchors with nut, some with flat washer; red bands on the shank; stamping partly readable and may be Hilti (unconfirmed); about 4"" long and about 1/2"" diameter (estimated); one has a rusty nut"
+G,12,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8""); Moved from H2"
+G,12,"Wedge anchors, zinc/steel, long",Hardware,Concrete anchors,~3,"About 5""-6"" long with nut/washer; one dark/black finish; Moved from H4"
 G,13,M4 hex nuts,Fasteners,Hex nuts,40,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
 G,13,M5 hex nuts,Fasteners,Hex nuts,40,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
 G,13,M6 hex nuts,Fasteners,Hex nuts,20,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
@@ -749,9 +756,27 @@ G,17,Joined breaker groups (3-wide and 4-wide),Electrical,Breakers,2,Top left; g
 G,17,"Siemens Q120 circuit breaker, 1-pole 20A",Electrical,Breakers,1,"Right side; 120/240V, 60Hz; used"
 G,17,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; rating not readable; used
 G,17,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
-H,1,"Wedge anchors (expansion bolts), galvanized, red-banded",Hardware,Concrete anchors,~15,"Concrete wedge-type anchors with nut, some with flat washer; red bands on the shank; stamping partly readable and may be Hilti (unconfirmed); about 4"" long and about 1/2"" diameter (estimated); one has a rusty nut"
-H,1,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8""); Moved from H2"
-H,1,"Wedge anchors, zinc/steel, long",Hardware,Concrete anchors,~3,"About 5""-6"" long with nut/washer; one dark/black finish; Moved from H4"
+H,1,"Hollow wall anchors (Molly-style), zinc",Hardware,Toggle & hollow-wall anchors,~8,"Metal expansion anchors with screws; two sizes (about 3 small, about 5 larger); trade sizes not confirmed; Moved from F5"
+H,1,"Hollow wall anchor, black",Hardware,Toggle & hollow-wall anchors,1,Dark/black finish; left edge; likely a Molly-style anchor; Moved from F5
+H,1,Snap-toggle style anchors (nylon strap with metal toggle and bolt),Hardware,Toggle & hollow-wall anchors,2,White nylon channel with metal toggle bar and machine screw; sizes not confirmed; Moved from F5
+H,1,Rubber toggle-style hollow wall anchors,Fasteners,Toggle & hollow-wall anchors,2,"Black rubber body; with metal plate, for hollow doors or walls; Moved from C12"
+H,1,"Spring toggle bolts, zinc",Hardware,Toggle & hollow-wall anchors,~30,"Top compartment; spring-wing toggles with machine screws about 2-4"" long; sizes not confirmed"
+H,1,"Spring toggle bolts, zinc and yellow zinc",Hardware,Toggle & hollow-wall anchors,~35,Bottom compartment; spring-wing toggles with machine screws; some yellow zinc or rusty; a few channel-style toggles; sizes not confirmed
+H,1,Loose machine screws,Fasteners,Machine screws,~15,"Both compartments; zinc, some black; about 2-4"" long; round/pan heads"
+H,1,"Small hollow wall anchor, steel with orange tip",Hardware,Toggle & hollow-wall anchors,1,Top left; metal expansion type; size not confirmed; Moved from H2
+H,2,"Door stops (floor/wall, round with rubber tip)",Hardware,"Hinges, latches & catches",2,Brushed steel and dark bronze finishes
+H,2,Metal ring/escutcheon,Hardware,"Hinges, latches & catches",1,Silver; no label
+H,2,"Everbilt double roller catch with clip (nickel, bagged)",Hardware,"Hinges, latches & catches",1,Bagged
+H,2,"Everbilt window bolt, 2 in (bagged)",Hardware,"Hinges, latches & catches",1,Package 509 740; bagged
+H,2,"Everbilt barrel bolt, 4 in (stainless, carded)",Hardware,"Hinges, latches & catches",1,Carded with screws
+H,2,"Everbilt narrow utility hinge, 2-1/2 in, satin nickel (2-pack)",Hardware,"Hinges, latches & catches",1 pack,Package 1006 633 587; non-removable pin; carded with screws
+H,2,D.G.N. patented cabinet door latches (nickel),Hardware,"Hinges, latches & catches",2,Spring-loaded; mounting plates on both sides
+H,2,Magnetic cabinet catch (brown),Hardware,"Hinges, latches & catches",1,Plastic body
+H,2,Cam locks / cabinet latches (zinc),Hardware,"Hinges, latches & catches",~3,Bottom right; with a long threaded bolt
+H,2,Cylinder lock with keys,Hardware,"Hinges, latches & catches",1,Bottom left; keys attached
+H,2,Bagged hardware pieces,Hardware,Misc hardware,~2 bags,Bottom-left and right-middle clear bags; contents partly visible
+H,2,"Box labeled ""Door Latches""",Hardware,"Hinges, latches & catches",1 box,Handwritten label on a white box; contents unknown
+H,2,Long steel bolts / rods,Hardware,Tube & bar stock,~3,Bottom; includes a long threaded bolt and a splined pin
 H,3,"Self-drilling drywall anchors, zinc (screw-in)",Fasteners,Wall anchors,~100,Zinc die-cast threaded drywall anchors with Phillips drive; size unconfirmed
 H,3,"Pan head Phillips screws, zinc",Fasteners,Assorted screws,~60,"Short, likely the matching screws for the drywall anchors; size unconfirmed"
 H,4,"Door hinges, brass, ball tip (large)",Hardware,"Hinges, latches & catches",~4,"About 3-1/2"" to 4""; brass finish; ball finial tips; several with white paint; some with rounded corners"
@@ -783,25 +808,6 @@ H,17,"One-hole/two-hole EMT straps, zinc",Electrical,Conduit straps,~35,Bottom r
 H,17,"Liquid-tight connectors, gray plastic and steel, mixed",Electrical,Flex & cable connectors,~4,"Bottom left compartment; includes 1/2"" gray plastic and metal ones"
 H,17,"Metal EMT connectors, steel, loose",Electrical,Conduit fittings,~8,Bottom left compartment; steel and zinc; some with set screws; trade size not confirmed
 H,17,"Conduit body, die-cast, painted/dirty",Electrical,Conduit fittings,1,Bottom left; gray and tan; behind the connectors; type and size not confirmed
-I,1,"Square U-bolts, zinc, with nuts",Hardware,Eye bolts & U-bolts,4,"Rectangular bend; threaded ends with hex nuts; about 4""-6"" long; some rust spotting; wire/rod diameter not confirmed"
-I,1,"Clevis/hitch pins with ring clip, zinc",Hardware,Pins & clips,~6,"Straight pins with flat head and a split ring through the shank; about 3""-4"" long; diameters not confirmed"
-I,1,"Safety lock pins (lynch/linch style), zinc",Hardware,Pins & clips,~2,One with a wire loop clip; includes 1 with a ring
-I,1,Hairpin cotter / R-clip,Hardware,Pins & clips,1,Top left; steel wire
-I,1,Rusty square-wire lock pin,Hardware,Pins & clips,1,"Right side; dark/rusty; square wire loop holds a thick pin; about 3"" long"
-I,1,Hitch pin with curved wire retainer,Hardware,Pins & clips,1,Top right; steel pin with a curved wire clip; some rust
-I,1,"Steel spring clips (snap-on retainer clips), loose",Hardware,Pins & clips,~20,"Bent spring-steel clips, about 1"" to 1-1/2""; steel/zinc; some with tabs; purpose not confirmed; Moved from J1"
-I,1,"Steel spring clips, bagged",Hardware,Pins & clips,1 bag (~30),"Zip bag; similar clips, partly visible with mounting tabs; count not visible; Moved from J1"
-I,3,Powder-actuated fasteners (drive pins) with orange washers/fluted shank guides,Fasteners,Powder-actuated pins,~55,"Top compartment; about 1"" to 1-1/2"" long; metal washer and orange plastic guide on each; zinc/steel"
-I,3,"Powder-actuated pins with orange guides, loose",Fasteners,Powder-actuated pins,~5,Bottom left compartment; same style
-I,3,Powder-actuated pins with yellow guides,Fasteners,Powder-actuated pins,~4,"Bottom left compartment; yellow plastic guides; about 1-1/2"" to 2"" long"
-I,3,Plain steel drive pin (no washer),Fasteners,Powder-actuated pins,~2,Bottom left compartment; long thin nail style
-I,3,"Blue concrete screws (Tapcon-style), hex and flat head",Fasteners,Concrete screws,~130,"Bottom right compartment; blue-coated; slotted hex washer and flat Phillips heads; about 1-1/2"" to 3"" long; diameters not confirmed; a few with concrete dust on the threads"
-I,6,Stainless socket head cap screws with nuts and washers (assembled sets),Fasteners,Socket head screws,~10,"Right compartment; knurled heads; flat and split lock washers and hex nuts threaded on; about 1""-1-1/2"" long; sizes not confirmed (about 5/16"" to 3/8"")"
-I,6,Black oxide socket head cap screws,Fasteners,Socket head screws,~6,"Bottom left compartment; about 3/4""-1"" long; sizes not confirmed"
-I,6,Black oxide hex nuts,Fasteners,Hex nuts,~8,Bottom left compartment; small; sizes not confirmed
-I,6,Black oxide flat washers,Fasteners,Washers,~10,Bottom left compartment; sizes not confirmed
-I,6,Black rubber washer/grommet,Hardware,Grommets & rubber,1,"Bottom left compartment, top edge; thick; small"
-I,6,"Set screw (grub screw), black oxide, hex socket",Fasteners,Socket head screws,1,"Headless, fully threaded, hex socket in one end; short; size unconfirmed"
 I,8,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)",Fasteners,Wood screws,~45,"Top left compartment; about 1-1/2"" to 3"" long; a few black; Moved from I7"
 I,8,"Wood and drywall screws, long",Fasteners,Drywall screws,~3,"Top right compartment; about 3"" to 3-1/2"" long; 1 yellow zinc and 2 black; Moved from I7"
 I,8,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middle right compartment; about 2"" to 3"" long; flat/bugle heads; some star drive; Moved from I7"
@@ -1015,12 +1021,6 @@ P,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips
 P,12,"Nylon P-clips / R-type cable clamps, white (large bag)",Electrical,Cable clips & mounts,~500,"Bag with Chinese label (partly readable ""1000"" pcs); count taken from label as an upper estimate, bag looks partly used"
 P,12,Small white nylon clips (bag),Electrical,Cable clips & mounts,~150,Bottom bag; smaller white clips; type unconfirmed
 P,12,Black screws with white clips (small zip bag),Fasteners,Assorted screws,~20,Bottom left; black self-tapping screws mixed with white clips; sizes unconfirmed
-Q,6,"White aluminum blind rivets, #42 (bagged)",Fasteners,Rivets,~1000,"Bag label reads ""Qty 1,000"", ""#42 all aluminum blind rivet white""; label partly torn, so count taken from label; Moved from K12"
-Q,6,Black blind rivets (plastic box),Fasteners,Rivets,~400,Loose in a clear plastic box; mixed lengths; size unconfirmed; Moved from K12
-Q,6,"Aluminum blind rivets, small (bagged)",Fasteners,Rivets,~60,Small bag at top left; silver; size unconfirmed; Moved from K12
-Q,6,Loose blind rivet,Fasteners,Rivets,~1,"Stray, bottom center; Moved from K12"
-Q,6,Black blind rivets,Fasteners,Rivets,~800,Middle compartment; densely packed; mixed lengths; size unconfirmed
-Q,6,"Aluminum and black blind rivets, mixed",Fasteners,Rivets,~80,"Bottom compartment; silver and black rivets, various lengths; sizes unconfirmed"
 Q,7,"Aluminum cylindrical spacers/standoffs, large (taped plastic container)",Hardware,Standoffs & spacers,~8,"Machined aluminum cylinders about 1-2"" long, some with brass-colored insert; in a black foam-lined clamshell taped shut; sizes unconfirmed; Moved from P10"
 Q,7,Weld studs/mounting studs with round heads,Hardware,Threaded rod & studs,~5,"Bottom left; large round-head studs, including one stamped ""Weld Mount 2022"", two white plastic-coated studs on a disc, and two dark round-head threaded studs; types unconfirmed; Moved from P10"
 Q,7,"Chrome standoff sign mounts (cylindrical, with caps)",Hardware,Standoffs & spacers,~16,"Polished chrome/stainless barrel standoffs, about 1"" diameter x 2"" long, with screw-on caps; some with plastic anchors and screws; sizes unconfirmed"

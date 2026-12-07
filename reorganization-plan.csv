@@ -77,16 +77,16 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 76,20,E11,G8,"Hooks, eyes & chain",Hanging & rigging,"Rigging, hooks & pins",Done,,Small
 77,20,E5,E11,Bolts & washers,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",Done,,Small
 78,20,K1,E5,"Bolts, screws & nuts","Bolts, nuts & washers",Washers,Skipped,Skipped: User is emptying K1 into existing bins instead,Small
-79,21,G10,G3,Cable connectors,Plumbing,Plumbing,,,Small
-80,21,I3,G10,Concrete fasteners,Anchors,Concrete anchors & screws,,,Small
-81,22,G12,G5,Flex conduit connectors,Hanging & rigging,Suspension & ceiling hangers,,,Small
-82,22,H1,G12,Wedge anchors,General hardware,Door hardware & hinges,,,Small
-83,22,F6,H1,Toggle & molly anchors,General hardware,Standoffs & spacers,,,Small
-84,22,Q6,F6,Blind rivets,Electrical,Conduit & fittings,,,Small
-85,23,I1,G9,"Pins, clips & U-bolts",Anchors,Concrete anchors & screws,,,Small
-86,24,D7,H2,Door hardware,General hardware,"Brackets, knobs & stock",,,Small
-87,24,D1,D7,Pan head screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Small
-88,24,I6,D1,Socket head screws,Screws,Assorted,,,Small
+79,21,G10,G3,Cable connectors,Plumbing,Plumbing,Done,,Small
+80,21,I3,G10,Concrete fasteners,Anchors,Concrete anchors & screws,Done,,Small
+81,22,G12,G5,Flex conduit connectors,Hanging & rigging,Suspension & ceiling hangers,Done,,Small
+82,22,H1,G12,Wedge anchors,General hardware,Door hardware & hinges,Done,,Small
+83,22,F6,H1,Toggle & molly anchors,General hardware,Standoffs & spacers,Done,,Small
+84,22,Q6,F6,Blind rivets,Electrical,Conduit & fittings,Done,,Small
+85,23,I1,G9,"Pins, clips & U-bolts",Anchors,Concrete anchors & screws,Done,,Small
+86,24,D7,H2,Door hardware,General hardware,"Brackets, knobs & stock",Done,,Small
+87,24,D1,D7,Pan head screws,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
+88,24,I6,D1,Socket head screws,Screws,Assorted,Done,,Small
 89,25,H12,H5,Grommets & rubber washers,General hardware,Grommets & caps,,,Small
 90,26,F15,E13,Conduit pipe,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Medium
 91,26,D16,F15,Rigging hardware,Electrical,Connectors & glands,,,Medium
