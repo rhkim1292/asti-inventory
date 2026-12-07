@@ -86,15 +86,13 @@ Always `git pull` first, then commit and push after each update.
 
 ## Progress
 <!-- progress:start -->
-_Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
+_Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 49 done, 3 skipped, 103 to go (of 155)
-- **Chains finished:** 14 of 38
+- **Steps:** 50 done, 3 skipped, 102 to go (of 155)
+- **Chains finished:** 15 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 18:
-  - Step 53: J5 → F7 (Wire terminals)
 - Chain 19:
   - Step 54: F4 → F8 (EMT & conduit fittings)
   - Step 55: F1 → F4 (Rivet nuts & tool)
@@ -105,6 +103,7 @@ _Last updated 2026-12-03 by reorganize.py. Do not edit this section by hand._
   - Step 60: B11 → G6 (Hangers)
   - Step 61: F2 → B11 (Nails)
   - Step 62: E3 → F2 (Threaded rod & nuts)
+  - Step 63: F11 → E3 (Large bolts & nuts)
 
 **Skipped:**
 

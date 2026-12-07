@@ -51,7 +51,7 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 50,16,E7,E10,Flat washers,"Bolts, nuts & washers",Nuts,Done,,Small
 51,16,P4,E7,Carriage bolts,"Bolts, nuts & washers",Threaded rod & studs,Done,,Small
 52,17,K4,F5,Screws & couplers,Electrical,Conduit & fittings,Skipped,Skipped: User is emptying K4 into existing bins instead,Small
-53,18,J5,F7,Wire terminals,Electrical,Conduit & fittings,,,Small
+53,18,J5,F7,Wire terminals,Electrical,Conduit & fittings,Done,,Small
 54,19,F4,F8,EMT & conduit fittings,Electrical,Straps & clips,,,Small
 55,19,F1,F4,Rivet nuts & tool,Electrical,Conduit & fittings,,,Small
 56,19,E1,F1,Screws & nuts,Electrical,Wire & terminals,,,Small

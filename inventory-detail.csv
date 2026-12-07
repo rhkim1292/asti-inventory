@@ -615,6 +615,12 @@ F,6,"Spring toggle bolts, zinc",Hardware,Toggle & hollow-wall anchors,~30,"Top c
 F,6,"Spring toggle bolts, zinc and yellow zinc",Hardware,Toggle & hollow-wall anchors,~35,Bottom compartment; spring-wing toggles with machine screws; some yellow zinc or rusty; a few channel-style toggles; sizes not confirmed
 F,6,Loose machine screws,Fasteners,Machine screws,~15,"Both compartments; zinc, some black; about 2-4"" long; round/pan heads"
 F,6,"Small hollow wall anchor, steel with orange tip",Hardware,Toggle & hollow-wall anchors,1,Top left; metal expansion type; size not confirmed; Moved from H2
+F,7,Red insulated spade/fork terminals (22-18 AWG),Electrical,Crimp terminals,~15,"Spread across top-row and middle compartments; red vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
+F,7,Blue insulated spade/fork terminals (16-14 AWG),Electrical,Crimp terminals,~15,"Spread across top-row, middle and lower-left compartments; blue vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
+F,7,"Insulated ring terminals, red and blue",Electrical,Crimp terminals,~8,Middle and right compartments; ring tongues; stud sizes not confirmed
+F,7,Yellow insulated ring terminals (12-10 AWG),Electrical,Crimp terminals,~4,"Right compartments; yellow vinyl insulation; AWG range inferred from standard color coding, not printed"
+F,7,Red insulated butt connectors,Electrical,Crimp terminals,~5,Middle and left-middle compartments; long red barrel
+F,7,Blue insulated quick-disconnect/flag terminals,Electrical,Crimp terminals,~3,Center-lower compartment; blue female spade-style; sizes not confirmed
 F,9,"Hex head bolts, short, full thread, zinc/gray",Fasteners,Hex bolts,~110,"About 1"" to 1-1/2"" long; some dark/black; some with flange or marked heads; sizes not confirmed"
 F,9,"Hex head bolts, medium, zinc",Fasteners,Hex bolts,~3,"About 2"" to 3"" long"
 F,9,"Hex nut, zinc",Fasteners,Hex nuts,1,Bottom right
@@ -834,12 +840,6 @@ I,12,Gray rubber-coated wing knobs/thumb screws,Hardware,Knobs,~3,Top left; gray
 I,12,Slotted black steel bracket plate,Hardware,Brackets & plates,1,"Top left; flat plate with slot and right-angle bend, likely an adjustable guide bracket; purpose not confirmed"
 I,12,Brass-colored butt hinge,Hardware,"Hinges, latches & catches",1,"Top center; flat, about 4"" long; gold finish"
 I,12,"Small machine screws and washers, loose",Fasteners,Machine screws,~6,Top; zinc and black; sizes not confirmed
-J,5,Red insulated spade/fork terminals (22-18 AWG),Electrical,Crimp terminals,~15,"Spread across top-row and middle compartments; red vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
-J,5,Blue insulated spade/fork terminals (16-14 AWG),Electrical,Crimp terminals,~15,"Spread across top-row, middle and lower-left compartments; blue vinyl insulation; stud sizes not confirmed; AWG range inferred from standard color coding, not printed"
-J,5,"Insulated ring terminals, red and blue",Electrical,Crimp terminals,~8,Middle and right compartments; ring tongues; stud sizes not confirmed
-J,5,Yellow insulated ring terminals (12-10 AWG),Electrical,Crimp terminals,~4,"Right compartments; yellow vinyl insulation; AWG range inferred from standard color coding, not printed"
-J,5,Red insulated butt connectors,Electrical,Crimp terminals,~5,Middle and left-middle compartments; long red barrel
-J,5,Blue insulated quick-disconnect/flag terminals,Electrical,Crimp terminals,~3,Center-lower compartment; blue female spade-style; sizes not confirmed
 J,7,"Screw-in threaded inserts, zinc (hex socket drive)",Hardware,Specialty nuts & inserts,~10,Wood inserts for threaded fasteners; thread size and length unconfirmed
 J,8,Tan wire connectors (twist-on wire nuts),Electrical,Wire connectors,~250,Top compartment; some dirty; size unconfirmed (tan is typically the smallest size)
 J,8,Red wire connectors (twist-on wire nuts),Electrical,Wire connectors,~300,"Bottom compartment; some winged, some faded/pinkish; one yellow connector mixed in; size unconfirmed"

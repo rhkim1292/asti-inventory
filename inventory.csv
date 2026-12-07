@@ -90,7 +90,7 @@ F,3,Nails
 F,4,EMT & conduit fittings
 F,5,Empty
 F,6,Toggle & molly anchors
-F,7,Empty
+F,7,Wire terminals
 F,8,Empty
 F,9,Hex bolts
 F,10,Heat shrink tubing
@@ -151,7 +151,7 @@ J,1,Empty
 J,2,Empty
 J,3,Empty
 J,4,Empty
-J,5,Wire terminals
+J,5,Empty
 J,6,Empty
 J,7,Threaded inserts
 J,8,Wire connectors
