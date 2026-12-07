@@ -116,9 +116,9 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 115,29,H13,E16,Hose clamps,Electrical,Wire & terminals,Done,From its temporary spot,Medium
 116,30,J11,J9,Cable ties,Electrical,Wire & terminals,Done,,Large
 117,30,H17,J11,Conduit connectors,Electrical,Conduit & fittings,Skipped,Skipped: User swapped H17 (conduit connectors) with D17 (rigging & chain) instead,Large
-118,31,L2,J11,Quick wire connectors,Electrical,Wire & terminals,,,Large
-119,31,G17,L2,Circuit breakers,Electrical,Devices,,,Large
-120,31,L1,G17,Bolts & plastic clamps,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
+118,31,L2,J11,Quick wire connectors,Electrical,Wire & terminals,Done,,Large
+119,31,G17,L2,Circuit breakers,Electrical,Devices,Done,,Large
+120,31,L1,G17,Bolts & plastic clamps,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Large
 121,31,E17,L1,Ground clamps,Electrical,Devices,,,Large
 122,31,I8,E17,Wood & drywall screws,Screws,"Wood, deck & drywall",,,Large
 123,31,K8,I8,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Large

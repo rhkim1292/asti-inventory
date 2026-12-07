@@ -753,13 +753,11 @@ G,15,Gray plastic/PVC tube pieces,Hardware,Tube & bar stock,3,"Dark gray; about 
 G,15,Cream plastic tube piece,Hardware,Tube & bar stock,1,"Top center; about 3"" long; material unconfirmed"
 G,16,Black square plastic end caps (loose),Plastic Caps,Plastic Caps,~60,"Square tube inserts; many stacked; bin is labeled ""Plastic Cap""; ~1"" (25mm) size per bag labels"
 G,16,Black square tube end caps (bagged),Plastic Caps,Plastic Caps,~30,"3 Ziploc bags; bag labels say ""1in-10 Packs"" and ""25mm""; roughly 10 per bag"
-G,17,"Circuit breakers, 1-pole, mixed brands (20A and others)",Electrical,Breakers,~12,"Top and middle rows; plug-in style; includes Challenger, GE 20A and an ERS alarm-power breaker; several marked 20; brands/ratings of the rest not readable; used and dirty"
-G,17,"Circuit breakers, 2-pole, 20A (Eaton BR220, Square D HOM DP-4075)",Electrical,Breakers,2,Top right and middle; common-trip pairs; used
-G,17,Square D HOM tandem/duplex breakers (20/15/20/20),Electrical,Breakers,1,Bottom center; marked 20/15 and 20/20; used
-G,17,Joined breaker groups (3-wide and 4-wide),Electrical,Breakers,2,Top left; groups of breakers tied or stacked together; ratings include 20 and 50; whether they are multi-pole units is unconfirmed
-G,17,"Siemens Q120 circuit breaker, 1-pole 20A",Electrical,Breakers,1,"Right side; 120/240V, 60Hz; used"
-G,17,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; rating not readable; used
-G,17,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
+G,17,Gray plastic hinged clamps/clips (bagged),Hardware,Pins & clips,~10,3 bags with barcode labels; hinged gray plastic clamps/hangers with small pegs; type and size unidentified
+G,17,"Long machine screws, zinc (loose)",Fasteners,Machine screws,~6,"Pan/round head, about 3""-4"" long; sizes unconfirmed"
+G,17,"Flat washers, small",Fasteners,Washers,~2,Bottom left; size unconfirmed
+G,17,Small hex nut,Fasteners,Hex nuts,1,Bottom left
+G,17,Black flat head screw,Fasteners,Assorted screws,1,Bottom left
 H,1,"Hollow wall anchors (Molly-style), zinc",Hardware,Toggle & hollow-wall anchors,~8,"Metal expansion anchors with screws; two sizes (about 3 small, about 5 larger); trade sizes not confirmed; Moved from F5"
 H,1,"Hollow wall anchor, black",Hardware,Toggle & hollow-wall anchors,1,Dark/black finish; left edge; likely a Molly-style anchor; Moved from F5
 H,1,Snap-toggle style anchors (nylon strap with metal toggle and bolt),Hardware,Toggle & hollow-wall anchors,2,White nylon channel with metal toggle bar and machine screw; sizes not confirmed; Moved from F5
@@ -867,6 +865,7 @@ J,10,Brown flat mending plate,Hardware,Brackets & plates,~1,4 holes; rusty/paint
 J,10,Corner braces on card with screws,Hardware,Brackets & plates,Unknown,"Everbilt ""Corner Braces"" card, taped; clear package of screws on top; brace count not visible"
 J,10,Plastic bag of flat metal pieces,Hardware,Misc hardware,Unknown,"Zip bag with Shenzhen/Made in China label; contents look like stacked flat plates or washers, unidentified"
 J,10,Bent aluminum angle piece,Hardware,Brackets & plates,1,Right side; L-shaped bracket or trim; Moved from K12
+J,11,"White push-in quick wire connectors (CH2-style), bagged",Electrical,Wire connectors,~200,"4 zip bags, roughly 50 each; white plastic 2-way push-in/lever terminal blocks; counts are estimates, rating and wire gauge unconfirmed"
 J,12,FastenPro heavy-duty tacking gun (chrome staple gun),Hand Tools,Staple guns,1,Adjustable attachment; chrome
 J,12,Dark gray staple/tacker gun (Item 62992),Hand Tools,Staple guns,1,Item number 62992 on label; brand not visible
 J,12,"Staples, loose in white tray",Fasteners,Staples,~500,"Stacked staple strips, galvanized; crown width and leg length unconfirmed"
@@ -908,14 +907,13 @@ K,11,"Large hex head bolts, dull gray/galvanized",Fasteners,Hex bolts,~2,"Thick,
 K,11,Long black rod/bolt,Fasteners,Hex bolts,~1,"Roughly 5"" long, black socket-head style; size unconfirmed"
 K,11,"Hex nuts and nylon lock nuts, mixed",Fasteners,Specialty nuts & inserts,~25,Zinc and plain steel; some black; sizes unconfirmed
 K,11,"Large flat washer, galvanized",Fasteners,Washers,1,Top left
-L,1,Gray plastic hinged clamps/clips (bagged),Hardware,Pins & clips,~10,3 bags with barcode labels; hinged gray plastic clamps/hangers with small pegs; type and size unidentified
-L,1,Zinc bolts with nuts and washers (bagged),Fasteners,Hex bolts,~8 sets,Clear bag; hex bolts with flat washers and nuts; sizes unconfirmed
-L,1,"Long machine screws, zinc (loose)",Fasteners,Machine screws,~6,"Pan/round head, about 3""-4"" long; sizes unconfirmed"
-L,1,Socket head bolt with nut and large washer,Fasteners,Socket head screws,1,Left center; galvanized/steel; size unconfirmed
-L,1,"Flat washers, small",Fasteners,Washers,~2,Bottom left; size unconfirmed
-L,1,Small hex nut,Fasteners,Hex nuts,1,Bottom left
-L,1,Black flat head screw,Fasteners,Assorted screws,1,Bottom left
-L,2,"White push-in quick wire connectors (CH2-style), bagged",Electrical,Wire connectors,~200,"4 zip bags, roughly 50 each; white plastic 2-way push-in/lever terminal blocks; counts are estimates, rating and wire gauge unconfirmed"
+L,2,"Circuit breakers, 1-pole, mixed brands (20A and others)",Electrical,Breakers,~12,"Top and middle rows; plug-in style; includes Challenger, GE 20A and an ERS alarm-power breaker; several marked 20; brands/ratings of the rest not readable; used and dirty"
+L,2,"Circuit breakers, 2-pole, 20A (Eaton BR220, Square D HOM DP-4075)",Electrical,Breakers,2,Top right and middle; common-trip pairs; used
+L,2,Square D HOM tandem/duplex breakers (20/15/20/20),Electrical,Breakers,1,Bottom center; marked 20/15 and 20/20; used
+L,2,Joined breaker groups (3-wide and 4-wide),Electrical,Breakers,2,Top left; groups of breakers tied or stacked together; ratings include 20 and 50; whether they are multi-pole units is unconfirmed
+L,2,"Siemens Q120 circuit breaker, 1-pole 20A",Electrical,Breakers,1,"Right side; 120/240V, 60Hz; used"
+L,2,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; rating not readable; used
+L,2,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
 L,3,"Toggle switches, loose (some with wire leads)",Electrical,"Switches, outlets & boxes",~6,Black toggle switches; several pre-wired with black leads; ratings unconfirmed
 L,3,AutoEC heavy-duty toggle switches (bagged),Electrical,"Switches, outlets & boxes",~10,"Zip bag labeled AutoEC Heavy Duty, 2 years warranty; includes terminal lugs; count not clear"
 L,3,Gardner Bender SPDT toggle switch (carded),Electrical,"Switches, outlets & boxes",1,"Packaged, model GSW-13"

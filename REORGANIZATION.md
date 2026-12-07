@@ -89,15 +89,12 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 112 done, 5 skipped, 38 to go (of 155)
+- **Steps:** 115 done, 5 skipped, 35 to go (of 155)
 - **Chains finished:** 25 of 39
 
 **Next up** (each move goes into the slot the previous one emptied):
 
 - Chain 31:
-  - Step 118: L2 → J11 (Quick wire connectors)
-  - Step 119: G17 → L2 (Circuit breakers)
-  - Step 120: L1 → G17 (Bolts & plastic clamps)
   - Step 121: E17 → L1 (Ground clamps)
   - Step 122: I8 → E17 (Wood & drywall screws)
   - Step 123: K8 → I8 (Large hex bolts)
@@ -107,6 +104,10 @@ _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 - Chain 33:
   - Step 126: L4 → K12 (Switches & plugs)
   - Step 127: F17 → L4 (Pipe nipples)
+  - Step 128: L5 → F17 (Long screws & lamp parts)
+  - Step 129: P8 → L5 (Air fittings)
+- Chain 34:
+  - Step 130: N2 → N4 (Plastic wall anchors)
 
 **Skipped:**
 

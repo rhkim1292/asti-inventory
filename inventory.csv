@@ -117,7 +117,7 @@ G,13,Standoff mounts & spacers
 G,14,Clear knobs
 G,15,Cut tube stock
 G,16,Plastic caps
-G,17,Circuit breakers
+G,17,Plastic clamps & screws
 H,1,Toggle & molly anchors
 H,2,Door hardware
 H,3,Drywall anchors & screws
@@ -157,7 +157,7 @@ J,7,Empty
 J,8,Wire connectors
 J,9,Cable ties
 J,10,Metal plates & brackets
-J,11,Empty
+J,11,Quick wire connectors
 J,12,Staple guns & staples
 K,1,"Bolts, screws & nuts"
 K,2,Empty
@@ -171,8 +171,8 @@ K,9,Empty
 K,10,Aluminum spacers
 K,11,Long bolts & screws
 K,12,Empty
-L,1,Bolts & plastic clamps
-L,2,Quick wire connectors
+L,1,Empty
+L,2,Circuit breakers
 L,3,Switches & wiring
 L,4,Switches & plugs
 L,5,Long screws & lamp parts
