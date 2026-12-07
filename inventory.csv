@@ -45,7 +45,7 @@ C,9,Deck screws
 C,10,Wood screws
 C,11,Pocket hole screws
 C,12,Colored screws
-C,13,Empty
+C,13,Hex bolts & cap screws
 C,14,Hex bolt sets
 C,15,Rod hangers & anchors
 C,16,Threaded inserts
@@ -62,11 +62,11 @@ D,9,Hex bolts & nuts
 D,10,Toilet & plumbing bolts
 D,11,Hex bolts
 D,12,Red screws & hardware
-D,13,Hex bolts & cap screws
+D,13,Conduit fittings
 D,14,Conduit couplings & nipples
 D,15,EMT couplings
 D,16,EMT compression fittings
-D,17,Rigging & chain
+D,17,Conduit connectors
 E,1,Hex bolts
 E,2,Stainless bolts & nuts
 E,3,Large bolts & nuts
@@ -82,7 +82,7 @@ E,12,Washers
 E,13,Conduit pipe
 E,14,Snap-in connectors
 E,15,Outlets & switches
-E,16,Conduit fittings
+E,16,Hose clamps
 E,17,Ground clamps
 F,1,Screws & nuts
 F,2,Threaded rod & nuts
@@ -130,11 +130,11 @@ H,9,Empty
 H,10,Empty
 H,11,Empty
 H,12,Empty
-H,13,Hose clamps
+H,13,Empty
 H,14,Empty
 H,15,Empty
 H,16,Empty
-H,17,Conduit connectors
+H,17,Rigging & chain
 I,1,Empty
 I,2,Empty
 I,3,Empty
@@ -155,9 +155,9 @@ J,5,Empty
 J,6,Empty
 J,7,Empty
 J,8,Wire connectors
-J,9,Empty
+J,9,Cable ties
 J,10,Metal plates & brackets
-J,11,Cable ties
+J,11,Empty
 J,12,Staple guns & staples
 K,1,"Bolts, screws & nuts"
 K,2,Empty

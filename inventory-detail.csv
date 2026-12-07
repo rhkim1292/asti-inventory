@@ -338,6 +338,13 @@ C,12,Blue-painted pan head screws,Fasteners,Painted screws,~500,Third row right;
 C,12,Black pan head self-tapping screws,Fasteners,Sheet metal screws,~500,Bottom-left compartment; small
 C,12,Blue wafer-head self-drilling screws,Fasteners,Self-drilling screws,~150,Bottom-middle compartment; plus zinc-headed screws mixed in
 C,12,White/gray-painted pan head screws,Fasteners,Painted screws,~500,Bottom-right compartment; small
+C,13,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
+C,13,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
+C,13,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
+C,13,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
+C,13,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
+C,13,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
+C,13,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed; Moved from O10"
 C,14,"Galvanized hex bolt, nut and washer sets",Fasteners,Hex bolts,~7,"Large hex bolts with nut, lock washer and wide flat washer; roughly 2-3"" long, 1/2"" size by appearance"
 C,14,Galvanized forged eye bolt with nut (M12),Hardware,Eye bolts & U-bolts,1,"Marked ""CE C15"", ""M12"" and ""WLL 0.34T""; DIN 580 style lifting eye"
 C,14,Bagged washers/hardware,Fasteners,Washers,1 bag,"Clear bag with a barcode label (""Made in China""); contents partly visible: washers and a bolt"
@@ -436,13 +443,13 @@ D,12,"Red-bagged small hardware, left compartment",Fasteners,Misc hardware,Unkno
 D,12,"Hex (Allen) keys, L-shaped, zinc",Hand Tools,Hex keys,~2,"Right compartment, bottom; 2 bent hex keys; sizes unconfirmed"
 D,12,Black socket head cap screw,Fasteners,Socket head screws,1,"Right compartment; about 1-1/2"" long; size unconfirmed"
 D,12,"Red-bagged small hardware, right compartment",Fasteners,Misc hardware,Unknown,"2-3 sealed red bags; contents hard to see, include hex key-like pieces; unidentified"
-D,13,"Hex head bolts, zinc, loose",Fasteners,Hex bolts,~20,"About 1-1/2"" to 2-1/2"" long; several have blue thread-locker patches; sizes not confirmed"
-D,13,"Hex bolt, nut and washer sets",Fasteners,Hex bolts,~6,"Bolts with flat and lock washers and nuts threaded on; left edge, center and top right"
-D,13,Red crimp butt connector,Electrical,Crimp terminals,1,Left side; stray
-D,13,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; Moved from J6
-D,13,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
-D,13,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
-D,13,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed; Moved from O10"
+D,13,"Liquid-tight straight connectors, gray nonmetallic",Electrical,Flex & cable connectors,~9,Some marked FNMC-B; two have a yellow seal ring; trade sizes not confirmed
+D,13,"Liquid-tight 90-degree connectors, gray nonmetallic",Electrical,Flex & cable connectors,~4,Trade sizes not confirmed
+D,13,"Barbed hose-style fitting, gray",Electrical,Conduit fittings,1,Small; top right; purpose unconfirmed
+D,13,"Loose connector cap nut, gray",Electrical,Conduit fittings,1,Center left; detached nut only
+D,13,Metal EMT compression connector (blue band),Electrical,Conduit fittings,1,Right side; steel with blue band; size not confirmed
+D,13,"Locknuts, steel",Electrical,Conduit fittings,~2,Top left; loose
+D,13,Southwire liquid-tight flexible conduit with metal connectors,Electrical,Flex & cable connectors,1,"Gray; about 18"" long; metal straight connectors on both ends; trade size not confirmed"
 D,14,"Threaded rigid conduit/pipe couplings, zinc/galvanized",Electrical,Conduit fittings,~58,"Top; internally threaded straight couplings, about 1-1/2"" long; mostly about 1/2""-3/4"" size; some yellow-zinc; trade size not confirmed"
 D,14,"EMT set-screw couplings, zinc",Electrical,Conduit fittings,~8,"Bottom; slip-on couplings with set screws, one-piece and two-piece styles; trade size not confirmed"
 D,14,"Long threaded nipples/all-thread conduit pieces, steel",Electrical,Conduit fittings,~5,"Center; about 8""-12"" long; coarse and fine threads; one has a white plastic collar at the end; one black nipple wrapped with PVC tape"
@@ -455,18 +462,13 @@ D,16,"EMT compression connectors, die-cast zinc",Electrical,Conduit fittings,~25
 D,16,"EMT compression connectors, black/dark",Electrical,Conduit fittings,~5,Black or dark painted finish; right side
 D,16,"Die-cast conduit connectors, hex-body",Electrical,Conduit fittings,~8,Hex body with threaded stub; zinc/gray; some partly corroded
 D,16,"Conduit fitting, white-coated",Electrical,Conduit fittings,1,Bottom center; white body with threaded end; purpose unconfirmed
-D,17,Stainless steel chain (loose coil),Hardware,Rigging,~1 coil,Bottom left; roughly several feet of small-link chain
-D,17,Bagged hardware pieces (several bags),Hardware,Misc hardware,~5 bags,"Upper left; clear bags holding S-hooks, clamps, hooks and rings; one bag has a barcode label (""Made in China"")"
-D,17,S-hooks and J-hooks (steel),Hardware,Pipe & strap hangers,~6,"Upper left; heavy steel hooks, some loose"
-D,17,Cable/pulley with brown strap bracket,Hardware,Rigging,1,Upper left; pulley wheel mounted on a brown strap with bolts
-D,17,Turnbuckle (zinc),Hardware,Rigging,1,Center-top; threaded body with hook ends
-D,17,"Everbilt screw eyes #10 (zinc plated, boxed)",Hardware,Eye bolts & U-bolts,1 box,Package marked #10 zinc plated; opened plastic box
-D,17,"Assorted cup hooks, screw eyes and brass hooks (organizer box)",Hardware,Hooks & eyes,~150,"Small clear box; mixed brass, white and zinc finishes"
-D,17,Galvanized shackles and wire clamps,Hardware,Rigging,~4,Right side; zinc-plated bow shackle and cable clamps
-D,17,Galvanized U-bolts with nuts and saddles,Hardware,Eye bolts & U-bolts,~3,"Bottom right; large U-bolts, threaded ends"
-D,17,Galvanized mounting plates/brackets,Hardware,Brackets & plates,~3,Center and bottom; flat plates with holes and a bent plate
-D,17,Large steel hook with plate,Hardware,Hooks & eyes,1,Center; galvanized hook/latch with a mounting base
-D,17,Everbilt cable clamp/ferrule card (partly visible),Hardware,Rigging,1,"Upper right; orange card, contents unclear"
+D,17,"Liquid-tight nonmetallic connectors, gray (straight and angled), 1/2""",Electrical,Flex & cable connectors,~22,"Top left compartment; gray plastic with yellow seal ring; several marked 1/2"" and LFNC-B; includes 45- and 90-degree types"
+D,17,"EMT compression connectors, zinc, large",Electrical,Conduit fittings,~12,"Top right compartment; steel/zinc; compression nuts; includes 2 set-screw couplings; trade size not confirmed (looks larger than 1/2"")"
+D,17,Gray plastic cable gland with white nut,Electrical,Cable glands,1,Top left compartment; white nut with dark body; size not confirmed
+D,17,"One-hole/two-hole EMT straps, zinc",Electrical,Conduit straps,~35,Bottom right compartment; stamped zinc; some marked Halex; sizes not confirmed
+D,17,"Liquid-tight connectors, gray plastic and steel, mixed",Electrical,Flex & cable connectors,~4,"Bottom left compartment; includes 1/2"" gray plastic and metal ones"
+D,17,"Metal EMT connectors, steel, loose",Electrical,Conduit fittings,~8,Bottom left compartment; steel and zinc; some with set screws; trade size not confirmed
+D,17,"Conduit body, die-cast, painted/dirty",Electrical,Conduit fittings,1,Bottom left; gray and tan; behind the connectors; type and size not confirmed
 E,1,"Hex head bolts, short, full thread, zinc/gray",Fasteners,Hex bolts,~110,"About 1"" to 1-1/2"" long; some dark/black; some with flange or marked heads; sizes not confirmed"
 E,1,"Hex head bolts, medium, zinc",Fasteners,Hex bolts,~3,"About 2"" to 3"" long"
 E,1,"Hex nut, zinc",Fasteners,Hex nuts,1,Bottom right
@@ -544,13 +546,13 @@ E,14,Threaded flexible conduit connector with locknut,Electrical,Flex & cable co
 E,15,"Leviton duplex outlets, ivory (15A, 125V)",Electrical,"Switches, outlets & boxes",~8,Several face up and several face down; some with 5320-ICP labels on the back
 E,15,"Leviton duplex outlets, white (15A, 125V)",Electrical,"Switches, outlets & boxes",~4,Some face up; some face down with 5320-WCP labels on the back
 E,15,"Leviton toggle switches, ivory (15A, 120V)",Electrical,"Switches, outlets & boxes",~7,Single-pole; some face down with brass terminal screws visible; sizes/pole count not confirmed
-E,16,"Liquid-tight straight connectors, gray nonmetallic",Electrical,Flex & cable connectors,~9,Some marked FNMC-B; two have a yellow seal ring; trade sizes not confirmed
-E,16,"Liquid-tight 90-degree connectors, gray nonmetallic",Electrical,Flex & cable connectors,~4,Trade sizes not confirmed
-E,16,"Barbed hose-style fitting, gray",Electrical,Conduit fittings,1,Small; top right; purpose unconfirmed
-E,16,"Loose connector cap nut, gray",Electrical,Conduit fittings,1,Center left; detached nut only
-E,16,Metal EMT compression connector (blue band),Electrical,Conduit fittings,1,Right side; steel with blue band; size not confirmed
-E,16,"Locknuts, steel",Electrical,Conduit fittings,~2,Top left; loose
-E,16,Southwire liquid-tight flexible conduit with metal connectors,Electrical,Flex & cable connectors,1,"Gray; about 18"" long; metal straight connectors on both ends; trade size not confirmed"
+E,16,Large stainless hose clamps,Hose Clamps,Hose clamps,~5,Big diameter; stainless steel
+E,16,Medium hose clamps (stainless and zinc),Hose Clamps,Hose clamps,~10,Mixed finishes
+E,16,Small hose clamps (zinc),Hose Clamps,Hose clamps,~6,Small diameter
+E,16,Everbilt stainless steel clamps (opened bag),Hose Clamps,Hose clamps,1,SAE size 4; bag appears to be empty or nearly so
+E,16,Small spring clip/clamp,Hose Clamps,Hose clamps,1,"Unusual style on a larger clamp, right side"
+E,16,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed; Moved from O5"
+E,16,"Worm-gear hose clamps, stainless",Hose Clamps,Hose clamps,~5,Right center; mixed small sizes; Moved from P8
 E,17,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground clamps,~60,Serrated-jaw pipe clamps with slotted screws; some with wire-lug holes; pipe sizes not confirmed; tangled together
 F,1,"Sheet metal / pan head screws, zinc",Fasteners,Sheet metal screws,~300,"Mixed lengths, Phillips pan and flat heads; loose in tray; some self-drilling/self-tapping types"
 F,1,"Machine screw nuts, zinc",Fasteners,Hex nuts,~1000,Large zip bag of small hex nuts; sizes not identifiable; a few black ones mixed in
@@ -798,20 +800,18 @@ H,5,"Red plastic caps/clips, bagged",Hardware,Pins & clips,2 bags,Left side; red
 H,5,Black foam block with flat plastic piece,Misc,Grommets & rubber,1,"Top left; dark foam about 3"" x 4""; likely packaging or a pad"
 H,5,Black rubber grommet,Hardware,Grommets & rubber,1,Top left; thick; loose
 H,5,Black rubber grommets,Hardware,Grommets & rubber,2,Center and upper right; short black rubber bushings; Moved from O6
-H,13,Large stainless hose clamps,Hose Clamps,Hose clamps,~5,Big diameter; stainless steel
-H,13,Medium hose clamps (stainless and zinc),Hose Clamps,Hose clamps,~10,Mixed finishes
-H,13,Small hose clamps (zinc),Hose Clamps,Hose clamps,~6,Small diameter
-H,13,Everbilt stainless steel clamps (opened bag),Hose Clamps,Hose clamps,1,SAE size 4; bag appears to be empty or nearly so
-H,13,Small spring clip/clamp,Hose Clamps,Hose clamps,1,"Unusual style on a larger clamp, right side"
-H,13,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed; Moved from O5"
-H,13,"Worm-gear hose clamps, stainless",Hose Clamps,Hose clamps,~5,Right center; mixed small sizes; Moved from P8
-H,17,"Liquid-tight nonmetallic connectors, gray (straight and angled), 1/2""",Electrical,Flex & cable connectors,~22,"Top left compartment; gray plastic with yellow seal ring; several marked 1/2"" and LFNC-B; includes 45- and 90-degree types"
-H,17,"EMT compression connectors, zinc, large",Electrical,Conduit fittings,~12,"Top right compartment; steel/zinc; compression nuts; includes 2 set-screw couplings; trade size not confirmed (looks larger than 1/2"")"
-H,17,Gray plastic cable gland with white nut,Electrical,Cable glands,1,Top left compartment; white nut with dark body; size not confirmed
-H,17,"One-hole/two-hole EMT straps, zinc",Electrical,Conduit straps,~35,Bottom right compartment; stamped zinc; some marked Halex; sizes not confirmed
-H,17,"Liquid-tight connectors, gray plastic and steel, mixed",Electrical,Flex & cable connectors,~4,"Bottom left compartment; includes 1/2"" gray plastic and metal ones"
-H,17,"Metal EMT connectors, steel, loose",Electrical,Conduit fittings,~8,Bottom left compartment; steel and zinc; some with set screws; trade size not confirmed
-H,17,"Conduit body, die-cast, painted/dirty",Electrical,Conduit fittings,1,Bottom left; gray and tan; behind the connectors; type and size not confirmed
+H,17,Stainless steel chain (loose coil),Hardware,Rigging,~1 coil,Bottom left; roughly several feet of small-link chain
+H,17,Bagged hardware pieces (several bags),Hardware,Misc hardware,~5 bags,"Upper left; clear bags holding S-hooks, clamps, hooks and rings; one bag has a barcode label (""Made in China"")"
+H,17,S-hooks and J-hooks (steel),Hardware,Pipe & strap hangers,~6,"Upper left; heavy steel hooks, some loose"
+H,17,Cable/pulley with brown strap bracket,Hardware,Rigging,1,Upper left; pulley wheel mounted on a brown strap with bolts
+H,17,Turnbuckle (zinc),Hardware,Rigging,1,Center-top; threaded body with hook ends
+H,17,"Everbilt screw eyes #10 (zinc plated, boxed)",Hardware,Eye bolts & U-bolts,1 box,Package marked #10 zinc plated; opened plastic box
+H,17,"Assorted cup hooks, screw eyes and brass hooks (organizer box)",Hardware,Hooks & eyes,~150,"Small clear box; mixed brass, white and zinc finishes"
+H,17,Galvanized shackles and wire clamps,Hardware,Rigging,~4,Right side; zinc-plated bow shackle and cable clamps
+H,17,Galvanized U-bolts with nuts and saddles,Hardware,Eye bolts & U-bolts,~3,"Bottom right; large U-bolts, threaded ends"
+H,17,Galvanized mounting plates/brackets,Hardware,Brackets & plates,~3,Center and bottom; flat plates with holes and a bent plate
+H,17,Large steel hook with plate,Hardware,Hooks & eyes,1,Center; galvanized hook/latch with a mounting base
+H,17,Everbilt cable clamp/ferrule card (partly visible),Hardware,Rigging,1,"Upper right; orange card, contents unclear"
 I,8,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)",Fasteners,Wood screws,~45,"Top left compartment; about 1-1/2"" to 3"" long; a few black; Moved from I7"
 I,8,"Wood and drywall screws, long",Fasteners,Drywall screws,~3,"Top right compartment; about 3"" to 3-1/2"" long; 1 yellow zinc and 2 black; Moved from I7"
 I,8,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middle right compartment; about 2"" to 3"" long; flat/bugle heads; some star drive; Moved from I7"
@@ -852,6 +852,10 @@ I,12,Brass-colored butt hinge,Hardware,"Hinges, latches & catches",1,"Top center
 I,12,"Small machine screws and washers, loose",Fasteners,Machine screws,~6,Top; zinc and black; sizes not confirmed
 J,8,Tan wire connectors (twist-on wire nuts),Electrical,Wire connectors,~250,Top compartment; some dirty; size unconfirmed (tan is typically the smallest size)
 J,8,Red wire connectors (twist-on wire nuts),Electrical,Wire connectors,~300,"Bottom compartment; some winged, some faded/pinkish; one yellow connector mixed in; size unconfirmed"
+J,9,Zip ties,Accessories,Cable ties,2,White; top compartment; Moved from B4
+J,9,"Natural/white nylon cable ties, 4"" (Commercial Electric)",Electrical,Cable ties,~100,"Bag with printed ""4 inch Cable Ties"" card; qty on card partly cut off (appears to be 100)"
+J,9,"Natural/white nylon cable ties, long (bag, left)",Electrical,Cable ties,~100,Large bag of long ties with Made in China label; length and count unconfirmed
+J,9,"Cable ties, assorted (other bags)",Electrical,Cable ties,Unknown,"Several more bags beneath, including black ties and what looks like a large mounting-base tie; unidentified"
 J,10,Large aluminum/galvanized angle pieces,Hardware,Brackets & plates,~4,Long L-shaped angle stock/brackets at top; sizes unconfirmed
 J,10,Small aluminum angle brackets (stacked),Hardware,Brackets & plates,~8,Bottom left; sizes unconfirmed
 J,10,Thick white/aluminum angle blocks,Hardware,Brackets & plates,~2,"Left side, drilled; sizes unconfirmed"
@@ -863,10 +867,6 @@ J,10,Brown flat mending plate,Hardware,Brackets & plates,~1,4 holes; rusty/paint
 J,10,Corner braces on card with screws,Hardware,Brackets & plates,Unknown,"Everbilt ""Corner Braces"" card, taped; clear package of screws on top; brace count not visible"
 J,10,Plastic bag of flat metal pieces,Hardware,Misc hardware,Unknown,"Zip bag with Shenzhen/Made in China label; contents look like stacked flat plates or washers, unidentified"
 J,10,Bent aluminum angle piece,Hardware,Brackets & plates,1,Right side; L-shaped bracket or trim; Moved from K12
-J,11,Zip ties,Accessories,Cable ties,2,White; top compartment; Moved from B4
-J,11,"Natural/white nylon cable ties, 4"" (Commercial Electric)",Electrical,Cable ties,~100,"Bag with printed ""4 inch Cable Ties"" card; qty on card partly cut off (appears to be 100)"
-J,11,"Natural/white nylon cable ties, long (bag, left)",Electrical,Cable ties,~100,Large bag of long ties with Made in China label; length and count unconfirmed
-J,11,"Cable ties, assorted (other bags)",Electrical,Cable ties,Unknown,"Several more bags beneath, including black ties and what looks like a large mounting-base tie; unidentified"
 J,12,FastenPro heavy-duty tacking gun (chrome staple gun),Hand Tools,Staple guns,1,Adjustable attachment; chrome
 J,12,Dark gray staple/tacker gun (Item 62992),Hand Tools,Staple guns,1,Item number 62992 on label; brand not visible
 J,12,"Staples, loose in white tray",Fasteners,Staples,~500,"Stacked staple strips, galvanized; crown width and leg length unconfirmed"

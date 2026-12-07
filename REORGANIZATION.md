@@ -20,6 +20,7 @@ Goal: after consolidation, pack every filled bin toward A1 and group similar bin
 - **Bin labels are slot positions** on the shelf. A bin that moves takes the label of its new slot.
 - **Whole bins move.** Nothing is merged, split or thrown out in this round unless the user does it (e.g. step 39: G9 merged into F10). Then update the sheets and re-plan the remaining steps.
 - **Re-planned on 2026-12-03** as the bin sizes came to light, and again after the user merged G9's heat shrink tubing into F10 (step 39). Steps 1–39 are kept as they are (17 and 39 skipped). Steps 40–155 are the current plan. Within each group, bins already in the group's slots stay put: 45 bins stay and 115 move (one of them twice, via a temporary spot; see the Note column).
+- **2026-12-07:** the user skipped step 117 and swapped H17 with D17 instead (Conduit connectors now in D17, Rigging & chain in H17). Those two stay where they are; the remaining large-bin steps were re-planned as steps 118–155 (chains 31–39). Small and medium steps were all done by then.
 - M5 (2-1/2" conduit fittings) is a large bin and moves to a large slot. Step 17 (M5 → G3) stays skipped.
 
 ## Final layout
@@ -51,23 +52,23 @@ Goal: after consolidation, pack every filled bin toward A1 and group similar bin
 | Anchors | Hollow-wall anchors (F16) |
 | General hardware | Standoffs & spacers (G13) · Brackets, knobs & stock (G14–G15) · Grommets & caps (G16) |
 
-**Large bins** (A17–H17, I8–K12, L1–N5 and O8–O12 filled; P8–Q12 empty)
+**Large bins** (A17–H17, I8–K12, L1–N5 and O8–O12 filled; P8–Q12 empty). D17 (Conduit connectors) and H17 (Rigging & chain) are where the user put them and stay put; the rest skip over those two slots.
 
 | Zone | Groups, in order |
 |---|---|
 | Tools | Router & rotary (A17) |
 | Staples & nails | Staples (B17) |
-| Screws | Self-drilling & sheet metal (C17) · Wood, deck & drywall (D17) · Assorted (E17) |
-| Bolts, nuts & washers | Hex & carriage bolts (F17–H17) · Threaded rod & studs (I8–I9) · Nuts (I10) |
-| Electrical | Wire & terminals (I11–J9) · Conduit & fittings (J10–J11) · Straps & clips (J12–K8) · Connectors & glands (K9) · Devices (K10–L1) |
-| Plumbing | L2–L4 |
-| Hanging & rigging | Suspension & ceiling hangers (L5–M3) · Rigging, hooks & pins (M4) |
+| Screws | Self-drilling & sheet metal (C17) · Wood, deck & drywall (E17) · Assorted (F17) |
+| Bolts, nuts & washers | Hex & carriage bolts (G17–I9) · Threaded rod & studs (I10–I11) · Nuts (I12) |
+| Electrical | Wire & terminals (J8–J11) · Conduit & fittings (J12) · Straps & clips (K8–K9) · Connectors & glands (K10) · Devices (K11–L2) |
+| Plumbing | L3–L5 |
+| Hanging & rigging | Suspension & ceiling hangers (M1–M4) |
 | Anchors | Concrete anchors & screws (M5–N2) · Hollow-wall anchors (N3–N4) |
 | General hardware | Standoffs & spacers (N5–O9) · Brackets, knobs & stock (O10–O11) · Grommets & caps (O12) |
 
 ## How the plan works
-- Steps 40–155 are in chains 13–38: small bins are chains 13–25, medium 26–29 and large 30–38 (see the `Size` column). A chain starts by filling a slot that is empty now; each next step fills the slot the previous step just emptied, so the slot you carry a bin to is always empty.
-- Chain 29 is a loop, so it parks one bin (Hose clamps) in an empty slot (H13) first and moves it from there to its final slot in the chain's last step.
+- Steps 40–155 are in chains 13–39: small bins are chains 13–25, medium 26–29 and large 30–39 (see the `Size` column). A chain starts by filling a slot that is empty now; each next step fills the slot the previous step just emptied, so the slot you carry a bin to is always empty.
+- Chain 29 was a loop: it parked Hose clamps in H13 and then moved them to E16 (done).
 - **Do the steps of a chain in order.** Chains can be done in any order, and the user can stop after any step.
 - Each step's `Contents` column is a snapshot from when the plan was made, to help spot the right bin.
 
@@ -88,24 +89,24 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 108 done, 4 skipped, 43 to go (of 155)
-- **Chains finished:** 24 of 38
+- **Steps:** 112 done, 5 skipped, 38 to go (of 155)
+- **Chains finished:** 25 of 39
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 29:
-  - Step 113: D13 → C13 (Hex bolts & cap screws)
-  - Step 114: E16 → D13 (Conduit fittings)
-  - Step 115: H13 → E16 (Hose clamps)
-- Chain 30:
-  - Step 116: J11 → J9 (Cable ties)
-  - Step 117: H17 → J11 (Conduit connectors)
-  - Step 118: K11 → H17 (Long bolts & screws)
-  - Step 119: L4 → K11 (Switches & plugs)
-  - Step 120: P8 → L4 (Air fittings)
 - Chain 31:
-  - Step 121: M1 → K9 (Cable glands & splice boxes)
-  - Step 122: C17 → M1 (Steel cables)
+  - Step 118: L2 → J11 (Quick wire connectors)
+  - Step 119: G17 → L2 (Circuit breakers)
+  - Step 120: L1 → G17 (Bolts & plastic clamps)
+  - Step 121: E17 → L1 (Ground clamps)
+  - Step 122: I8 → E17 (Wood & drywall screws)
+  - Step 123: K8 → I8 (Large hex bolts)
+  - Step 124: P12 → K8 (Nylon cable clips)
+- Chain 32:
+  - Step 125: Q12 → K9 (Nylon cable clips)
+- Chain 33:
+  - Step 126: L4 → K12 (Switches & plugs)
+  - Step 127: F17 → L4 (Pipe nipples)
 
 **Skipped:**
 
@@ -113,4 +114,5 @@ _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 - Step 39: G9 → F7. Skipped: User merged the heat shrink tubing into F10, which already held heat shrink; G9 and F7 left empty
 - Step 52: K4 → F5. Skipped: User is emptying K4 into existing bins instead
 - Step 78: K1 → E5. Skipped: User is emptying K1 into existing bins instead
+- Step 117: H17 → J11. Skipped: User swapped H17 (conduit connectors) with D17 (rigging & chain) instead
 <!-- progress:end -->
