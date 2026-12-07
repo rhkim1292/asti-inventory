@@ -131,16 +131,15 @@ A,13,Flex-head extension / ratchet bar,Hand Tools,Wrenches & ratchets,1,Chrome; 
 A,13,Quick-release extension bar (knurled),Hand Tools,Wrenches & ratchets,1,"Chrome; marked ""PULL"""
 A,13,Large 12-point box-end wrench,Hand Tools,Wrenches & ratchets,1,Chrome; large head
 A,13,Adjustable wrench (drop forged),Hand Tools,Wrenches & ratchets,1,"Large; stamped ""DROP"""
-A,14,Black square plastic end caps (loose),Plastic Caps,Plastic Caps,~60,"Square tube inserts; many stacked; bin is labeled ""Plastic Cap""; ~1"" (25mm) size per bag labels"
-A,14,Black square tube end caps (bagged),Plastic Caps,Plastic Caps,~30,"3 Ziploc bags; bag labels say ""1in-10 Packs"" and ""25mm""; roughly 10 per bag"
-A,15,Large stainless hose clamps,Hose Clamps,Hose clamps,~5,Big diameter; stainless steel
-A,15,Medium hose clamps (stainless and zinc),Hose Clamps,Hose clamps,~10,Mixed finishes
-A,15,Small hose clamps (zinc),Hose Clamps,Hose clamps,~6,Small diameter
-A,15,Everbilt stainless steel clamps (opened bag),Hose Clamps,Hose clamps,1,SAE size 4; bag appears to be empty or nearly so
-A,15,Small spring clip/clamp,Hose Clamps,Hose clamps,1,"Unusual style on a larger clamp, right side"
-A,15,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed; Moved from O5"
-A,15,"Worm-gear hose clamps, stainless",Hose Clamps,Hose clamps,~5,Right center; mixed small sizes; Moved from P8
-A,16,Clear plastic knobs (drawer pulls),Hardware,Knobs,~50,"Same style as the knobs on these drawer fronts; ribbed sides, recessed top"
+A,14,"Nianba ""Nails Free Glue"" tubes (20 ml)",Adhesives,Adhesives,~11,Black/yellow tubes; Chinese-language labels; 24-month shelf life
+A,14,Stainless steel mounting brackets (individually bagged),Hardware,Brackets & plates,~25 bags,Slotted bent brackets in sealed plastic bags; exact piece count unknown; possibly wall or panel clips - unidentified
+A,15,"Hand staple gun (chrome, manual)",Hand Tools,Staple guns,1,Squeeze-handle type; some rust at the base
+A,15,"Arrow T50 staples 1/2"" (12mm) #508",Fasteners,Staples,1 box,Boxed; labeled 1250 per box
+A,15,"Arrow T50 staples 3/8"" (10mm) #506",Fasteners,Staples,1 box,Labeled 1250 per box
+A,15,Arrow T50 staples box (partly hidden),Fasteners,Staples,1 box,"Appears to be #505 (1/4""); mostly covered by the other box - unconfirmed"
+A,15,Loose staple strips,Fasteners,Staples,~10 strips,Assorted lengths; in several sizes
+A,15,Staple gun spring and rod,Misc,Hand Tools,1,Spare spring/pusher assembly
+A,16,"Grip-Rite plastic cap nails (orange caps), ring shank",Fasteners,Nails,~500,"Full tray; orange plastic caps about 1"" diameter embossed GRIP-RITE; ring shank nails; nail length and gauge not visible, likely about 1"" to 1-1/4"
 A,17,"Rotary rasp bits (1/4"" shank, black)",Abrasives,Abrasives,~12,"Assorted shapes: cylinder, cone, ball; coarse tooth"
 A,17,Gold-coated rasp bits,Abrasives,Abrasives,~3,Tungsten carbide grit style; tapered/cylindrical
 A,17,"Crimped wire wheel brush (1/4"" shank)",Abrasives,Abrasives,1,Large steel wheel
@@ -223,20 +222,44 @@ B,12,Black steel finish nails,Fasteners,Nails,~150,"Bottom middle compartment; a
 B,12,"Black steel finish nails, small",Fasteners,Nails,~400,"Bottom right compartment; about 1-1/2"" to 2"" long; a few rusty"
 B,12,"Common/finish nails, steel (bright/black)",Fasteners,Nails,~60,"Middle bottom compartment; about 2""-2-1/2"" long, small round heads; some rusty; gauge unconfirmed; Moved from Q5"
 B,12,Long nail,Fasteners,Nails,~2,"Right bottom compartment; about 5""-6"" long; type and gauge unconfirmed; Moved from Q5"
-B,13,"Grip-Rite plastic cap nails (orange caps), ring shank",Fasteners,Nails,~500,"Full tray; orange plastic caps about 1"" diameter embossed GRIP-RITE; ring shank nails; nail length and gauge not visible, likely about 1"" to 1-1/4"
-B,14,"Nianba ""Nails Free Glue"" tubes (20 ml)",Adhesives,Adhesives,~11,Black/yellow tubes; Chinese-language labels; 24-month shelf life
-B,14,Stainless steel mounting brackets (individually bagged),Hardware,Brackets & plates,~25 bags,Slotted bent brackets in sealed plastic bags; exact piece count unknown; possibly wall or panel clips - unidentified
-B,15,"Hand staple gun (chrome, manual)",Hand Tools,Staple guns,1,Squeeze-handle type; some rust at the base
-B,15,"Arrow T50 staples 1/2"" (12mm) #508",Fasteners,Staples,1 box,Boxed; labeled 1250 per box
-B,15,"Arrow T50 staples 3/8"" (10mm) #506",Fasteners,Staples,1 box,Labeled 1250 per box
-B,15,Arrow T50 staples box (partly hidden),Fasteners,Staples,1 box,"Appears to be #505 (1/4""); mostly covered by the other box - unconfirmed"
-B,15,Loose staple strips,Fasteners,Staples,~10 strips,Assorted lengths; in several sizes
-B,15,Staple gun spring and rod,Misc,Hand Tools,1,Spare spring/pusher assembly
-B,16,Hex washer head sheet metal screws (zinc),Fasteners,Sheet metal screws,~60,"Left side; slotted hex heads; roughly 3/4-1.25"" long; a few rusty; Moved from C9"
-B,16,Hex head screws (scattered),Fasteners,Assorted screws,~8,Loose in the middle of the bin; Moved from C9
-B,16,"Hex head sheet metal / self-tapping screws, zinc",Fasteners,Sheet metal screws,~30,"Scattered; mixed lengths about 1-2""; slotted hex washer heads"
-B,16,Black hex screws (not self-tapping),Fasteners,Hex screws,~3,"Per user: normal hex screws, not self-tapping"
-B,16,Hex screw with red washer (not self-tapping),Fasteners,Hex screws,1,"Per user: normal hex screw, not self-tapping; red washer or sealing washer"
+B,13,Hex washer head sheet metal screws (zinc),Fasteners,Sheet metal screws,~60,"Left side; slotted hex heads; roughly 3/4-1.25"" long; a few rusty; Moved from C9"
+B,13,Hex head screws (scattered),Fasteners,Assorted screws,~8,Loose in the middle of the bin; Moved from C9
+B,13,"Hex head sheet metal / self-tapping screws, zinc",Fasteners,Sheet metal screws,~30,"Scattered; mixed lengths about 1-2""; slotted hex washer heads"
+B,13,Black hex screws (not self-tapping),Fasteners,Hex screws,~3,"Per user: normal hex screws, not self-tapping"
+B,13,Hex screw with red washer (not self-tapping),Fasteners,Hex screws,1,"Per user: normal hex screw, not self-tapping; red washer or sealing washer"
+B,14,Hex head lag screws / lag bolts (zinc),Fasteners,Lag screws,~15,"Long, roughly 3-6""; some with unthreaded shank; a few rusty"
+B,14,Hex head lag screws (rusty/galvanized),Fasteners,Lag screws,~6,"Darker, heavily weathered"
+B,14,Self-drilling hex head screws (long),Fasteners,Self-drilling screws,~3,Zinc with drill points
+B,14,Gray flat head structural screws,Fasteners,Assorted screws,~8,"Right side; gray-coated; long, stacked"
+B,14,Large flat washers,Fasteners,Washers,~5,"Zinc and dark galvanized; 1.5-2"" OD"
+B,14,Large mushroom-head fender washer,Fasteners,Washers,1,"Left, on a bolt"
+B,14,Cam-style hold-down clamp/bracket,Hardware,Brackets & plates,1,"Bottom center; zinc, with a washer and bolt"
+B,14,"Hex head lag screw, zinc",Fasteners,Lag screws,1,"Right side; long, about 4-5""; Moved from F1"
+B,14,Galvanized hex head lag/concrete screw,Fasteners,Concrete screws,~1,Left side of bottom compartment; size unconfirmed; Moved from J6
+B,15,"Red painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; Korean-language label reads #5 X 15, 1000 EA; self-tapping/self-drilling type likely; count from label"
+B,15,"Black painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; label reads #5 X 15, 1000 EA"
+B,15,"Orange painted Phillips pan head screws, bag",Fasteners,Painted screws,~1000,1 bag; label partly visible and shows 1000 EA; size partly cut off
+B,15,"White/gray painted Phillips pan head screws (#5 x 15), bags",Fasteners,Painted screws,~4000,"4 bags; 3 labels read #5 X 15 / 1000 EA, 1 label partly hidden; some bags may not be full"
+B,16,M4 hex nuts,Fasteners,Hex nuts,40,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M5 hex nuts,Fasteners,Hex nuts,40,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M6 hex nuts,Fasteners,Hex nuts,20,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M4x8 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M4x12 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M4x16 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M4x20 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M5x12 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M5x16 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M5x20 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M5x25 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M6x12 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M6x16 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M6x20 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,M6x25 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
+B,16,"Zinc flat head Phillips machine screws, long (loose)",Fasteners,Machine screws,~80,"Bottom of tray; about 1-1/2"" to 4"" long; thin gauge (about #6 or #8); sizes not confirmed"
+B,16,"Zinc flat head Phillips machine screws, assorted (small hinged organizer)",Fasteners,Machine screws,~220,"Top right; 6-compartment case; sorted by length from about 1"" to 2-1/2""; counts approximate"
+B,16,"Slotted flat head machine screws, zinc and white-coated (12-compartment organizer)",Fasteners,Machine screws,~40,"Top left; mostly empty; about 1"" to 1-1/2"" long; some white-coated; scattered across compartments"
+B,16,"Truss head machine screws, zinc",Fasteners,Machine screws,~4,"Mixed lengths, roughly 1""-2""; sizes unconfirmed; Moved from J6"
+B,16,"Long slotted round head machine screw, zinc",Fasteners,Machine screws,~1,"Roughly 4"" long; size unconfirmed; Moved from J6"
 B,17,"Stainless hex washer head self-drilling screws, bagged (short)",Fasteners,Self-drilling screws,~5 bags,"Left and center-left; about 1"" long; zip bags; counts not visible"
 B,17,"Stainless hex washer head self-drilling screws, bagged (medium)",Fasteners,Self-drilling screws,~2 bags,"Center; about 1-1/2"" long"
 B,17,"Stainless self-drilling screws, long, bagged",Fasteners,Self-drilling screws,1 bag,"Top right; about 1-1/2""-2"" long; includes some wafer/truss head types"
@@ -315,28 +338,14 @@ C,12,Blue-painted pan head screws,Fasteners,Painted screws,~500,Third row right;
 C,12,Black pan head self-tapping screws,Fasteners,Sheet metal screws,~500,Bottom-left compartment; small
 C,12,Blue wafer-head self-drilling screws,Fasteners,Self-drilling screws,~150,Bottom-middle compartment; plus zinc-headed screws mixed in
 C,12,White/gray-painted pan head screws,Fasteners,Painted screws,~500,Bottom-right compartment; small
-C,13,"Red painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; Korean-language label reads #5 X 15, 1000 EA; self-tapping/self-drilling type likely; count from label"
-C,13,"Black painted Phillips pan head screws (#5 x 15), bag",Fasteners,Painted screws,~1000,"1 bag; label reads #5 X 15, 1000 EA"
-C,13,"Orange painted Phillips pan head screws, bag",Fasteners,Painted screws,~1000,1 bag; label partly visible and shows 1000 EA; size partly cut off
-C,13,"White/gray painted Phillips pan head screws (#5 x 15), bags",Fasteners,Painted screws,~4000,"4 bags; 3 labels read #5 X 15 / 1000 EA, 1 label partly hidden; some bags may not be full"
-C,14,Hex head lag screws / lag bolts (zinc),Fasteners,Lag screws,~15,"Long, roughly 3-6""; some with unthreaded shank; a few rusty"
-C,14,Hex head lag screws (rusty/galvanized),Fasteners,Lag screws,~6,"Darker, heavily weathered"
-C,14,Self-drilling hex head screws (long),Fasteners,Self-drilling screws,~3,Zinc with drill points
-C,14,Gray flat head structural screws,Fasteners,Assorted screws,~8,"Right side; gray-coated; long, stacked"
-C,14,Large flat washers,Fasteners,Washers,~5,"Zinc and dark galvanized; 1.5-2"" OD"
-C,14,Large mushroom-head fender washer,Fasteners,Washers,1,"Left, on a bolt"
-C,14,Cam-style hold-down clamp/bracket,Hardware,Brackets & plates,1,"Bottom center; zinc, with a washer and bolt"
-C,14,"Hex head lag screw, zinc",Fasteners,Lag screws,1,"Right side; long, about 4-5""; Moved from F1"
-C,14,Galvanized hex head lag/concrete screw,Fasteners,Concrete screws,~1,Left side of bottom compartment; size unconfirmed; Moved from J6
+C,14,"Galvanized hex bolt, nut and washer sets",Fasteners,Hex bolts,~7,"Large hex bolts with nut, lock washer and wide flat washer; roughly 2-3"" long, 1/2"" size by appearance"
+C,14,Galvanized forged eye bolt with nut (M12),Hardware,Eye bolts & U-bolts,1,"Marked ""CE C15"", ""M12"" and ""WLL 0.34T""; DIN 580 style lifting eye"
+C,14,Bagged washers/hardware,Fasteners,Washers,1 bag,"Clear bag with a barcode label (""Made in China""); contents partly visible: washers and a bolt"
 C,15,Threaded rod hanger screws (wood screw with coupling nut),Fasteners,Threaded rod & studs,~120,"Zinc; wood-screw thread one end, hex coupling nut on the other; drawer label reads ""Hanger"""
 C,15,"Drop-in expansion anchors (slotted, zinc)",Fasteners,Concrete anchors,~100,Slotted cylindrical anchors for concrete; sizes not visible
 C,15,Long hex coupling nuts / rod couplers,Fasteners,Threaded rod & studs,~8,Long square-body zinc couplers; right side
 C,15,Short threaded couplers,Fasteners,Threaded rod & studs,~3,"Small, internally threaded"
-C,16,Aluminum wire rope ferrules/sleeves (organizer case),Hardware,Suspension cable kits,~150,Clear 8-compartment case; oval/figure-8 and cylindrical sleeves in several sizes
-C,16,Aluminum wire rope ferrules/sleeves (bagged),Hardware,Suspension cable kits,~60,Zip bag; small oval sleeves
-C,16,Steel wire rope cable sets (bagged),Hardware,Suspension cable kits,~4 bags,Black zip bags; each holds looped steel cable with a hook or adjustable gripper (cable suspension kits); lengths and diameters not visible
-C,16,Adjustable cable gripper/lock end fittings,Hardware,Suspension cable kits,~4,Cable gripper with tapered housing; one visible on the loose cable on the right
-C,16,S-hooks / cable hooks,Hardware,Rigging,~5,On cable ends in the bags
+C,16,"Screw-in threaded inserts, zinc (hex socket drive)",Hardware,Specialty nuts & inserts,~10,Wood inserts for threaded fasteners; thread size and length unconfirmed
 C,17,Steel wire rope suspension cables with adjustable grippers,Hardware,Suspension cable kits,~12,Looped stainless/galvanized cable with adjustable lock-and-release gripper ends; coiled; lengths vary
 C,17,Larger steel wire rope coils (galvanized),Hardware,Suspension cable kits,~3,Thicker cable in large loose coils on left
 C,17,Thin loop cables with ferrule ends,Hardware,Suspension cable kits,~8,Thin stainless cable with swaged loop ends; coiled
@@ -434,31 +443,18 @@ D,13,"Short hex head bolt, galvanized",Fasteners,Hex bolts,~1,Size unconfirmed; 
 D,13,"Hex head cap screws, zinc, short",Fasteners,Hex bolts,~45,"Top right compartment; about 1"" long, looks about 3/8""; sizes unconfirmed; Moved from O8"
 D,13,"Hex head cap screws and hex nut, zinc",Fasteners,Hex bolts,~5,"Top left compartment; about 1"" long; one hex nut; sizes unconfirmed; Moved from O8"
 D,13,"Zinc hex bolts and threaded screws, loose",Fasteners,Hex bolts,~4,"Left center; about 2""-5"" long; sizes unconfirmed; Moved from O10"
-D,14,"Melnor Quick Connect 4-piece starter set (carded, water stop)",Plumbing,Plumbing & air fittings,1 set,SKU 1006710234; carded; yellow and gray connectors
-D,14,"ProLine brass sillcock (125 PSI, female threaded)",Plumbing,Plumbing & air fittings,1,Tagged; red handle; part 102-203HC
-D,14,Brass hose bibb / sillcock,Plumbing,Plumbing & air fittings,~2,"Brass bodies; one with red wing handle, one older with metal handle"
-D,14,Chrome/nickel angle hose valves,Plumbing,Plumbing & air fittings,~2,Chrome-plated metal handles; hose threaded outlet
-D,14,Brass hose coupler / fitting,Plumbing,Plumbing & air fittings,1,Bottom right; short threaded piece
-D,14,Brass hose end connector (gray),Plumbing,Plumbing & air fittings,1,Bottom left; ribbed gray-gold body
-D,14,Garden hose washers (red/orange fiber),Plumbing,Plumbing & air fittings,~8,Flat rubber/fiber washers; mixed sizes
-D,14,Black rubber hose washers and O-rings,Plumbing,Plumbing & air fittings,~8,Includes a Phillips-head rubber plug washer
-D,14,Black plastic hose cap/connector,Plumbing,Plumbing & air fittings,1,Threaded female
-D,15,"Galvanized hex bolt, nut and washer sets",Fasteners,Hex bolts,~7,"Large hex bolts with nut, lock washer and wide flat washer; roughly 2-3"" long, 1/2"" size by appearance"
-D,15,Galvanized forged eye bolt with nut (M12),Hardware,Eye bolts & U-bolts,1,"Marked ""CE C15"", ""M12"" and ""WLL 0.34T""; DIN 580 style lifting eye"
-D,15,Bagged washers/hardware,Fasteners,Washers,1 bag,"Clear bag with a barcode label (""Made in China""); contents partly visible: washers and a bolt"
-D,16,"Everbilt 3/16 in ferrule & stop set (aluminum, 2-pack)",Hardware,Rigging,1 pack,Carded; item 586 487
-D,16,"Everbilt 1/8 in ferrule & stop set (aluminum, 2-pack)",Hardware,Rigging,1 pack,Carded; item 586 4051 (partly legible)
-D,16,"Everbilt 3/32 in ferrule & stop set (aluminum, 2-pack)",Hardware,Rigging,1 pack,Carded
-D,16,"Everbilt 1/16 in cable clamp set (zinc plated, 4-pack)",Hardware,Rigging,1 pack,Carded; item 1001 826 058; wire rope clips and a thimble
-D,16,Stainless bow shackles,Hardware,Rigging,~2,Top; one with a bracket/plate and bolt
-D,16,Galvanized beam clamp with bolts,Hardware,Pipe & strap hangers,1,Top right; with hex nuts
-D,16,Bagged black hardware,Hardware,Misc hardware,1 bag,"Top right; black pieces, contents unclear"
-D,16,Galvanized quick link / chain link (large),Hardware,Rigging,1,Right; threaded barrel closure
-D,16,U-bolts and wire clamps (bagged),Hardware,Rigging,1 bag,"Bottom right; clear bag with barcode label (""Made in China"")"
-D,16,Galvanized U-bolt with saddle clamp,Hardware,Eye bolts & U-bolts,~2,"Bottom right, loose; includes a larger one"
-D,16,Rusty chain pieces,Hardware,Rigging,~1,"Short length of small chain, bottom left"
-D,16,Screw eyes / eye screws,Hardware,Eye bolts & U-bolts,~3,Bottom left; galvanized
-D,16,Blue drywall anchor,Hardware,Wall anchors,1,"Bottom, small"
+D,14,"Threaded rigid conduit/pipe couplings, zinc/galvanized",Electrical,Conduit fittings,~58,"Top; internally threaded straight couplings, about 1-1/2"" long; mostly about 1/2""-3/4"" size; some yellow-zinc; trade size not confirmed"
+D,14,"EMT set-screw couplings, zinc",Electrical,Conduit fittings,~8,"Bottom; slip-on couplings with set screws, one-piece and two-piece styles; trade size not confirmed"
+D,14,"Long threaded nipples/all-thread conduit pieces, steel",Electrical,Conduit fittings,~5,"Center; about 8""-12"" long; coarse and fine threads; one has a white plastic collar at the end; one black nipple wrapped with PVC tape"
+D,14,"Short threaded pipe nipples with locknuts, galvanized",Electrical,Conduit fittings,~4,"Right and center; about 4""-6"" long; some with locknuts; one rusty"
+D,14,"Plain steel couplings (internal thread), zinc",Electrical,Conduit fittings,~4,Bottom left; short; trade size not confirmed
+D,15,"EMT set-screw couplings, steel/zinc",Electrical,Conduit fittings,~24,Straight couplings with 1-2 set screws; some marked Halex; trade sizes not confirmed
+D,15,"EMT compression couplings, die-cast zinc",Electrical,Conduit fittings,~8,Larger compression-style couplings with nuts; some with a dark or yellow finish; trade sizes not confirmed
+D,15,Threaded EMT connector with locknut,Electrical,Conduit fittings,1,Right side; zinc; threaded end with locknut
+D,16,"EMT compression connectors, die-cast zinc",Electrical,Conduit fittings,~25,Threaded-end connectors with compression nut; mostly zinc/gray; trade sizes not confirmed
+D,16,"EMT compression connectors, black/dark",Electrical,Conduit fittings,~5,Black or dark painted finish; right side
+D,16,"Die-cast conduit connectors, hex-body",Electrical,Conduit fittings,~8,Hex body with threaded stub; zinc/gray; some partly corroded
+D,16,"Conduit fitting, white-coated",Electrical,Conduit fittings,1,Bottom center; white body with threaded end; purpose unconfirmed
 D,17,Stainless steel chain (loose coil),Hardware,Rigging,~1 coil,Bottom left; roughly several feet of small-link chain
 D,17,Bagged hardware pieces (several bags),Hardware,Misc hardware,~5 bags,"Upper left; clear bags holding S-hooks, clamps, hooks and rings; one bag has a barcode label (""Made in China"")"
 D,17,S-hooks and J-hooks (steel),Hardware,Pipe & strap hangers,~6,"Upper left; heavy steel hooks, some loose"
@@ -539,6 +535,12 @@ E,12,"Flat washers (zinc, mixed), middle-right",Fasteners,Washers,~30,Mixed medi
 E,12,Split lock washers (zinc),Fasteners,Washers,~250,Bottom-left compartment; assorted sizes; a few brass-colored
 E,12,Small flat washers (zinc),Fasteners,Washers,~600,"Bottom-middle compartment; small sizes, many stacked"
 E,12,"Large flat washers (galvanized, mixed rusty)",Fasteners,Washers,~120,"Bottom-right compartment; some stamped ""RBB""; some rusty"
+E,13,"Galvanized steel conduit, cut lengths",Electrical,Conduit pipe,~28,"About 12-14"" long; some printed with blue lettering (partly readable, looks like Silverslick); some threaded on one end; most about 3/4""-1"" diameter; type (EMT vs rigid) not confirmed"
+E,13,"Galvanized steel conduit, long pieces (horizontal)",Electrical,Conduit pipe,3,"Top; longer than the standing pieces; about 1"" diameter"
+E,13,Rusty steel pipe piece,Electrical,Conduit pipe,1,"Center; orange rust; about 12"" long"
+E,14,"Snap-in flexible conduit connectors (red insulated bushing), zinc",Electrical,Flex & cable connectors,~40,"Push-in/snap-in style with red anti-short bushing; some stamped DRY ONLY; trade size about 1/2"" but not confirmed"
+E,14,"Snap-in connectors, T-body / angled with set screw",Electrical,Flex & cable connectors,2,Right side; one with side set screw and green ground screw; marked DRY ONLY; sizes not confirmed
+E,14,Threaded flexible conduit connector with locknut,Electrical,Flex & cable connectors,~3,Right and center; steel/zinc; one chrome-finish; sizes not confirmed
 E,15,"Leviton duplex outlets, ivory (15A, 125V)",Electrical,"Switches, outlets & boxes",~8,Several face up and several face down; some with 5320-ICP labels on the back
 E,15,"Leviton duplex outlets, white (15A, 125V)",Electrical,"Switches, outlets & boxes",~4,Some face up; some face down with 5320-WCP labels on the back
 E,15,"Leviton toggle switches, ivory (15A, 120V)",Electrical,"Switches, outlets & boxes",~7,Single-pole; some face down with brass terminal screws visible; sizes/pole count not confirmed
@@ -634,21 +636,38 @@ F,12,Conduit strap / pipe clamp,Hardware,Pipe & strap hangers,1,White painted; M
 F,12,"Two-hole pipe straps / conduit straps, stainless",Hardware,Pipe & strap hangers,~28,"Stamped stainless; about 1"" wide strap, 2 mounting holes; some with a black rubber/foam liner; pipe sizes not confirmed"
 F,12,"Conduit/pipe straps and clamps, galvanized",Electrical,Conduit straps,~8,Left compartment; two-piece and one-hole straps plus Caddy-style clamps; sizes unconfirmed; Moved from O9
 F,12,Metal protector plates (Halex),Electrical,Conduit straps,~2,Left compartment; nail-guard plates marked Halex Protector Plate; Moved from O9
-F,13,"EMT set-screw couplings, steel/zinc",Electrical,Conduit fittings,~24,Straight couplings with 1-2 set screws; some marked Halex; trade sizes not confirmed
-F,13,"EMT compression couplings, die-cast zinc",Electrical,Conduit fittings,~8,Larger compression-style couplings with nuts; some with a dark or yellow finish; trade sizes not confirmed
-F,13,Threaded EMT connector with locknut,Electrical,Conduit fittings,1,Right side; zinc; threaded end with locknut
-F,14,"EMT compression connectors, die-cast zinc",Electrical,Conduit fittings,~25,Threaded-end connectors with compression nut; mostly zinc/gray; trade sizes not confirmed
-F,14,"EMT compression connectors, black/dark",Electrical,Conduit fittings,~5,Black or dark painted finish; right side
-F,14,"Die-cast conduit connectors, hex-body",Electrical,Conduit fittings,~8,Hex body with threaded stub; zinc/gray; some partly corroded
-F,14,"Conduit fitting, white-coated",Electrical,Conduit fittings,1,Bottom center; white body with threaded end; purpose unconfirmed
-F,15,"Galvanized steel conduit, cut lengths",Electrical,Conduit pipe,~28,"About 12-14"" long; some printed with blue lettering (partly readable, looks like Silverslick); some threaded on one end; most about 3/4""-1"" diameter; type (EMT vs rigid) not confirmed"
-F,15,"Galvanized steel conduit, long pieces (horizontal)",Electrical,Conduit pipe,3,"Top; longer than the standing pieces; about 1"" diameter"
-F,15,Rusty steel pipe piece,Electrical,Conduit pipe,1,"Center; orange rust; about 12"" long"
-F,16,"Steel tube sections, cut",Hardware,Tube & bar stock,~40,"Stacked on left; about 3-4"" long, about 5/8""-3/4"" OD; gray/dull steel; wall thickness not confirmed"
-F,16,"Aluminum tube sections, cut",Hardware,Tube & bar stock,~25,"Center and right; about 3-7"" long; about 1/2""-5/8"" OD; includes some short pieces; one wrapped in blue tape"
-F,16,Short tube pieces with black marks,Hardware,Tube & bar stock,~12,"Bottom right; about 1"" long; steel/aluminum with black residue or paint"
-F,16,Gray plastic/PVC tube pieces,Hardware,Tube & bar stock,3,"Dark gray; about 3-5"" long; material unconfirmed"
-F,16,Cream plastic tube piece,Hardware,Tube & bar stock,1,"Top center; about 3"" long; material unconfirmed"
+F,13,"Melnor Quick Connect 4-piece starter set (carded, water stop)",Plumbing,Plumbing & air fittings,1 set,SKU 1006710234; carded; yellow and gray connectors
+F,13,"ProLine brass sillcock (125 PSI, female threaded)",Plumbing,Plumbing & air fittings,1,Tagged; red handle; part 102-203HC
+F,13,Brass hose bibb / sillcock,Plumbing,Plumbing & air fittings,~2,"Brass bodies; one with red wing handle, one older with metal handle"
+F,13,Chrome/nickel angle hose valves,Plumbing,Plumbing & air fittings,~2,Chrome-plated metal handles; hose threaded outlet
+F,13,Brass hose coupler / fitting,Plumbing,Plumbing & air fittings,1,Bottom right; short threaded piece
+F,13,Brass hose end connector (gray),Plumbing,Plumbing & air fittings,1,Bottom left; ribbed gray-gold body
+F,13,Garden hose washers (red/orange fiber),Plumbing,Plumbing & air fittings,~8,Flat rubber/fiber washers; mixed sizes
+F,13,Black rubber hose washers and O-rings,Plumbing,Plumbing & air fittings,~8,Includes a Phillips-head rubber plug washer
+F,13,Black plastic hose cap/connector,Plumbing,Plumbing & air fittings,1,Threaded female
+F,14,Aluminum wire rope ferrules/sleeves (organizer case),Hardware,Suspension cable kits,~150,Clear 8-compartment case; oval/figure-8 and cylindrical sleeves in several sizes
+F,14,Aluminum wire rope ferrules/sleeves (bagged),Hardware,Suspension cable kits,~60,Zip bag; small oval sleeves
+F,14,Steel wire rope cable sets (bagged),Hardware,Suspension cable kits,~4 bags,Black zip bags; each holds looped steel cable with a hook or adjustable gripper (cable suspension kits); lengths and diameters not visible
+F,14,Adjustable cable gripper/lock end fittings,Hardware,Suspension cable kits,~4,Cable gripper with tapered housing; one visible on the loose cable on the right
+F,14,S-hooks / cable hooks,Hardware,Rigging,~5,On cable ends in the bags
+F,15,"Everbilt 3/16 in ferrule & stop set (aluminum, 2-pack)",Hardware,Rigging,1 pack,Carded; item 586 487
+F,15,"Everbilt 1/8 in ferrule & stop set (aluminum, 2-pack)",Hardware,Rigging,1 pack,Carded; item 586 4051 (partly legible)
+F,15,"Everbilt 3/32 in ferrule & stop set (aluminum, 2-pack)",Hardware,Rigging,1 pack,Carded
+F,15,"Everbilt 1/16 in cable clamp set (zinc plated, 4-pack)",Hardware,Rigging,1 pack,Carded; item 1001 826 058; wire rope clips and a thimble
+F,15,Stainless bow shackles,Hardware,Rigging,~2,Top; one with a bracket/plate and bolt
+F,15,Galvanized beam clamp with bolts,Hardware,Pipe & strap hangers,1,Top right; with hex nuts
+F,15,Bagged black hardware,Hardware,Misc hardware,1 bag,"Top right; black pieces, contents unclear"
+F,15,Galvanized quick link / chain link (large),Hardware,Rigging,1,Right; threaded barrel closure
+F,15,U-bolts and wire clamps (bagged),Hardware,Rigging,1 bag,"Bottom right; clear bag with barcode label (""Made in China"")"
+F,15,Galvanized U-bolt with saddle clamp,Hardware,Eye bolts & U-bolts,~2,"Bottom right, loose; includes a larger one"
+F,15,Rusty chain pieces,Hardware,Rigging,~1,"Short length of small chain, bottom left"
+F,15,Screw eyes / eye screws,Hardware,Eye bolts & U-bolts,~3,Bottom left; galvanized
+F,15,Blue drywall anchor,Hardware,Wall anchors,1,"Bottom, small"
+F,16,"Everbilt zinc toggle bolts, 3/16"" x 4"" (pack)",Hardware,Toggle & hollow-wall anchors,1 pack,Item 125 500; 15 pk; opened/partly full; Crown Bolt
+F,16,"Everbilt zinc toggle bolts, 1/4"" x 4"" (pack)",Hardware,Toggle & hollow-wall anchors,1 pack,Item 113 745; 10 pk; Crown Bolt; sealed or mostly full
+F,16,"Spring toggle bolt wings (channel type), zinc, loose",Hardware,Toggle & hollow-wall anchors,~25,"Folding-wing toggles, many without screws; sizes about 1/8""-1/4""; some marked 1/4"
+F,16,"Spring toggle bolts with machine screw, loose",Hardware,Toggle & hollow-wall anchors,~3,"Long bolts with washer/nut; left side; about 4-5"" long"
+F,16,"Hex bolt with washers, zinc",Fasteners,Hex bolts,1,"Top left; long hex bolt with nuts and washers; about 5"" long"
 F,17,"Galvanized steel conduit sections, smooth, cut",Electrical,Conduit pipe,~24,"Top; about 4"" long; about 1"" OD; some with rusty cut ends; type not confirmed"
 F,17,Yellow-painted pipe sections,Plumbing,Plumbing & air fittings,2,"Center; about 6"" long; yellow coating"
 F,17,Gray rubber/plastic sleeve,Misc,Grommets & rubber,1,"Center right; about 6"" long; material unconfirmed"
@@ -721,34 +740,17 @@ G,11,"Sleeve anchors (hex bolt type), zinc/steel",Hardware,Concrete anchors,~5,"
 G,12,"Wedge anchors (expansion bolts), galvanized, red-banded",Hardware,Concrete anchors,~15,"Concrete wedge-type anchors with nut, some with flat washer; red bands on the shank; stamping partly readable and may be Hilti (unconfirmed); about 4"" long and about 1/2"" diameter (estimated); one has a rusty nut"
 G,12,"Wedge anchors (expansion bolts), zinc/steel, with nuts",Hardware,Concrete anchors,~9,"Concrete wedge-type anchors; one marked HAD; about 3""-4"" long; diameter not confirmed (likely 1/4"" to 3/8""); Moved from H2"
 G,12,"Wedge anchors, zinc/steel, long",Hardware,Concrete anchors,~3,"About 5""-6"" long with nut/washer; one dark/black finish; Moved from H4"
-G,13,M4 hex nuts,Fasteners,Hex nuts,40,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M5 hex nuts,Fasteners,Hex nuts,40,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M6 hex nuts,Fasteners,Hex nuts,20,Stainless; from 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M4x8 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M4x12 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M4x16 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M4x20 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M5x12 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M5x16 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M5x20 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M5x25 hex head combination screws,Fasteners,Machine screws,10,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M6x12 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M6x16 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M6x20 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,M6x25 hex head combination screws,Fasteners,Machine screws,5,Hex head combo screw with spring and flat washers; stainless; 200 pc organizer kit; qty per kit label; Moved from B13
-G,13,"Zinc flat head Phillips machine screws, long (loose)",Fasteners,Machine screws,~80,"Bottom of tray; about 1-1/2"" to 4"" long; thin gauge (about #6 or #8); sizes not confirmed"
-G,13,"Zinc flat head Phillips machine screws, assorted (small hinged organizer)",Fasteners,Machine screws,~220,"Top right; 6-compartment case; sorted by length from about 1"" to 2-1/2""; counts approximate"
-G,13,"Slotted flat head machine screws, zinc and white-coated (12-compartment organizer)",Fasteners,Machine screws,~40,"Top left; mostly empty; about 1"" to 1-1/2"" long; some white-coated; scattered across compartments"
-G,13,"Truss head machine screws, zinc",Fasteners,Machine screws,~4,"Mixed lengths, roughly 1""-2""; sizes unconfirmed; Moved from J6"
-G,13,"Long slotted round head machine screw, zinc",Fasteners,Machine screws,~1,"Roughly 4"" long; size unconfirmed; Moved from J6"
-G,14,"Everbilt zinc toggle bolts, 3/16"" x 4"" (pack)",Hardware,Toggle & hollow-wall anchors,1 pack,Item 125 500; 15 pk; opened/partly full; Crown Bolt
-G,14,"Everbilt zinc toggle bolts, 1/4"" x 4"" (pack)",Hardware,Toggle & hollow-wall anchors,1 pack,Item 113 745; 10 pk; Crown Bolt; sealed or mostly full
-G,14,"Spring toggle bolt wings (channel type), zinc, loose",Hardware,Toggle & hollow-wall anchors,~25,"Folding-wing toggles, many without screws; sizes about 1/8""-1/4""; some marked 1/4"
-G,14,"Spring toggle bolts with machine screw, loose",Hardware,Toggle & hollow-wall anchors,~3,"Long bolts with washer/nut; left side; about 4-5"" long"
-G,14,"Hex bolt with washers, zinc",Fasteners,Hex bolts,1,"Top left; long hex bolt with nuts and washers; about 5"" long"
-G,16,"Snap-in flexible conduit connectors (red insulated bushing), zinc",Electrical,Flex & cable connectors,~40,"Push-in/snap-in style with red anti-short bushing; some stamped DRY ONLY; trade size about 1/2"" but not confirmed"
-G,16,"Snap-in connectors, T-body / angled with set screw",Electrical,Flex & cable connectors,2,Right side; one with side set screw and green ground screw; marked DRY ONLY; sizes not confirmed
-G,16,Threaded flexible conduit connector with locknut,Electrical,Flex & cable connectors,~3,Right and center; steel/zinc; one chrome-finish; sizes not confirmed
+G,13,"Aluminum cylindrical spacers/standoffs, large (taped plastic container)",Hardware,Standoffs & spacers,~8,"Machined aluminum cylinders about 1-2"" long, some with brass-colored insert; in a black foam-lined clamshell taped shut; sizes unconfirmed; Moved from P10"
+G,13,Weld studs/mounting studs with round heads,Hardware,Threaded rod & studs,~5,"Bottom left; large round-head studs, including one stamped ""Weld Mount 2022"", two white plastic-coated studs on a disc, and two dark round-head threaded studs; types unconfirmed; Moved from P10"
+G,13,"Chrome standoff sign mounts (cylindrical, with caps)",Hardware,Standoffs & spacers,~16,"Polished chrome/stainless barrel standoffs, about 1"" diameter x 2"" long, with screw-on caps; some with plastic anchors and screws; sizes unconfirmed"
+G,14,Clear plastic knobs (drawer pulls),Hardware,Knobs,~50,"Same style as the knobs on these drawer fronts; ribbed sides, recessed top"
+G,15,"Steel tube sections, cut",Hardware,Tube & bar stock,~40,"Stacked on left; about 3-4"" long, about 5/8""-3/4"" OD; gray/dull steel; wall thickness not confirmed"
+G,15,"Aluminum tube sections, cut",Hardware,Tube & bar stock,~25,"Center and right; about 3-7"" long; about 1/2""-5/8"" OD; includes some short pieces; one wrapped in blue tape"
+G,15,Short tube pieces with black marks,Hardware,Tube & bar stock,~12,"Bottom right; about 1"" long; steel/aluminum with black residue or paint"
+G,15,Gray plastic/PVC tube pieces,Hardware,Tube & bar stock,3,"Dark gray; about 3-5"" long; material unconfirmed"
+G,15,Cream plastic tube piece,Hardware,Tube & bar stock,1,"Top center; about 3"" long; material unconfirmed"
+G,16,Black square plastic end caps (loose),Plastic Caps,Plastic Caps,~60,"Square tube inserts; many stacked; bin is labeled ""Plastic Cap""; ~1"" (25mm) size per bag labels"
+G,16,Black square tube end caps (bagged),Plastic Caps,Plastic Caps,~30,"3 Ziploc bags; bag labels say ""1in-10 Packs"" and ""25mm""; roughly 10 per bag"
 G,17,"Circuit breakers, 1-pole, mixed brands (20A and others)",Electrical,Breakers,~12,"Top and middle rows; plug-in style; includes Challenger, GE 20A and an ERS alarm-power breaker; several marked 20; brands/ratings of the rest not readable; used and dirty"
 G,17,"Circuit breakers, 2-pole, 20A (Eaton BR220, Square D HOM DP-4075)",Electrical,Breakers,2,Top right and middle; common-trip pairs; used
 G,17,Square D HOM tandem/duplex breakers (20/15/20/20),Electrical,Breakers,1,Bottom center; marked 20/15 and 20/20; used
@@ -785,22 +787,24 @@ H,4,"Butt hinges, steel/zinc, medium",Hardware,"Hinges, latches & catches",~8,"A
 H,4,"Butt hinges, chrome/nickel, small",Hardware,"Hinges, latches & catches",~5,"About 2-1/2"" to 3""; bright finish"
 H,4,"Hasp or strap hinge, zinc",Hardware,"Hinges, latches & catches",~2,Long strap with loop end; one possibly a hasp; partly hidden
 H,4,Loose hinge pin,Hardware,"Hinges, latches & catches",1,Top center; long brass pin
-H,12,"White plastic snap-cap screw covers/washers, bag (60 pcs)",Hardware,Plastic Caps,1 bag (60),Top; label reads White 60pcs; Made in China
-H,12,"Gray plastic snap-cap screw covers/washers, bag",Hardware,Plastic Caps,1 bag (~100),Center; label reads Grey; count not stated; Made in China
-H,12,"Black rubber/plastic washers, bag (60 pcs)",Hardware,Grommets & rubber,1 bag (60),Top right; label reads Black 60pcs; Made in China
-H,12,"Black rubber flat washers, loose",Hardware,Grommets & rubber,~40,Right side; various sizes; some large
-H,12,Large black rubber disc,Hardware,Grommets & rubber,1,"Right side; thick; center hole; about 3"" diameter"
-H,12,"White rubber/plastic grommets, loose",Hardware,Grommets & rubber,~25,"Bottom right and left edges; various sizes from about 1/2"" to 1-1/2"""
-H,12,"Black rubber grommets and O-rings, bagged",Hardware,Grommets & rubber,~3 bags,Bottom center and left; black; counts not visible; one bag labeled with a brand logo
-H,12,"Red plastic caps/clips, bagged",Hardware,Pins & clips,2 bags,Left side; red plastic pieces; purpose unconfirmed
-H,12,Black foam block with flat plastic piece,Misc,Grommets & rubber,1,"Top left; dark foam about 3"" x 4""; likely packaging or a pad"
-H,12,Black rubber grommet,Hardware,Grommets & rubber,1,Top left; thick; loose
-H,12,Black rubber grommets,Hardware,Grommets & rubber,2,Center and upper right; short black rubber bushings; Moved from O6
-H,15,"Threaded rigid conduit/pipe couplings, zinc/galvanized",Electrical,Conduit fittings,~58,"Top; internally threaded straight couplings, about 1-1/2"" long; mostly about 1/2""-3/4"" size; some yellow-zinc; trade size not confirmed"
-H,15,"EMT set-screw couplings, zinc",Electrical,Conduit fittings,~8,"Bottom; slip-on couplings with set screws, one-piece and two-piece styles; trade size not confirmed"
-H,15,"Long threaded nipples/all-thread conduit pieces, steel",Electrical,Conduit fittings,~5,"Center; about 8""-12"" long; coarse and fine threads; one has a white plastic collar at the end; one black nipple wrapped with PVC tape"
-H,15,"Short threaded pipe nipples with locknuts, galvanized",Electrical,Conduit fittings,~4,"Right and center; about 4""-6"" long; some with locknuts; one rusty"
-H,15,"Plain steel couplings (internal thread), zinc",Electrical,Conduit fittings,~4,Bottom left; short; trade size not confirmed
+H,5,"White plastic snap-cap screw covers/washers, bag (60 pcs)",Hardware,Plastic Caps,1 bag (60),Top; label reads White 60pcs; Made in China
+H,5,"Gray plastic snap-cap screw covers/washers, bag",Hardware,Plastic Caps,1 bag (~100),Center; label reads Grey; count not stated; Made in China
+H,5,"Black rubber/plastic washers, bag (60 pcs)",Hardware,Grommets & rubber,1 bag (60),Top right; label reads Black 60pcs; Made in China
+H,5,"Black rubber flat washers, loose",Hardware,Grommets & rubber,~40,Right side; various sizes; some large
+H,5,Large black rubber disc,Hardware,Grommets & rubber,1,"Right side; thick; center hole; about 3"" diameter"
+H,5,"White rubber/plastic grommets, loose",Hardware,Grommets & rubber,~25,"Bottom right and left edges; various sizes from about 1/2"" to 1-1/2"""
+H,5,"Black rubber grommets and O-rings, bagged",Hardware,Grommets & rubber,~3 bags,Bottom center and left; black; counts not visible; one bag labeled with a brand logo
+H,5,"Red plastic caps/clips, bagged",Hardware,Pins & clips,2 bags,Left side; red plastic pieces; purpose unconfirmed
+H,5,Black foam block with flat plastic piece,Misc,Grommets & rubber,1,"Top left; dark foam about 3"" x 4""; likely packaging or a pad"
+H,5,Black rubber grommet,Hardware,Grommets & rubber,1,Top left; thick; loose
+H,5,Black rubber grommets,Hardware,Grommets & rubber,2,Center and upper right; short black rubber bushings; Moved from O6
+H,13,Large stainless hose clamps,Hose Clamps,Hose clamps,~5,Big diameter; stainless steel
+H,13,Medium hose clamps (stainless and zinc),Hose Clamps,Hose clamps,~10,Mixed finishes
+H,13,Small hose clamps (zinc),Hose Clamps,Hose clamps,~6,Small diameter
+H,13,Everbilt stainless steel clamps (opened bag),Hose Clamps,Hose clamps,1,SAE size 4; bag appears to be empty or nearly so
+H,13,Small spring clip/clamp,Hose Clamps,Hose clamps,1,"Unusual style on a larger clamp, right side"
+H,13,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed; Moved from O5"
+H,13,"Worm-gear hose clamps, stainless",Hose Clamps,Hose clamps,~5,Right center; mixed small sizes; Moved from P8
 H,17,"Liquid-tight nonmetallic connectors, gray (straight and angled), 1/2""",Electrical,Flex & cable connectors,~22,"Top left compartment; gray plastic with yellow seal ring; several marked 1/2"" and LFNC-B; includes 45- and 90-degree types"
 H,17,"EMT compression connectors, zinc, large",Electrical,Conduit fittings,~12,"Top right compartment; steel/zinc; compression nuts; includes 2 set-screw couplings; trade size not confirmed (looks larger than 1/2"")"
 H,17,Gray plastic cable gland with white nut,Electrical,Cable glands,1,Top left compartment; white nut with dark body; size not confirmed
@@ -846,7 +850,6 @@ I,12,Gray rubber-coated wing knobs/thumb screws,Hardware,Knobs,~3,Top left; gray
 I,12,Slotted black steel bracket plate,Hardware,Brackets & plates,1,"Top left; flat plate with slot and right-angle bend, likely an adjustable guide bracket; purpose not confirmed"
 I,12,Brass-colored butt hinge,Hardware,"Hinges, latches & catches",1,"Top center; flat, about 4"" long; gold finish"
 I,12,"Small machine screws and washers, loose",Fasteners,Machine screws,~6,Top; zinc and black; sizes not confirmed
-J,7,"Screw-in threaded inserts, zinc (hex socket drive)",Hardware,Specialty nuts & inserts,~10,Wood inserts for threaded fasteners; thread size and length unconfirmed
 J,8,Tan wire connectors (twist-on wire nuts),Electrical,Wire connectors,~250,Top compartment; some dirty; size unconfirmed (tan is typically the smallest size)
 J,8,Red wire connectors (twist-on wire nuts),Electrical,Wire connectors,~300,"Bottom compartment; some winged, some faded/pinkish; one yellow connector mixed in; size unconfirmed"
 J,10,Large aluminum/galvanized angle pieces,Hardware,Brackets & plates,~4,Long L-shaped angle stock/brackets at top; sizes unconfirmed
@@ -1021,9 +1024,6 @@ P,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips
 P,12,"Nylon P-clips / R-type cable clamps, white (large bag)",Electrical,Cable clips & mounts,~500,"Bag with Chinese label (partly readable ""1000"" pcs); count taken from label as an upper estimate, bag looks partly used"
 P,12,Small white nylon clips (bag),Electrical,Cable clips & mounts,~150,Bottom bag; smaller white clips; type unconfirmed
 P,12,Black screws with white clips (small zip bag),Fasteners,Assorted screws,~20,Bottom left; black self-tapping screws mixed with white clips; sizes unconfirmed
-Q,7,"Aluminum cylindrical spacers/standoffs, large (taped plastic container)",Hardware,Standoffs & spacers,~8,"Machined aluminum cylinders about 1-2"" long, some with brass-colored insert; in a black foam-lined clamshell taped shut; sizes unconfirmed; Moved from P10"
-Q,7,Weld studs/mounting studs with round heads,Hardware,Threaded rod & studs,~5,"Bottom left; large round-head studs, including one stamped ""Weld Mount 2022"", two white plastic-coated studs on a disc, and two dark round-head threaded studs; types unconfirmed; Moved from P10"
-Q,7,"Chrome standoff sign mounts (cylindrical, with caps)",Hardware,Standoffs & spacers,~16,"Polished chrome/stainless barrel standoffs, about 1"" diameter x 2"" long, with screw-on caps; some with plastic anchors and screws; sizes unconfirmed"
 Q,8,Ceiling grid wire suspension kits with white clips (large bag),Hardware,Suspension cable kits,~1 bag,"Large bag with a label reading ""Ceiling Hanging ... Classroom Grid Office""; contains white aluminum clips and looped steel cables; count not visible"
 Q,8,White aluminum ceiling grid clips,Hardware,Suspension cable kits,~30,Inside the large bag; sizes unconfirmed
 Q,8,Steel wire rope cables with gripper ends,Hardware,Suspension cable kits,~4,Inside the large bag; adjustable gripper fittings; lengths unconfirmed

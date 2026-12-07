@@ -87,30 +87,30 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 86,24,D7,H2,Door hardware,General hardware,"Brackets, knobs & stock",Done,,Small
 87,24,D1,D7,Pan head screws,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Small
 88,24,I6,D1,Socket head screws,Screws,Assorted,Done,,Small
-89,25,H12,H5,Grommets & rubber washers,General hardware,Grommets & caps,,,Small
-90,26,F15,E13,Conduit pipe,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Medium
-91,26,D16,F15,Rigging hardware,Electrical,Connectors & glands,,,Medium
-92,26,F14,D16,EMT compression fittings,"Bolts, nuts & washers",Hex & carriage bolts,,,Medium
-93,26,C16,F14,Cable & ferrules,Electrical,Connectors & glands,,,Medium
-94,26,J7,C16,Threaded inserts,Screws,Assorted,,,Medium
-95,27,G16,E14,Snap-in connectors,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",,,Medium
-96,27,A14,G16,Plastic caps,General hardware,Door hardware & hinges,,,Medium
-97,27,B14,A14,Glue & brackets,Tools,Shop supplies,,,Medium
-98,27,C14,B14,Lag screws,Screws,Self-drilling & sheet metal,,,Medium
-99,27,D15,C14,Hex bolt sets,Screws,Machine & socket head,,,Medium
-100,27,F13,D15,EMT couplings,"Bolts, nuts & washers",Hex & carriage bolts,,,Medium
-101,27,D14,F13,Hose fittings,Electrical,Connectors & glands,,,Medium
-102,27,H15,D14,Conduit couplings & nipples,"Bolts, nuts & washers",Hex & carriage bolts,,,Medium
-103,28,F16,G15,Cut tube stock,Anchors,Hollow-wall anchors,,,Medium
-104,28,G14,F16,Toggle bolts,Electrical,Connectors & glands,,,Medium
-105,28,A16,G14,Clear knobs,Anchors,Hollow-wall anchors,,,Medium
-106,28,B13,A16,Cap nails,Tools,Shop supplies,,,Medium
-107,28,B16,B13,Hex sheet metal screws,Staples & nails,Nails,,,Medium
-108,28,G13,B16,Machine screws & metric kit,Screws,Self-drilling & sheet metal,,,Medium
-109,28,Q7,G13,Standoff mounts & spacers,Anchors,Hollow-wall anchors,,,Medium
-110,29,A15,H13,Hose clamps,Electrical,Wire & terminals,,Temporary spot; moves on later in this chain,Medium
-111,29,B15,A15,Staples & stapler,Tools,Shop supplies,,,Medium
-112,29,C13,B15,Painted screws (bagged),Screws,Self-drilling & sheet metal,,,Medium
+89,25,H12,H5,Grommets & rubber washers,General hardware,Grommets & caps,Done,,Small
+90,26,F15,E13,Conduit pipe,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",Done,,Medium
+91,26,D16,F15,Rigging hardware,Electrical,Connectors & glands,Done,,Medium
+92,26,F14,D16,EMT compression fittings,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Medium
+93,26,C16,F14,Cable & ferrules,Electrical,Connectors & glands,Done,,Medium
+94,26,J7,C16,Threaded inserts,Screws,Assorted,Done,,Medium
+95,27,G16,E14,Snap-in connectors,"Bolts, nuts & washers","Inserts, rivet nuts & rivets",Done,,Medium
+96,27,A14,G16,Plastic caps,General hardware,Door hardware & hinges,Done,,Medium
+97,27,B14,A14,Glue & brackets,Tools,Shop supplies,Done,,Medium
+98,27,C14,B14,Lag screws,Screws,Self-drilling & sheet metal,Done,,Medium
+99,27,D15,C14,Hex bolt sets,Screws,Machine & socket head,Done,,Medium
+100,27,F13,D15,EMT couplings,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Medium
+101,27,D14,F13,Hose fittings,Electrical,Connectors & glands,Done,,Medium
+102,27,H15,D14,Conduit couplings & nipples,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Medium
+103,28,F16,G15,Cut tube stock,Anchors,Hollow-wall anchors,Done,,Medium
+104,28,G14,F16,Toggle bolts,Electrical,Connectors & glands,Done,,Medium
+105,28,A16,G14,Clear knobs,Anchors,Hollow-wall anchors,Done,,Medium
+106,28,B13,A16,Cap nails,Tools,Shop supplies,Done,,Medium
+107,28,B16,B13,Hex sheet metal screws,Staples & nails,Nails,Done,,Medium
+108,28,G13,B16,Machine screws & metric kit,Screws,Self-drilling & sheet metal,Done,,Medium
+109,28,Q7,G13,Standoff mounts & spacers,Anchors,Hollow-wall anchors,Done,,Medium
+110,29,A15,H13,Hose clamps,Electrical,Wire & terminals,Done,Temporary spot; moves on later in this chain,Medium
+111,29,B15,A15,Staples & stapler,Tools,Shop supplies,Done,,Medium
+112,29,C13,B15,Painted screws (bagged),Screws,Self-drilling & sheet metal,Done,,Medium
 113,29,D13,C13,Hex bolts & cap screws,Screws,Machine & socket head,,,Medium
 114,29,E16,D13,Conduit fittings,"Bolts, nuts & washers",Hex & carriage bolts,,,Medium
 115,29,H13,E16,Hose clamps,Electrical,Wire & terminals,,From its temporary spot,Medium
