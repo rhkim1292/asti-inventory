@@ -26,23 +26,23 @@ B,7,Diamond blades & tools
 B,8,Saw blades
 B,9,Knives & blades
 B,10,Staples
-B,11,Hangers
+B,11,Nails
 B,12,Nails
 B,13,Cap nails
 B,14,Glue & brackets
 B,15,Staples & stapler
 B,16,Hex sheet metal screws
 B,17,Stainless self-drilling screws
-C,1,Long screws
+C,1,Nails
 C,2,Hex head screws
-C,3,Washers
+C,3,Stainless screws
 C,4,Self-drilling screws
 C,5,Hex head screws
 C,6,Wafer head screws
-C,7,Wood screws
+C,7,Long screws
 C,8,Black & assorted screws
 C,9,Deck screws
-C,10,Flat head screws
+C,10,Wood screws
 C,11,Pocket hole screws
 C,12,Colored screws
 C,13,Painted screws (bagged)
@@ -51,7 +51,7 @@ C,15,Rod hangers & anchors
 C,16,Cable & ferrules
 C,17,Steel cables
 D,1,Pan head screws
-D,2,Stainless screws
+D,2,Flat head screws
 D,3,Screw kits & washers
 D,4,Brass screws
 D,5,Machine screws
@@ -67,51 +67,51 @@ D,14,Hose fittings
 D,15,Hex bolt sets
 D,16,Rigging hardware
 D,17,Rigging & chain
-E,1,Screws & nuts
+E,1,Hex bolts
 E,2,Stainless bolts & nuts
-E,3,Threaded rod & nuts
+E,3,Large bolts & nuts
 E,4,Long stainless bolts
-E,5,Bolts & washers
+E,5,Empty
 E,6,Hex bolts & nuts
 E,7,Carriage bolts
 E,8,Washers
 E,9,Washers
 E,10,Flat washers
-E,11,"Hooks, eyes & chain"
-E,12,Door hinges
+E,11,Bolts & washers
+E,12,Washers
 E,13,Empty
 E,14,Empty
 E,15,Outlets & switches
 E,16,Conduit fittings
 E,17,Ground clamps
-F,1,Rivet nuts & tool
-F,2,Nails
-F,3,Nails
-F,4,EMT & conduit fittings
+F,1,Screws & nuts
+F,2,Threaded rod & nuts
+F,3,"Hex, lock & acorn nuts"
+F,4,Rivet nuts & tool
 F,5,Empty
 F,6,Toggle & molly anchors
 F,7,Wire terminals
-F,8,Empty
-F,9,Hex bolts
+F,8,EMT & conduit fittings
+F,9,Conduit bushings
 F,10,Heat shrink tubing
-F,11,Large bolts & nuts
-F,12,Conduit bushings
+F,11,Adhesive cable clips
+F,12,Pipe & conduit straps
 F,13,EMT couplings
 F,14,EMT compression fittings
 F,15,Conduit pipe
 F,16,Cut tube stock
 F,17,Pipe nipples
-G,1,Empty
+G,1,EMT straps
 G,2,Conduit straps & clamps
 G,3,Empty
-G,4,Adhesive cable clips
+G,4,Cable connectors
 G,5,Empty
-G,6,Pipe & conduit straps
+G,6,Hangers
 G,7,Gas & flare fittings
-G,8,EMT straps
+G,8,"Hooks, eyes & chain"
 G,9,Empty
 G,10,Cable connectors
-G,11,Cable connectors
+G,11,Sleeve anchors
 G,12,Flex conduit connectors
 G,13,Machine screws & metric kit
 G,14,Toggle bolts
@@ -121,14 +121,14 @@ G,17,Circuit breakers
 H,1,Wedge anchors
 H,2,Empty
 H,3,Drywall anchors & screws
-H,4,Sleeve anchors
+H,4,Door hinges
 H,5,Empty
 H,6,Empty
 H,7,Empty
 H,8,Empty
 H,9,Empty
 H,10,Empty
-H,11,"Hex, lock & acorn nuts"
+H,11,Empty
 H,12,Grommets & rubber washers
 H,13,Empty
 H,14,Empty

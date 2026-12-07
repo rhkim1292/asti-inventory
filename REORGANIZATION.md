@@ -88,26 +88,30 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 50 done, 3 skipped, 102 to go (of 155)
-- **Chains finished:** 15 of 38
+- **Steps:** 74 done, 4 skipped, 77 to go (of 155)
+- **Chains finished:** 16 of 38
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 19:
-  - Step 54: F4 → F8 (EMT & conduit fittings)
-  - Step 55: F1 → F4 (Rivet nuts & tool)
-  - Step 56: E1 → F1 (Screws & nuts)
-  - Step 57: F9 → E1 (Hex bolts)
-  - Step 58: F12 → F9 (Conduit bushings)
-  - Step 59: G6 → F12 (Pipe & conduit straps)
-  - Step 60: B11 → G6 (Hangers)
-  - Step 61: F2 → B11 (Nails)
-  - Step 62: E3 → F2 (Threaded rod & nuts)
-  - Step 63: F11 → E3 (Large bolts & nuts)
+- Chain 21:
+  - Step 79: G10 → G3 (Cable connectors)
+  - Step 80: I3 → G10 (Concrete fasteners)
+- Chain 22:
+  - Step 81: G12 → G5 (Flex conduit connectors)
+  - Step 82: H1 → G12 (Wedge anchors)
+  - Step 83: F6 → H1 (Toggle & molly anchors)
+  - Step 84: Q6 → F6 (Blind rivets)
+- Chain 23:
+  - Step 85: I1 → G9 (Pins, clips & U-bolts)
+- Chain 24:
+  - Step 86: D7 → H2 (Door hardware)
+  - Step 87: D1 → D7 (Pan head screws)
+  - Step 88: I6 → D1 (Socket head screws)
 
 **Skipped:**
 
 - Step 17: M5 → G3. Skipped: 2-1/2in conduit fittings in M5 don't fit in G3; left in M5
 - Step 39: G9 → F7. Skipped: User merged the heat shrink tubing into F10, which already held heat shrink; G9 and F7 left empty
 - Step 52: K4 → F5. Skipped: User is emptying K4 into existing bins instead
+- Step 78: K1 → E5. Skipped: User is emptying K1 into existing bins instead
 <!-- progress:end -->
