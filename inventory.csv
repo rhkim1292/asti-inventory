@@ -32,7 +32,7 @@ B,13,Hex sheet metal screws
 B,14,Lag screws
 B,15,Painted screws (bagged)
 B,16,Machine screws & metric kit
-B,17,Stainless self-drilling screws
+B,17,Staple guns & staples
 C,1,Nails
 C,2,Hex head screws
 C,3,Stainless screws
@@ -49,7 +49,7 @@ C,13,Hex bolts & cap screws
 C,14,Hex bolt sets
 C,15,Rod hangers & anchors
 C,16,Threaded inserts
-C,17,Steel cables
+C,17,Stainless self-drilling screws
 D,1,Socket head screws
 D,2,Flat head screws
 D,3,Screw kits & washers
@@ -83,7 +83,7 @@ E,13,Conduit pipe
 E,14,Snap-in connectors
 E,15,Outlets & switches
 E,16,Hose clamps
-E,17,Empty
+E,17,Long screws & lamp parts
 F,1,Screws & nuts
 F,2,Threaded rod & nuts
 F,3,"Hex, lock & acorn nuts"
@@ -100,7 +100,7 @@ F,13,Hose fittings
 F,14,Cable & ferrules
 F,15,Rigging hardware
 F,16,Toggle bolts
-F,17,Pipe nipples
+F,17,Large hex bolts
 G,1,EMT straps
 G,2,Conduit straps & clamps
 G,3,Cable connectors
@@ -142,11 +142,11 @@ I,4,Empty
 I,5,Empty
 I,6,Empty
 I,7,Empty
-I,8,Empty
-I,9,Drop-in anchors
+I,8,Long bolts & screws
+I,9,Threaded rod & studs
 I,10,Plastic caps
-I,11,Wire connectors
-I,12,Brackets & knobs
+I,11,Large nuts & studs
+I,12,Wire connectors
 J,1,Empty
 J,2,Empty
 J,3,Empty
@@ -158,7 +158,7 @@ J,8,Wire connectors
 J,9,Cable ties
 J,10,Metal plates & brackets
 J,11,Quick wire connectors
-J,12,Staple guns & staples
+J,12,Nylon cable clips
 K,1,"Bolts, screws & nuts"
 K,2,Empty
 K,3,Empty
@@ -166,26 +166,26 @@ K,4,Screws & couplers
 K,5,Empty
 K,6,Empty
 K,7,Empty
-K,8,Large hex bolts
-K,9,Empty
-K,10,Aluminum spacers
-K,11,Long bolts & screws
-K,12,Empty
+K,8,Nylon cable clips
+K,9,Cable glands & splice boxes
+K,10,Switches & wiring
+K,11,Switches & plugs
+K,12,Circuit breakers
 L,1,Ground clamps
-L,2,Circuit breakers
-L,3,Switches & wiring
-L,4,Switches & plugs
-L,5,Long screws & lamp parts
-M,1,Cable glands & splice boxes
-M,2,Threaded rod & studs
+L,2,Pipe nipples
+L,3,Pipe nipples
+L,4,Air fittings
+L,5,Cable suspension kits
+M,1,Steel cables
+M,2,Cable hanging hardware
 M,3,Zinc threaded studs
-M,4,Pipe nipples
+M,4,Drop-in anchors
 M,5,Conduit fittings
-N,1,Screws & wall anchors
+N,1,Concrete screws
 N,2,Plastic wall anchors
-N,3,Cable suspension kits
-N,4,Empty
-N,5,Large nuts & studs
+N,3,Screws & wall anchors
+N,4,Aluminum spacers
+N,5,Standoff mounts
 O,1,Empty
 O,2,Empty
 O,3,Empty
@@ -193,8 +193,8 @@ O,4,Empty
 O,5,Empty
 O,6,Empty
 O,7,Empty
-O,8,Empty
-O,9,Empty
+O,8,Standoff mounts
+O,9,Brackets & knobs
 O,10,Empty
 O,11,Empty
 O,12,Empty
@@ -205,11 +205,11 @@ P,4,Empty
 P,5,Empty
 P,6,Empty
 P,7,Empty
-P,8,Air fittings
-P,9,Cable hanging hardware
+P,8,Empty
+P,9,Empty
 P,10,Empty
 P,11,Concrete screws
-P,12,Nylon cable clips
+P,12,Empty
 Q,1,Empty
 Q,2,Empty
 Q,3,Empty
@@ -218,7 +218,7 @@ Q,5,Empty
 Q,6,Empty
 Q,7,Empty
 Q,8,Ceiling hangers & screws
-Q,9,Standoff mounts
-Q,10,Standoff mounts
-Q,11,Concrete screws
-Q,12,Nylon cable clips
+Q,9,Empty
+Q,10,Empty
+Q,11,Empty
+Q,12,Empty

@@ -121,33 +121,33 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 120,31,L1,G17,Bolts & plastic clamps,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Large
 121,31,E17,L1,Ground clamps,Electrical,Devices,Done,,Large
 122,31,I8,E17,Wood & drywall screws,Screws,"Wood, deck & drywall",Skipped,Skipped: User moved I8's wood & drywall screws into C10 instead; I8 and E17 left empty,Large
-123,32,L5,E17,Long screws & lamp parts,Screws,Assorted,,,Large
-124,32,N3,L5,Cable suspension kits,Hanging & rigging,Suspension & ceiling hangers,,,Large
-125,32,N1,N3,Screws & wall anchors,Anchors,Hollow-wall anchors,,,Large
-126,32,Q11,N1,Concrete screws,Anchors,Concrete anchors & screws,,,Large
-127,33,K11,I8,Long bolts & screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-128,33,L4,K11,Switches & plugs,Electrical,Devices,,,Large
-129,33,P8,L4,Air fittings,Plumbing,Plumbing,,,Large
-130,34,M1,K9,Cable glands & splice boxes,Electrical,Connectors & glands,,,Large
-131,34,C17,M1,Steel cables,Hanging & rigging,Suspension & ceiling hangers,,,Large
-132,34,B17,C17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,,,Large
-133,34,J12,B17,Staple guns & staples,Staples & nails,Staples,,,Large
-134,34,P12,J12,Nylon cable clips,Electrical,Straps & clips,,,Large
-135,35,L2,K12,Circuit breakers,Electrical,Devices,,,Large
-136,35,M4,L2,Pipe nipples,Plumbing,Plumbing,,,Large
-137,35,I9,M4,Drop-in anchors,Anchors,Concrete anchors & screws,,,Large
-138,35,M2,I9,Threaded rod & studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
-139,35,P9,M2,Cable hanging hardware,Hanging & rigging,Suspension & ceiling hangers,,,Large
-140,36,K10,N4,Aluminum spacers,General hardware,Standoffs & spacers,,,Large
-141,36,L3,K10,Switches & wiring,Electrical,Devices,,,Large
-142,36,F17,L3,Pipe nipples,Plumbing,Plumbing,,,Large
-143,36,K8,F17,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-144,36,Q12,K8,Nylon cable clips,Electrical,Straps & clips,,,Large
-145,37,Q10,O8,Standoff mounts,General hardware,Standoffs & spacers,,,Large
-146,38,I12,O9,Brackets & knobs,General hardware,"Brackets, knobs & stock",,,Large
-147,38,I11,I12,Wire connectors,Electrical,Wire & terminals,,,Large
-148,38,N5,I11,Large nuts & studs,"Bolts, nuts & washers",Nuts,,,Large
-149,38,Q9,N5,Standoff mounts,General hardware,Standoffs & spacers,,,Large
+123,32,L5,E17,Long screws & lamp parts,Screws,Assorted,Done,,Large
+124,32,N3,L5,Cable suspension kits,Hanging & rigging,Suspension & ceiling hangers,Done,,Large
+125,32,N1,N3,Screws & wall anchors,Anchors,Hollow-wall anchors,Done,,Large
+126,32,Q11,N1,Concrete screws,Anchors,Concrete anchors & screws,Done,,Large
+127,33,K11,I8,Long bolts & screws,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Large
+128,33,L4,K11,Switches & plugs,Electrical,Devices,Done,,Large
+129,33,P8,L4,Air fittings,Plumbing,Plumbing,Done,,Large
+130,34,M1,K9,Cable glands & splice boxes,Electrical,Connectors & glands,Done,,Large
+131,34,C17,M1,Steel cables,Hanging & rigging,Suspension & ceiling hangers,Done,,Large
+132,34,B17,C17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,Done,,Large
+133,34,J12,B17,Staple guns & staples,Staples & nails,Staples,Done,,Large
+134,34,P12,J12,Nylon cable clips,Electrical,Straps & clips,Done,,Large
+135,35,L2,K12,Circuit breakers,Electrical,Devices,Done,,Large
+136,35,M4,L2,Pipe nipples,Plumbing,Plumbing,Done,,Large
+137,35,I9,M4,Drop-in anchors,Anchors,Concrete anchors & screws,Done,,Large
+138,35,M2,I9,Threaded rod & studs,"Bolts, nuts & washers",Threaded rod & studs,Done,,Large
+139,35,P9,M2,Cable hanging hardware,Hanging & rigging,Suspension & ceiling hangers,Done,,Large
+140,36,K10,N4,Aluminum spacers,General hardware,Standoffs & spacers,Done,,Large
+141,36,L3,K10,Switches & wiring,Electrical,Devices,Done,,Large
+142,36,F17,L3,Pipe nipples,Plumbing,Plumbing,Done,,Large
+143,36,K8,F17,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Large
+144,36,Q12,K8,Nylon cable clips,Electrical,Straps & clips,Done,,Large
+145,37,Q10,O8,Standoff mounts,General hardware,Standoffs & spacers,Done,,Large
+146,38,I12,O9,Brackets & knobs,General hardware,"Brackets, knobs & stock",Done,,Large
+147,38,I11,I12,Wire connectors,Electrical,Wire & terminals,Done,,Large
+148,38,N5,I11,Large nuts & studs,"Bolts, nuts & washers",Nuts,Done,,Large
+149,38,Q9,N5,Standoff mounts,General hardware,Standoffs & spacers,Done,,Large
 150,39,J10,O10,Metal plates & brackets,General hardware,"Brackets, knobs & stock",,,Large
 151,39,J11,J10,Quick wire connectors,Electrical,Wire & terminals,,,Large
 152,39,M5,J11,Conduit fittings,Electrical,Conduit & fittings,,,Large

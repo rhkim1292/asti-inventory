@@ -90,24 +90,20 @@ Always `git pull` first, then commit and push after each update.
 <!-- progress:start -->
 _Last updated 2026-12-07 by reorganize.py. Do not edit this section by hand._
 
-- **Steps:** 116 done, 6 skipped, 34 to go (of 156)
-- **Chains finished:** 25 of 40
+- **Steps:** 143 done, 6 skipped, 7 to go (of 156)
+- **Chains finished:** 32 of 40
 
 **Next up** (each move goes into the slot the previous one emptied):
 
-- Chain 32:
-  - Step 123: L5 → E17 (Long screws & lamp parts)
-  - Step 124: N3 → L5 (Cable suspension kits)
-  - Step 125: N1 → N3 (Screws & wall anchors)
-  - Step 126: Q11 → N1 (Concrete screws)
-- Chain 33:
-  - Step 127: K11 → I8 (Long bolts & screws)
-  - Step 128: L4 → K11 (Switches & plugs)
-  - Step 129: P8 → L4 (Air fittings)
-- Chain 34:
-  - Step 130: M1 → K9 (Cable glands & splice boxes)
-  - Step 131: C17 → M1 (Steel cables)
-  - Step 132: B17 → C17 (Stainless self-drilling screws)
+- Chain 39:
+  - Step 150: J10 → O10 (Metal plates & brackets)
+  - Step 151: J11 → J10 (Quick wire connectors)
+  - Step 152: M5 → J11 (Conduit fittings)
+  - Step 153: P11 → M5 (Concrete screws)
+- Chain 40:
+  - Step 154: I10 → O11 (Plastic caps)
+  - Step 155: M3 → I10 (Zinc threaded studs)
+  - Step 156: Q8 → M3 (Ceiling hangers & screws)
 
 **Skipped:**
 
