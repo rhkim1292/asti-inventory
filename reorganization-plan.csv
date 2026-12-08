@@ -119,38 +119,39 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 118,31,L2,J11,Quick wire connectors,Electrical,Wire & terminals,Done,,Large
 119,31,G17,L2,Circuit breakers,Electrical,Devices,Done,,Large
 120,31,L1,G17,Bolts & plastic clamps,"Bolts, nuts & washers",Hex & carriage bolts,Done,,Large
-121,31,E17,L1,Ground clamps,Electrical,Devices,,,Large
-122,31,I8,E17,Wood & drywall screws,Screws,"Wood, deck & drywall",,,Large
-123,31,K8,I8,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-124,31,P12,K8,Nylon cable clips,Electrical,Straps & clips,,,Large
-125,32,Q12,K9,Nylon cable clips,Electrical,Straps & clips,,,Large
-126,33,L4,K12,Switches & plugs,Electrical,Devices,,,Large
-127,33,F17,L4,Pipe nipples,Plumbing,Plumbing,,,Large
-128,33,L5,F17,Long screws & lamp parts,Screws,Assorted,,,Large
-129,33,P8,L5,Air fittings,Plumbing,Plumbing,,,Large
-130,34,N2,N4,Plastic wall anchors,Anchors,Hollow-wall anchors,,,Large
-131,34,Q11,N2,Concrete screws,Anchors,Concrete anchors & screws,,,Large
-132,35,Q9,O8,Standoff mounts,General hardware,Standoffs & spacers,,,Large
-133,36,Q10,O9,Standoff mounts,General hardware,Standoffs & spacers,,,Large
-134,37,I12,O10,Brackets & knobs,General hardware,"Brackets, knobs & stock",,,Large
-135,37,N5,I12,Large nuts & studs,"Bolts, nuts & washers",Nuts,,,Large
-136,37,K10,N5,Aluminum spacers,General hardware,Standoffs & spacers,,,Large
-137,37,M1,K10,Cable glands & splice boxes,Electrical,Connectors & glands,,,Large
-138,37,N3,M1,Cable suspension kits,Hanging & rigging,Suspension & ceiling hangers,,,Large
-139,37,N1,N3,Screws & wall anchors,Anchors,Hollow-wall anchors,,,Large
-140,37,P11,N1,Concrete screws,Anchors,Concrete anchors & screws,,,Large
-141,38,J10,O11,Metal plates & brackets,General hardware,"Brackets, knobs & stock",,,Large
-142,38,I11,J10,Wire connectors,Electrical,Wire & terminals,,,Large
-143,38,M3,I11,Zinc threaded studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
-144,38,P9,M3,Cable hanging hardware,Hanging & rigging,Suspension & ceiling hangers,,,Large
-145,39,I10,O12,Plastic caps,General hardware,Grommets & caps,,,Large
-146,39,M2,I10,Threaded rod & studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
-147,39,C17,M2,Steel cables,Hanging & rigging,Suspension & ceiling hangers,,,Large
-148,39,B17,C17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,,,Large
-149,39,J12,B17,Staple guns & staples,Staples & nails,Staples,,,Large
-150,39,M5,J12,Conduit fittings,Electrical,Conduit & fittings,,,Large
-151,39,I9,M5,Drop-in anchors,Anchors,Concrete anchors & screws,,,Large
-152,39,K11,I9,Long bolts & screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
-153,39,L3,K11,Switches & wiring,Electrical,Devices,,,Large
-154,39,M4,L3,Pipe nipples,Plumbing,Plumbing,,,Large
-155,39,Q8,M4,Ceiling hangers & screws,Hanging & rigging,Suspension & ceiling hangers,,,Large
+121,31,E17,L1,Ground clamps,Electrical,Devices,Done,,Large
+122,31,I8,E17,Wood & drywall screws,Screws,"Wood, deck & drywall",Skipped,Skipped: User moved I8's wood & drywall screws into C10 instead; I8 and E17 left empty,Large
+123,32,L5,E17,Long screws & lamp parts,Screws,Assorted,,,Large
+124,32,N3,L5,Cable suspension kits,Hanging & rigging,Suspension & ceiling hangers,,,Large
+125,32,N1,N3,Screws & wall anchors,Anchors,Hollow-wall anchors,,,Large
+126,32,Q11,N1,Concrete screws,Anchors,Concrete anchors & screws,,,Large
+127,33,K11,I8,Long bolts & screws,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
+128,33,L4,K11,Switches & plugs,Electrical,Devices,,,Large
+129,33,P8,L4,Air fittings,Plumbing,Plumbing,,,Large
+130,34,M1,K9,Cable glands & splice boxes,Electrical,Connectors & glands,,,Large
+131,34,C17,M1,Steel cables,Hanging & rigging,Suspension & ceiling hangers,,,Large
+132,34,B17,C17,Stainless self-drilling screws,Screws,Self-drilling & sheet metal,,,Large
+133,34,J12,B17,Staple guns & staples,Staples & nails,Staples,,,Large
+134,34,P12,J12,Nylon cable clips,Electrical,Straps & clips,,,Large
+135,35,L2,K12,Circuit breakers,Electrical,Devices,,,Large
+136,35,M4,L2,Pipe nipples,Plumbing,Plumbing,,,Large
+137,35,I9,M4,Drop-in anchors,Anchors,Concrete anchors & screws,,,Large
+138,35,M2,I9,Threaded rod & studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
+139,35,P9,M2,Cable hanging hardware,Hanging & rigging,Suspension & ceiling hangers,,,Large
+140,36,K10,N4,Aluminum spacers,General hardware,Standoffs & spacers,,,Large
+141,36,L3,K10,Switches & wiring,Electrical,Devices,,,Large
+142,36,F17,L3,Pipe nipples,Plumbing,Plumbing,,,Large
+143,36,K8,F17,Large hex bolts,"Bolts, nuts & washers",Hex & carriage bolts,,,Large
+144,36,Q12,K8,Nylon cable clips,Electrical,Straps & clips,,,Large
+145,37,Q10,O8,Standoff mounts,General hardware,Standoffs & spacers,,,Large
+146,38,I12,O9,Brackets & knobs,General hardware,"Brackets, knobs & stock",,,Large
+147,38,I11,I12,Wire connectors,Electrical,Wire & terminals,,,Large
+148,38,N5,I11,Large nuts & studs,"Bolts, nuts & washers",Nuts,,,Large
+149,38,Q9,N5,Standoff mounts,General hardware,Standoffs & spacers,,,Large
+150,39,J10,O10,Metal plates & brackets,General hardware,"Brackets, knobs & stock",,,Large
+151,39,J11,J10,Quick wire connectors,Electrical,Wire & terminals,,,Large
+152,39,M5,J11,Conduit fittings,Electrical,Conduit & fittings,,,Large
+153,39,P11,M5,Concrete screws,Anchors,Concrete anchors & screws,,,Large
+154,40,I10,O11,Plastic caps,General hardware,Grommets & caps,,,Large
+155,40,M3,I10,Zinc threaded studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
+156,40,Q8,M3,Ceiling hangers & screws,Hanging & rigging,Suspension & ceiling hangers,,,Large

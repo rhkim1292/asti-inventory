@@ -325,6 +325,17 @@ C,10,"Wood screws, steel/black, medium to long",Fasteners,Wood screws,~20,"Flat 
 C,10,Zinc screws,Fasteners,Assorted screws,~8,"Several lengths; flat and washer head; about 1""-2""; Moved from G5"
 C,10,Gold/yellow coated screw,Fasteners,Assorted screws,1,"Right side; about 2-1/2"" long; coarse thread; Moved from G5"
 C,10,"Long machine screw, zinc",Fasteners,Machine screws,1,"Right-center; about 2"" long; round head; Moved from G5"
+C,10,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)",Fasteners,Wood screws,~45,"Top left compartment; about 1-1/2"" to 3"" long; a few black; Moved from I7; Moved from I8"
+C,10,"Wood and drywall screws, long",Fasteners,Drywall screws,~3,"Top right compartment; about 3"" to 3-1/2"" long; 1 yellow zinc and 2 black; Moved from I7; Moved from I8"
+C,10,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middle right compartment; about 2"" to 3"" long; flat/bugle heads; some star drive; Moved from I7; Moved from I8"
+C,10,"Black phosphate drywall screws, short",Fasteners,Drywall screws,~400,"Bottom right compartment; about 1-1/4"" to 1-5/8"" long; bugle head, Phillips; Moved from I7; Moved from I8"
+C,10,Yellow zinc wood screw,Fasteners,Wood screws,1,"Bottom left compartment; about 1-1/2"" long; Moved from I7; Moved from I8"
+C,10,"Flat washer, zinc",Fasteners,Washers,1,Bottom left compartment; large; Moved from I7; Moved from I8
+C,10,Black drywall screws,Fasteners,Drywall screws,4,"Bottom left compartment; about 2-1/2"" to 3"" long; bugle head; Moved from F4; Moved from I8"
+C,10,"Long flat head and wood screws, zinc",Fasteners,Wood screws,~8,"Right side; about 3-5"" long; coarse thread; Moved from F1; Moved from I8"
+C,10,"Black phosphate drywall screws, 3"" (top left)",Fasteners,Drywall screws,~200,"Top left compartment; about 3"" long; bugle head, Phillips; label on tray reads DRYWALL SCREWS 3""; Moved from I8"
+C,10,"Black phosphate drywall screws, 3"" (top right)",Fasteners,Drywall screws,~150,"Top right compartment; about 3"" long; bugle head, Phillips; Moved from I8"
+C,10,"Stainless flat head screws, long",Fasteners,Assorted screws,2,"Right side, middle compartment; about 2""-2-1/2"" long; coarse thread; Moved from I8"
 C,11,Zinc washer-head (pocket hole style) screws,Fasteners,Pocket hole screws,~80,"Coarse thread, wide flat washer head; roughly 1-1.5"" long; likely pocket-hole screws"
 C,12,Screw,Fasteners,Assorted screws,1,Single loose screw at bottom edge; Moved from B4
 C,12,Black Phillips truss head self-drilling screws (long),Fasteners,Self-drilling screws,~150,Top-left compartment
@@ -553,7 +564,6 @@ E,16,Everbilt stainless steel clamps (opened bag),Hose Clamps,Hose clamps,1,SAE 
 E,16,Small spring clip/clamp,Hose Clamps,Hose clamps,1,"Unusual style on a larger clamp, right side"
 E,16,"Stainless worm-gear hose clamps, small to medium",Hose Clamps,Hose clamps,~11,"Mixed sizes roughly 1/2""-1-1/2"" diameter; a few larger ones at lower left; sizes unconfirmed; Moved from O5"
 E,16,"Worm-gear hose clamps, stainless",Hose Clamps,Hose clamps,~5,Right center; mixed small sizes; Moved from P8
-E,17,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground clamps,~60,Serrated-jaw pipe clamps with slotted screws; some with wire-lug holes; pipe sizes not confirmed; tangled together
 F,1,"Sheet metal / pan head screws, zinc",Fasteners,Sheet metal screws,~300,"Mixed lengths, Phillips pan and flat heads; loose in tray; some self-drilling/self-tapping types"
 F,1,"Machine screw nuts, zinc",Fasteners,Hex nuts,~1000,Large zip bag of small hex nuts; sizes not identifiable; a few black ones mixed in
 F,1,Everbilt #8-32 brass machine screw nuts,Fasteners,Hex nuts,2 packs,6 per pack; orange packs
@@ -810,17 +820,6 @@ H,17,Galvanized U-bolts with nuts and saddles,Hardware,Eye bolts & U-bolts,~3,"B
 H,17,Galvanized mounting plates/brackets,Hardware,Brackets & plates,~3,Center and bottom; flat plates with holes and a bent plate
 H,17,Large steel hook with plate,Hardware,Hooks & eyes,1,Center; galvanized hook/latch with a mounting base
 H,17,Everbilt cable clamp/ferrule card (partly visible),Hardware,Rigging,1,"Upper right; orange card, contents unclear"
-I,8,"Wood screws, yellow zinc and gray, mixed (Phillips/Torx, flat head)",Fasteners,Wood screws,~45,"Top left compartment; about 1-1/2"" to 3"" long; a few black; Moved from I7"
-I,8,"Wood and drywall screws, long",Fasteners,Drywall screws,~3,"Top right compartment; about 3"" to 3-1/2"" long; 1 yellow zinc and 2 black; Moved from I7"
-I,8,"Wood screws, yellow zinc and black, mixed",Fasteners,Wood screws,~40,"Middle right compartment; about 2"" to 3"" long; flat/bugle heads; some star drive; Moved from I7"
-I,8,"Black phosphate drywall screws, short",Fasteners,Drywall screws,~400,"Bottom right compartment; about 1-1/4"" to 1-5/8"" long; bugle head, Phillips; Moved from I7"
-I,8,Yellow zinc wood screw,Fasteners,Wood screws,1,"Bottom left compartment; about 1-1/2"" long; Moved from I7"
-I,8,"Flat washer, zinc",Fasteners,Washers,1,Bottom left compartment; large; Moved from I7
-I,8,Black drywall screws,Fasteners,Drywall screws,4,"Bottom left compartment; about 2-1/2"" to 3"" long; bugle head; Moved from F4"
-I,8,"Long flat head and wood screws, zinc",Fasteners,Wood screws,~8,"Right side; about 3-5"" long; coarse thread; Moved from F1"
-I,8,"Black phosphate drywall screws, 3"" (top left)",Fasteners,Drywall screws,~200,"Top left compartment; about 3"" long; bugle head, Phillips; label on tray reads DRYWALL SCREWS 3"""
-I,8,"Black phosphate drywall screws, 3"" (top right)",Fasteners,Drywall screws,~150,"Top right compartment; about 3"" long; bugle head, Phillips"
-I,8,"Stainless flat head screws, long",Fasteners,Assorted screws,2,"Right side, middle compartment; about 2""-2-1/2"" long; coarse thread"
 I,9,"Drop-in anchors (internally threaded expansion anchors), steel, short",Hardware,Concrete anchors,~100,"Gray/steel finish; about 1"" to 1-1/4"" long; some stamped with a size number; thread sizes not confirmed"
 I,9,"Drop-in anchors, zinc, long",Hardware,Concrete anchors,~25,"Bright zinc; about 1-1/2"" to 2"" long; slotted bodies; thread sizes not confirmed"
 I,9,"Setting-tool caps/sleeves, blue-coated",Hardware,Concrete anchors,~12,"Blue-painted cylindrical caps, likely setting tool tips or anchor covers; purpose unconfirmed"
@@ -907,6 +906,7 @@ K,11,"Large hex head bolts, dull gray/galvanized",Fasteners,Hex bolts,~2,"Thick,
 K,11,Long black rod/bolt,Fasteners,Hex bolts,~1,"Roughly 5"" long, black socket-head style; size unconfirmed"
 K,11,"Hex nuts and nylon lock nuts, mixed",Fasteners,Specialty nuts & inserts,~25,Zinc and plain steel; some black; sizes unconfirmed
 K,11,"Large flat washer, galvanized",Fasteners,Washers,1,Top left
+L,1,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground clamps,~60,Serrated-jaw pipe clamps with slotted screws; some with wire-lug holes; pipe sizes not confirmed; tangled together
 L,2,"Circuit breakers, 1-pole, mixed brands (20A and others)",Electrical,Breakers,~12,"Top and middle rows; plug-in style; includes Challenger, GE 20A and an ERS alarm-power breaker; several marked 20; brands/ratings of the rest not readable; used and dirty"
 L,2,"Circuit breakers, 2-pole, 20A (Eaton BR220, Square D HOM DP-4075)",Electrical,Breakers,2,Top right and middle; common-trip pairs; used
 L,2,Square D HOM tandem/duplex breakers (20/15/20/20),Electrical,Breakers,1,Bottom center; marked 20/15 and 20/20; used
