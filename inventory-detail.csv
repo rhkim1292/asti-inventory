@@ -838,9 +838,9 @@ I,9,"Dowel/hanger bolts, rusty",Fasteners,Threaded rod & studs,~6,"Bottom center
 I,9,Blue insulated terminals,Electrical,Crimp terminals,~3,Bottom left; stray blue butt/quick-disconnect terminals
 I,9,Clear plastic corner/foot,Misc,Misc hardware,1,Upper left; unidentified clear plastic piece
 I,9,"Threaded rod pieces, zinc",Fasteners,Threaded rod & studs,~3,Left and right compartments; diameter unconfirmed; Moved from O9
-I,10,"Black plastic square tube end caps/plugs, large (about 2"" square)",Plastic Caps,Plastic Caps,~60,"Loose; stacked; some with ribbed inserts; about 1-1/2"" to 2"" square; sizes not confirmed"
-I,10,"Black plastic square tube end caps, small",Plastic Caps,Plastic Caps,~15,"Bottom right; about 1"" square"
-I,10,"Black plastic rectangular end caps, bagged (20x40mm, 4 pcs)",Plastic Caps,Plastic Caps,~3 bags (~12),Zip bags with 4 pcs each per label 20*40mm 4pcs; Made in China; French recycling label on some
+I,10,"Threaded studs/rod pieces, zinc, loose",Fasteners,Threaded rod & studs,~120,"Short cut lengths about 3""-5""; diameter unconfirmed (looks about 1/4""); fills most of the bin"
+I,10,Long zinc threaded rod with blue tape,Fasteners,Threaded rod & studs,2,"About 12"" long, blue masking tape on one end; diameter unconfirmed (looks about 1/4"")"
+I,10,Zinc threaded studs and small bolts with nuts (bagged),Fasteners,Threaded rod & studs,~60,"3 zip bags; short studs, small hex bolts and hex nuts; sizes unconfirmed"
 I,11,Large zinc hex nuts,Fasteners,Hex nuts,~70,"Left side; heavy hex nuts, looks about 1/2""-5/8""; thread size unconfirmed"
 I,11,"Long threaded studs/bolts with nuts, zinc",Fasteners,Threaded rod & studs,~6,"Right side; about 8""-10"" long, nuts on both ends; diameter unconfirmed (looks about 1/2"")"
 I,11,Rusty long hex bolts,Fasteners,Hex bolts,~3,"Right side; heavily rusted, about 9"" long; diameter unconfirmed"
@@ -862,18 +862,16 @@ J,9,Zip ties,Accessories,Cable ties,2,White; top compartment; Moved from B4
 J,9,"Natural/white nylon cable ties, 4"" (Commercial Electric)",Electrical,Cable ties,~100,"Bag with printed ""4 inch Cable Ties"" card; qty on card partly cut off (appears to be 100)"
 J,9,"Natural/white nylon cable ties, long (bag, left)",Electrical,Cable ties,~100,Large bag of long ties with Made in China label; length and count unconfirmed
 J,9,"Cable ties, assorted (other bags)",Electrical,Cable ties,Unknown,"Several more bags beneath, including black ties and what looks like a large mounting-base tie; unidentified"
-J,10,Large aluminum/galvanized angle pieces,Hardware,Brackets & plates,~4,Long L-shaped angle stock/brackets at top; sizes unconfirmed
-J,10,Small aluminum angle brackets (stacked),Hardware,Brackets & plates,~8,Bottom left; sizes unconfirmed
-J,10,Thick white/aluminum angle blocks,Hardware,Brackets & plates,~2,"Left side, drilled; sizes unconfirmed"
-J,10,Galvanized framing/joist connector plates,Hardware,Brackets & plates,~4,Perforated; some with barcode stickers; types unconfirmed
-J,10,Green-painted angle brackets,Hardware,Brackets & plates,~4,Single hole in each; sizes unconfirmed
-J,10,Red-painted angle bracket,Hardware,Brackets & plates,~1,Single hole; size unconfirmed
-J,10,Black/dark steel angle brackets,Hardware,Brackets & plates,~4,Some rusty; sizes unconfirmed
-J,10,Brown flat mending plate,Hardware,Brackets & plates,~1,4 holes; rusty/painted
-J,10,Corner braces on card with screws,Hardware,Brackets & plates,Unknown,"Everbilt ""Corner Braces"" card, taped; clear package of screws on top; brace count not visible"
-J,10,Plastic bag of flat metal pieces,Hardware,Misc hardware,Unknown,"Zip bag with Shenzhen/Made in China label; contents look like stacked flat plates or washers, unidentified"
-J,10,Bent aluminum angle piece,Hardware,Brackets & plates,1,Right side; L-shaped bracket or trim; Moved from K12
-J,11,"White push-in quick wire connectors (CH2-style), bagged",Electrical,Wire connectors,~200,"4 zip bags, roughly 50 each; white plastic 2-way push-in/lever terminal blocks; counts are estimates, rating and wire gauge unconfirmed"
+J,10,"White push-in quick wire connectors (CH2-style), bagged",Electrical,Wire connectors,~200,"4 zip bags, roughly 50 each; white plastic 2-way push-in/lever terminal blocks; counts are estimates, rating and wire gauge unconfirmed"
+J,11,"Galvanized rigid conduit nipple, 2-1/2"" x 6"" (Orbit RN250-600)",Electrical,Conduit fittings,1,"Label reads RN250-600, UL listed; rusty threads"
+J,11,"Insulated conduit bushings, gray plastic-lined, 2-1/2""",Electrical,Conduit fittings,~3,"Marked 2 1/2"" and 105 C; threaded insulated throat bushings"
+J,11,"Steel conduit locknuts, 2-1/2""",Electrical,Conduit pipe,~5,"Stacked; marked 2 1/2"""
+J,11,"Large conduit locknut/ring, 2-1/2""",Electrical,Conduit fittings,1,"Center; heavy die-cast, marked 2 1/2"""
+J,11,Small insulated conduit bushings,Electrical,Conduit fittings,~3,"Bottom center; smaller sizes, ribbed edge; sizes not confirmed"
+J,11,"Conduit pipe strap, two-hole",Electrical,Conduit straps,1,Left; galvanized strap for conduit
+J,11,"Conduit fitting, 90-degree threaded (die-cast)",Electrical,Conduit fittings,1,Right; angled fitting with threaded end; size not confirmed
+J,11,Small conduit bushing/hex nut,Electrical,Conduit fittings,1,Center; die-cast hex nut piece; size not confirmed
+J,11,"Other conduit fittings, partly visible",Electrical,Conduit fittings,Unknown,Bottom left edge; partly out of frame
 J,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips & mounts,~600,"Loose, fills most of the bin; single-hole P-clips; cable diameter size unconfirmed"
 J,12,"Nylon P-clips / R-type cable clamps, white (large bag)",Electrical,Cable clips & mounts,~500,"Bag with Chinese label (partly readable ""1000"" pcs); count taken from label as an upper estimate, bag looks partly used"
 J,12,Small white nylon clips (bag),Electrical,Cable clips & mounts,~150,Bottom bag; smaller white clips; type unconfirmed
@@ -973,9 +971,12 @@ M,2,"Wood screws, long (in box)",Fasteners,Wood screws,~6,"Coarse-thread flat he
 M,2,"Self-tapping screws, zinc and blue (loose)",Fasteners,Sheet metal screws,~4,Along the bottom edge; sizes unconfirmed
 M,2,"Mounting bracket, zinc, with hole",Hardware,Brackets & plates,~2,Upper center; small flat zinc bracket; type unconfirmed
 M,2,Rubber bands,Misc,Grommets & rubber,~3,In the cardboard box
-M,3,"Threaded studs/rod pieces, zinc, loose",Fasteners,Threaded rod & studs,~120,"Short cut lengths about 3""-5""; diameter unconfirmed (looks about 1/4""); fills most of the bin"
-M,3,Long zinc threaded rod with blue tape,Fasteners,Threaded rod & studs,2,"About 12"" long, blue masking tape on one end; diameter unconfirmed (looks about 1/4"")"
-M,3,Zinc threaded studs and small bolts with nuts (bagged),Fasteners,Threaded rod & studs,~60,"3 zip bags; short studs, small hex bolts and hex nuts; sizes unconfirmed"
+M,3,Ceiling grid wire suspension kits with white clips (large bag),Hardware,Suspension cable kits,~1 bag,"Large bag with a label reading ""Ceiling Hanging ... Classroom Grid Office""; contains white aluminum clips and looped steel cables; count not visible"
+M,3,White aluminum ceiling grid clips,Hardware,Suspension cable kits,~30,Inside the large bag; sizes unconfirmed
+M,3,Steel wire rope cables with gripper ends,Hardware,Suspension cable kits,~4,Inside the large bag; adjustable gripper fittings; lengths unconfirmed
+M,3,"Socket cap self-tapping screws, zinc (loose in bag)",Fasteners,Socket head screws,~150,Top right bag; sizes unconfirmed
+M,3,"Socket cap self-tapping screws, zinc (cardboard box)",Fasteners,Socket head screws,~200,"Right side in an open cardboard box; about 1-1/2"" long; sizes unconfirmed"
+M,3,Picture hanging hardware with screws and wire (bag),Hardware,Suspension cable kits,~1 bag,"Bottom left bag; sawtooth/D-ring hangers, small screws and picture wire; counts not visible"
 M,4,"Drop-in anchors (internally threaded expansion anchors), steel, short",Hardware,Concrete anchors,~100,"Gray/steel finish; about 1"" to 1-1/4"" long; some stamped with a size number; thread sizes not confirmed"
 M,4,"Drop-in anchors, zinc, long",Hardware,Concrete anchors,~25,"Bright zinc; about 1-1/2"" to 2"" long; slotted bodies; thread sizes not confirmed"
 M,4,"Setting-tool caps/sleeves, blue-coated",Hardware,Concrete anchors,~12,"Blue-painted cylindrical caps, likely setting tool tips or anchor covers; purpose unconfirmed"
@@ -983,15 +984,8 @@ M,4,"Lag shield / lead-style expansion anchors, gray",Hardware,Concrete anchors,
 M,4,"Lag screws/hex screws, long",Fasteners,Lag screws,~4,"Top right and center; hex head; about 3""-4"" long; one zinc, one gray"
 M,4,Threaded coupling nuts / spacers,Hardware,Threaded rod & studs,~4,"Bottom left; zinc square and hex-body couplers; about 1-1/2"" to 2"" long; sizes not confirmed"
 M,4,Knurled brass fitting,Plumbing,Plumbing & air fittings,1,Bottom center; small; threaded; purpose unconfirmed
-M,5,"Galvanized rigid conduit nipple, 2-1/2"" x 6"" (Orbit RN250-600)",Electrical,Conduit fittings,1,"Label reads RN250-600, UL listed; rusty threads"
-M,5,"Insulated conduit bushings, gray plastic-lined, 2-1/2""",Electrical,Conduit fittings,~3,"Marked 2 1/2"" and 105 C; threaded insulated throat bushings"
-M,5,"Steel conduit locknuts, 2-1/2""",Electrical,Conduit pipe,~5,"Stacked; marked 2 1/2"""
-M,5,"Large conduit locknut/ring, 2-1/2""",Electrical,Conduit fittings,1,"Center; heavy die-cast, marked 2 1/2"""
-M,5,Small insulated conduit bushings,Electrical,Conduit fittings,~3,"Bottom center; smaller sizes, ribbed edge; sizes not confirmed"
-M,5,"Conduit pipe strap, two-hole",Electrical,Conduit straps,1,Left; galvanized strap for conduit
-M,5,"Conduit fitting, 90-degree threaded (die-cast)",Electrical,Conduit fittings,1,Right; angled fitting with threaded end; size not confirmed
-M,5,Small conduit bushing/hex nut,Electrical,Conduit fittings,1,Center; die-cast hex nut piece; size not confirmed
-M,5,"Other conduit fittings, partly visible",Electrical,Conduit fittings,Unknown,Bottom left edge; partly out of frame
+M,5,Concrete/masonry screws with blue coating,Fasteners,Concrete screws,1,Bottom; blue-tinted thread; Moved from C14
+M,5,"Blue-coated concrete screws (Tapcon style), Phillips flat head",Fasteners,Concrete screws,~350,"About 2""-3"" long; looks about 3/16"" diameter; blue ceramic-coated masonry screws; lengths and sizes unconfirmed"
 N,1,"Blue-coated concrete screws (Tapcon style), Phillips flat head",Fasteners,Concrete screws,~400,"About 1-3/4""-2-1/4"" long, shorter than P11; looks about 3/16"" diameter; lengths and sizes unconfirmed"
 N,2,"Everbilt plastic ribbed anchors #8-10 x 1"", white (carded, SKU 124 837)",Fasteners,Wall anchors,2 packs,"One pack labeled 100 pk and one labeled 160 pk (second label partly obscured); rated 22 lb drywall shear, 210 lb concrete shear; both packs open/partly used, so remaining count unknown"
 N,2,"Everbilt ribbed plastic anchors with screws, white (carded, 50 pk, SKU 124 843)",Fasteners,Wall anchors,1 pack,Labeled 50 pk; screws visible in package; remaining count unknown
@@ -1035,11 +1029,17 @@ O,9,Gray rubber-coated wing knobs/thumb screws,Hardware,Knobs,~3,Top left; gray 
 O,9,Slotted black steel bracket plate,Hardware,Brackets & plates,1,"Top left; flat plate with slot and right-angle bend, likely an adjustable guide bracket; purpose not confirmed"
 O,9,Brass-colored butt hinge,Hardware,"Hinges, latches & catches",1,"Top center; flat, about 4"" long; gold finish"
 O,9,"Small machine screws and washers, loose",Fasteners,Machine screws,~6,Top; zinc and black; sizes not confirmed
-P,11,Concrete/masonry screws with blue coating,Fasteners,Concrete screws,1,Bottom; blue-tinted thread; Moved from C14
-P,11,"Blue-coated concrete screws (Tapcon style), Phillips flat head",Fasteners,Concrete screws,~350,"About 2""-3"" long; looks about 3/16"" diameter; blue ceramic-coated masonry screws; lengths and sizes unconfirmed"
-Q,8,Ceiling grid wire suspension kits with white clips (large bag),Hardware,Suspension cable kits,~1 bag,"Large bag with a label reading ""Ceiling Hanging ... Classroom Grid Office""; contains white aluminum clips and looped steel cables; count not visible"
-Q,8,White aluminum ceiling grid clips,Hardware,Suspension cable kits,~30,Inside the large bag; sizes unconfirmed
-Q,8,Steel wire rope cables with gripper ends,Hardware,Suspension cable kits,~4,Inside the large bag; adjustable gripper fittings; lengths unconfirmed
-Q,8,"Socket cap self-tapping screws, zinc (loose in bag)",Fasteners,Socket head screws,~150,Top right bag; sizes unconfirmed
-Q,8,"Socket cap self-tapping screws, zinc (cardboard box)",Fasteners,Socket head screws,~200,"Right side in an open cardboard box; about 1-1/2"" long; sizes unconfirmed"
-Q,8,Picture hanging hardware with screws and wire (bag),Hardware,Suspension cable kits,~1 bag,"Bottom left bag; sawtooth/D-ring hangers, small screws and picture wire; counts not visible"
+O,10,Large aluminum/galvanized angle pieces,Hardware,Brackets & plates,~4,Long L-shaped angle stock/brackets at top; sizes unconfirmed
+O,10,Small aluminum angle brackets (stacked),Hardware,Brackets & plates,~8,Bottom left; sizes unconfirmed
+O,10,Thick white/aluminum angle blocks,Hardware,Brackets & plates,~2,"Left side, drilled; sizes unconfirmed"
+O,10,Galvanized framing/joist connector plates,Hardware,Brackets & plates,~4,Perforated; some with barcode stickers; types unconfirmed
+O,10,Green-painted angle brackets,Hardware,Brackets & plates,~4,Single hole in each; sizes unconfirmed
+O,10,Red-painted angle bracket,Hardware,Brackets & plates,~1,Single hole; size unconfirmed
+O,10,Black/dark steel angle brackets,Hardware,Brackets & plates,~4,Some rusty; sizes unconfirmed
+O,10,Brown flat mending plate,Hardware,Brackets & plates,~1,4 holes; rusty/painted
+O,10,Corner braces on card with screws,Hardware,Brackets & plates,Unknown,"Everbilt ""Corner Braces"" card, taped; clear package of screws on top; brace count not visible"
+O,10,Plastic bag of flat metal pieces,Hardware,Misc hardware,Unknown,"Zip bag with Shenzhen/Made in China label; contents look like stacked flat plates or washers, unidentified"
+O,10,Bent aluminum angle piece,Hardware,Brackets & plates,1,Right side; L-shaped bracket or trim; Moved from K12
+O,11,"Black plastic square tube end caps/plugs, large (about 2"" square)",Plastic Caps,Plastic Caps,~60,"Loose; stacked; some with ribbed inserts; about 1-1/2"" to 2"" square; sizes not confirmed"
+O,11,"Black plastic square tube end caps, small",Plastic Caps,Plastic Caps,~15,"Bottom right; about 1"" square"
+O,11,"Black plastic rectangular end caps, bagged (20x40mm, 4 pcs)",Plastic Caps,Plastic Caps,~3 bags (~12),Zip bags with 4 pcs each per label 20*40mm 4pcs; Made in China; French recycling label on some

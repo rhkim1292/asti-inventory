@@ -144,7 +144,7 @@ I,6,Empty
 I,7,Empty
 I,8,Long bolts & screws
 I,9,Threaded rod & studs
-I,10,Plastic caps
+I,10,Zinc threaded studs
 I,11,Large nuts & studs
 I,12,Wire connectors
 J,1,Empty
@@ -156,8 +156,8 @@ J,6,Empty
 J,7,Empty
 J,8,Wire connectors
 J,9,Cable ties
-J,10,Metal plates & brackets
-J,11,Quick wire connectors
+J,10,Quick wire connectors
+J,11,Conduit fittings
 J,12,Nylon cable clips
 K,1,"Bolts, screws & nuts"
 K,2,Empty
@@ -178,9 +178,9 @@ L,4,Air fittings
 L,5,Cable suspension kits
 M,1,Steel cables
 M,2,Cable hanging hardware
-M,3,Zinc threaded studs
+M,3,Ceiling hangers & screws
 M,4,Drop-in anchors
-M,5,Conduit fittings
+M,5,Concrete screws
 N,1,Concrete screws
 N,2,Plastic wall anchors
 N,3,Screws & wall anchors
@@ -195,8 +195,8 @@ O,6,Empty
 O,7,Empty
 O,8,Standoff mounts
 O,9,Brackets & knobs
-O,10,Empty
-O,11,Empty
+O,10,Metal plates & brackets
+O,11,Plastic caps
 O,12,Empty
 P,1,Empty
 P,2,Empty
@@ -208,7 +208,7 @@ P,7,Empty
 P,8,Empty
 P,9,Empty
 P,10,Empty
-P,11,Concrete screws
+P,11,Empty
 P,12,Empty
 Q,1,Empty
 Q,2,Empty
@@ -217,7 +217,7 @@ Q,4,Empty
 Q,5,Empty
 Q,6,Empty
 Q,7,Empty
-Q,8,Ceiling hangers & screws
+Q,8,Empty
 Q,9,Empty
 Q,10,Empty
 Q,11,Empty

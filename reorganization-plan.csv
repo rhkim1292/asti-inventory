@@ -148,10 +148,10 @@ Step,Chain,From,To,Contents,Zone,Group,Status,Note,Size
 147,38,I11,I12,Wire connectors,Electrical,Wire & terminals,Done,,Large
 148,38,N5,I11,Large nuts & studs,"Bolts, nuts & washers",Nuts,Done,,Large
 149,38,Q9,N5,Standoff mounts,General hardware,Standoffs & spacers,Done,,Large
-150,39,J10,O10,Metal plates & brackets,General hardware,"Brackets, knobs & stock",,,Large
-151,39,J11,J10,Quick wire connectors,Electrical,Wire & terminals,,,Large
-152,39,M5,J11,Conduit fittings,Electrical,Conduit & fittings,,,Large
-153,39,P11,M5,Concrete screws,Anchors,Concrete anchors & screws,,,Large
-154,40,I10,O11,Plastic caps,General hardware,Grommets & caps,,,Large
-155,40,M3,I10,Zinc threaded studs,"Bolts, nuts & washers",Threaded rod & studs,,,Large
-156,40,Q8,M3,Ceiling hangers & screws,Hanging & rigging,Suspension & ceiling hangers,,,Large
+150,39,J10,O10,Metal plates & brackets,General hardware,"Brackets, knobs & stock",Done,,Large
+151,39,J11,J10,Quick wire connectors,Electrical,Wire & terminals,Done,,Large
+152,39,M5,J11,Conduit fittings,Electrical,Conduit & fittings,Done,,Large
+153,39,P11,M5,Concrete screws,Anchors,Concrete anchors & screws,Done,,Large
+154,40,I10,O11,Plastic caps,General hardware,Grommets & caps,Done,,Large
+155,40,M3,I10,Zinc threaded studs,"Bolts, nuts & washers",Threaded rod & studs,Done,,Large
+156,40,Q8,M3,Ceiling hangers & screws,Hanging & rigging,Suspension & ceiling hangers,Done,,Large
