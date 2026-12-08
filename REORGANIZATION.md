@@ -9,7 +9,7 @@ Goal: after consolidation, pack every filled bin toward A1 and group similar bin
   - **Small:** rows 1–12 in A–H and rows 1–6 in I–K and O–Q (132 slots).
   - **Medium** (a little bigger): rows 13–16 in A–H and row 7 in I–K and O–Q (38 slots).
   - **Large** (about double small): row 17 in A–H, rows 8–12 in I–K and O–Q, and all of L–N, since L–N rows 1–5 sit level with rows 8–12 beside them (53 slots).
-- 157 bins are filled (K1 and K4 are being emptied into other bins).
+- 159 bins are filled (including K1 and K4, which the user is emptying into other bins).
 
 ## Decisions already made (don't re-ask)
 - **Each size is organized separately.** A bin only moves to a slot of the same size (decided 2026-12-03, after contents didn't fit in smaller bins). Each size is packed toward A1 on its own.
