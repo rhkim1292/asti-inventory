@@ -31,8 +31,8 @@ Columns: `Bin Letter,Bin Number,Item,Category,Family,Qty,Notes`
 - If a bin is re-photographed, replace that bin's rows rather than appending duplicates.
 - Write the files with a real CSV library (e.g. Python's `csv` module), never by hand. Any field containing a comma or a `"` (like the inch mark in `1/4"`) must be wrapped in quotes with inner quotes doubled — otherwise GitHub can't render the file as a table.
 
-## Reorganization (in progress)
-Consolidation is finished (history in [CONSOLIDATION.md](CONSOLIDATION.md)). The user is now moving whole bins so filled bins pack toward A1, grouped by zone, and reports progress, often from the phone ("done 1-12", "finished chain 3", "skip 11", "what's next?"). **Read [REORGANIZATION.md](REORGANIZATION.md) before handling any of these.** It has the shelf layout, the decisions already made, the commands to record progress, and the current progress.
+## Reorganization (finished 2026-12-08)
+Consolidation and the shelf reorganization are both finished. History and the final layout are in [CONSOLIDATION.md](CONSOLIDATION.md) and [REORGANIZATION.md](REORGANIZATION.md). The shelf has three bin sizes (see REORGANIZATION.md); when suggesting a home for loose parts, prefer a bin of a size that fits them. E5 and F5 are intentionally empty spares.
 
 ## Conventions
 - Flag guesses in Notes instead of inventing specifics.
