@@ -926,6 +926,7 @@ K,12,"Siemens Q120 circuit breaker, 1-pole 20A",Electrical,Breakers,1,"Right sid
 K,12,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; rating not readable; used
 K,12,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
 L,1,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground clamps,~60,Serrated-jaw pipe clamps with slotted screws; some with wire-lug holes; pipe sizes not confirmed; tangled together
+L,1,"Orbit ground screw pigtails, 7 in #12 AWG solid CU, 10-32 green screw (GS-1032-PT)",Electrical,Ground clamps,1 bag,Bag labeled qty 50; count not checked
 L,2,"Black steel pipe nipple, small (wrapped in Orbit PVC tape)",Plumbing,Plumbing & air fittings,1,"Top; about 6"" long, small diameter (looks about 3/4""); threaded both ends; size unconfirmed"
 L,2,"Black steel pipe nipple, short, wide (wrapped in Orbit PVC tape)",Plumbing,Plumbing & air fittings,1,"About 3""-4"" long, large diameter (looks about 2""); threaded both ends; size unconfirmed"
 L,2,"Black steel pipe nipple, large (wrapped in Orbit PVC tape)",Plumbing,Plumbing & air fittings,1,"About 6"" long, large diameter (looks about 2-1/2""); threaded both ends; size unconfirmed"
