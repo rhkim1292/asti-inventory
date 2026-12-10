@@ -3,7 +3,7 @@
 Goal: after consolidation, pack every filled bin toward A1 and group similar bins next to each other. The step-by-step moves are in [reorganization-plan.csv](reorganization-plan.csv).
 
 ## Status
-**Finished 2026-12-08.** All steps are done or skipped. K1 and K4 were emptied by the user into other bins. E5 and F5 are left empty on purpose, as spare room for the washers and conduit fittings groups. Every other filled bin is packed in its size order.
+**Finished 2026-12-08.** All steps are done or skipped. K1 and K4 were emptied by the user into other bins. E5 and F5 were left empty on purpose, as spare room for the washers and conduit fittings groups. F5 was later used for strut nuts (2026-12-10). Every other filled bin is packed in its size order.
 
 ## Shelf layout
 - Bins are counted down a column, then on to the top of the next one: A1…A17, B1…, so A17 is "next to" B1.

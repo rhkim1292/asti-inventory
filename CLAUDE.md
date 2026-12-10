@@ -32,7 +32,7 @@ Columns: `Bin Letter,Bin Number,Item,Category,Family,Qty,Notes`
 - Write the files with a real CSV library (e.g. Python's `csv` module), never by hand. Any field containing a comma or a `"` (like the inch mark in `1/4"`) must be wrapped in quotes with inner quotes doubled — otherwise GitHub can't render the file as a table.
 
 ## Reorganization (finished 2026-12-08)
-Consolidation and the shelf reorganization are both finished. History and the final layout are in [CONSOLIDATION.md](CONSOLIDATION.md) and [REORGANIZATION.md](REORGANIZATION.md). The shelf has three bin sizes (see REORGANIZATION.md); when suggesting a home for loose parts, prefer a bin of a size that fits them. E5 and F5 are intentionally empty spares.
+Consolidation and the shelf reorganization are both finished. History and the final layout are in [CONSOLIDATION.md](CONSOLIDATION.md) and [REORGANIZATION.md](REORGANIZATION.md). The shelf has three bin sizes (see REORGANIZATION.md); when suggesting a home for loose parts, prefer a bin of a size that fits them. E5 is an intentionally empty spare (F5 was used for strut nuts on 2026-12-10).
 
 ## Conventions
 - Flag guesses in Notes instead of inventing specifics.
