@@ -811,6 +811,7 @@ H,4,"Butt hinges, steel/zinc, medium",Hardware,"Hinges, latches & catches",~8,"A
 H,4,"Butt hinges, chrome/nickel, small",Hardware,"Hinges, latches & catches",~5,"About 2-1/2"" to 3""; bright finish"
 H,4,"Hasp or strap hinge, zinc",Hardware,"Hinges, latches & catches",~2,Long strap with loop end; one possibly a hasp; partly hidden
 H,4,Loose hinge pin,Hardware,"Hinges, latches & catches",1,Top center; long brass pin
+H,4,Pin mounting plate (square 4-hole plate with grooved pivot pin),Hardware,"Hinges, latches & catches",1,Possibly a gate/door hinge pintle or strut pivot mount; use unconfirmed
 H,5,"White plastic snap-cap screw covers/washers, bag (60 pcs)",Hardware,Plastic Caps,1 bag (60),Top; label reads White 60pcs; Made in China
 H,5,"Gray plastic snap-cap screw covers/washers, bag",Hardware,Plastic Caps,1 bag (~100),Center; label reads Grey; count not stated; Made in China
 H,5,"Black rubber/plastic washers, bag (60 pcs)",Hardware,Grommets & rubber,1 bag (60),Top right; label reads Black 60pcs; Made in China
@@ -972,7 +973,7 @@ M,3,Picture hanging hardware with screws and wire (bag),Hardware,Suspension cabl
 M,4,"Drop-in anchors (internally threaded expansion anchors), steel, short",Hardware,Concrete anchors,~100,"Gray/steel finish; about 1"" to 1-1/4"" long; some stamped with a size number; thread sizes not confirmed"
 M,4,"Drop-in anchors, zinc, long",Hardware,Concrete anchors,~25,"Bright zinc; about 1-1/2"" to 2"" long; slotted bodies; thread sizes not confirmed"
 M,4,"Setting-tool caps/sleeves, blue-coated",Hardware,Concrete anchors,~12,"Blue-painted cylindrical caps, likely setting tool tips or anchor covers; purpose unconfirmed"
-M,4,"Lag shield / lead-style expansion anchors, gray",Hardware,Concrete anchors,~5,Ribbed gray plastic or lead-style anchors; right side; sizes not confirmed
+M,4,"Lag shield / lead-style expansion anchors, gray",Hardware,Concrete anchors,~6,Ribbed gray plastic or lead-style anchors; right side; sizes not confirmed; at least one is a zinc-alloy lag shield stamped with hole size
 M,4,"Lag screws/hex screws, long",Fasteners,Lag screws,~4,"Top right and center; hex head; about 3""-4"" long; one zinc, one gray"
 M,4,Threaded coupling nuts / spacers,Hardware,Threaded rod & studs,~4,"Bottom left; zinc square and hex-body couplers; about 1-1/2"" to 2"" long; sizes not confirmed"
 M,4,Knurled brass fitting,Plumbing,Plumbing & air fittings,1,Bottom center; small; threaded; purpose unconfirmed
