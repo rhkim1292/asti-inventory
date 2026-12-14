@@ -881,7 +881,7 @@ I,11,"Large flat washers, zinc",Fasteners,Washers,~2,"Right side, on studs; size
 I,12,"Closed-end crimp caps (butt caps), clear/white nylon",Electrical,Crimp terminals,~500,Top left compartment; wire gauge not confirmed
 I,12,"Closed-end crimp caps (butt caps), clear/white nylon, second compartment",Electrical,Crimp terminals,~450,Top right compartment; includes a clear plastic label and loose paper strips; wire gauge not confirmed
 I,12,"Red insulated ring terminals, bagged",Electrical,Crimp terminals,~300,Middle left; large zip bag; stud sizes not confirmed (appears 18-22 AWG range)
-I,12,"Solder seal heat shrink butt connectors, red-banded, bagged",Electrical,Crimp terminals,~120,Middle right; zip bag; red ends; INTEROTE branding on label strip; Made in Korea
+I,12,"Solder seal heat shrink butt connectors, red-banded, bagged",Electrical,Crimp terminals,~120,Middle right; zip bag; red ends; INTEROTE branding on label strip; Made in Korea; plus 1 loose added 2026-12-14
 I,12,"Solder seal heat shrink butt connectors, red-banded, bagged (second bag)",Electrical,Crimp terminals,~100,Bottom left; zip bag; same style; Made in Korea
 I,12,"Wire nuts (twist-on connectors), gray",Electrical,Wire connectors,~300,Bottom right compartment; mostly gray; size not confirmed
 I,12,"Wire nuts, tan/orange",Electrical,Wire connectors,~5,Bottom right compartment; mixed in with the gray ones
@@ -895,16 +895,7 @@ J,9,Zip ties,Accessories,Cable ties,2,White; top compartment; Moved from B4
 J,9,"Natural/white nylon cable ties, 4"" (Commercial Electric)",Electrical,Cable ties,~100,"Bag with printed ""4 inch Cable Ties"" card; qty on card partly cut off (appears to be 100)"
 J,9,"Natural/white nylon cable ties, long (bag, left)",Electrical,Cable ties,~100,Large bag of long ties with Made in China label; length and count unconfirmed
 J,9,"Cable ties, assorted (other bags)",Electrical,Cable ties,Unknown,"Several more bags beneath, including black ties and what looks like a large mounting-base tie; unidentified"
-J,10,"White push-in quick wire connectors (CH2-style), bagged",Electrical,Wire connectors,~200,"4 zip bags, roughly 50 each; white plastic 2-way push-in/lever terminal blocks; counts are estimates, rating and wire gauge unconfirmed"
-J,11,"Galvanized rigid conduit nipple, 2-1/2"" x 6"" (Orbit RN250-600)",Electrical,Conduit fittings,1,"Label reads RN250-600, UL listed; rusty threads"
-J,11,"Insulated conduit bushings, gray plastic-lined, 2-1/2""",Electrical,Conduit fittings,~3,"Marked 2 1/2"" and 105 C; threaded insulated throat bushings"
-J,11,"Steel conduit locknuts, 2-1/2""",Electrical,Conduit pipe,~5,"Stacked; marked 2 1/2"""
-J,11,"Large conduit locknut/ring, 2-1/2""",Electrical,Conduit fittings,1,"Center; heavy die-cast, marked 2 1/2"""
-J,11,Small insulated conduit bushings,Electrical,Conduit fittings,~3,"Bottom center; smaller sizes, ribbed edge; sizes not confirmed"
-J,11,"Conduit pipe strap, two-hole",Electrical,Conduit straps,1,Left; galvanized strap for conduit
-J,11,"Conduit fitting, 90-degree threaded (die-cast)",Electrical,Conduit fittings,1,Right; angled fitting with threaded end; size not confirmed
-J,11,Small conduit bushing/hex nut,Electrical,Conduit fittings,1,Center; die-cast hex nut piece; size not confirmed
-J,11,"Other conduit fittings, partly visible",Electrical,Conduit fittings,Unknown,Bottom left edge; partly out of frame
+J,11,"White push-in quick wire connectors (CH2-style), bagged",Electrical,Wire connectors,~200,"4 zip bags, roughly 50 each; white plastic 2-way push-in/lever terminal blocks; counts are estimates, rating and wire gauge unconfirmed; Moved from J10"
 J,12,"Nylon P-clips / R-type cable clamps, white (loose)",Electrical,Cable clips & mounts,~600,"Loose, fills most of the bin; single-hole P-clips; cable diameter size unconfirmed"
 J,12,"Nylon P-clips / R-type cable clamps, white (large bag)",Electrical,Cable clips & mounts,~500,"Bag with Chinese label (partly readable ""1000"" pcs); count taken from label as an upper estimate, bag looks partly used"
 J,12,Small white nylon clips (bag),Electrical,Cable clips & mounts,~150,Bottom bag; smaller white clips; type unconfirmed
@@ -945,6 +936,15 @@ K,12,"GE breakers, large body, screw-type",Electrical,Breakers,2,Bottom left; ra
 K,12,"Large-body breakers with blue tag (Zinsco/Sylvania style, unconfirmed)",Electrical,Breakers,2,Bottom right; one has a blue tag; brand and rating not readable; type is a guess
 L,1,"Ground clamps (water pipe/conduit), zinc/brass-plated",Electrical,Ground clamps,~60,Serrated-jaw pipe clamps with slotted screws; some with wire-lug holes; pipe sizes not confirmed; tangled together
 L,1,"Orbit ground screw pigtails, 7 in #12 AWG solid CU, 10-32 green screw (GS-1032-PT)",Electrical,Ground clamps,1 bag,Bag labeled qty 50; count not checked
+L,2,"Galvanized rigid conduit nipple, 2-1/2"" x 6"" (Orbit RN250-600)",Electrical,Conduit fittings,1,"Label reads RN250-600, UL listed; rusty threads; Moved from J11"
+L,2,"Insulated conduit bushings, gray plastic-lined, 2-1/2""",Electrical,Conduit fittings,~3,"Marked 2 1/2"" and 105 C; threaded insulated throat bushings; Moved from J11"
+L,2,"Steel conduit locknuts, 2-1/2""",Electrical,Conduit pipe,~5,"Stacked; marked 2 1/2""; Moved from J11"
+L,2,"Large conduit locknut/ring, 2-1/2""",Electrical,Conduit fittings,1,"Center; heavy die-cast, marked 2 1/2""; Moved from J11"
+L,2,Small insulated conduit bushings,Electrical,Conduit fittings,~3,"Bottom center; smaller sizes, ribbed edge; sizes not confirmed; Moved from J11"
+L,2,"Conduit pipe strap, two-hole",Electrical,Conduit straps,1,Left; galvanized strap for conduit; Moved from J11
+L,2,"Conduit fitting, 90-degree threaded (die-cast)",Electrical,Conduit fittings,1,Right; angled fitting with threaded end; size not confirmed; Moved from J11
+L,2,Small conduit bushing/hex nut,Electrical,Conduit fittings,1,Center; die-cast hex nut piece; size not confirmed; Moved from J11
+L,2,"Other conduit fittings, partly visible",Electrical,Conduit fittings,Unknown,Bottom left edge; partly out of frame; Moved from J11
 L,2,"Black steel pipe nipple, small (wrapped in Orbit PVC tape)",Plumbing,Plumbing & air fittings,1,"Top; about 6"" long, small diameter (looks about 3/4""); threaded both ends; size unconfirmed"
 L,2,"Black steel pipe nipple, short, wide (wrapped in Orbit PVC tape)",Plumbing,Plumbing & air fittings,1,"About 3""-4"" long, large diameter (looks about 2""); threaded both ends; size unconfirmed"
 L,2,"Black steel pipe nipple, large (wrapped in Orbit PVC tape)",Plumbing,Plumbing & air fittings,1,"About 6"" long, large diameter (looks about 2-1/2""); threaded both ends; size unconfirmed"

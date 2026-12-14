@@ -156,8 +156,8 @@ J,6,Empty
 J,7,Empty
 J,8,Wire connectors
 J,9,Cable ties
-J,10,Quick wire connectors
-J,11,Conduit fittings
+J,10,Empty
+J,11,Quick wire connectors
 J,12,Nylon cable clips
 K,1,Empty
 K,2,Empty
@@ -172,7 +172,7 @@ K,10,Switches & wiring
 K,11,Switches & plugs
 K,12,Circuit breakers
 L,1,Ground clamps
-L,2,Pipe nipples
+L,2,Nipples & conduit fittings
 L,3,Pipe nipples
 L,4,Air fittings
 L,5,Cable suspension kits
